@@ -260,6 +260,9 @@ export const longpathContent: Record<Locale, LongpathContent> = {
       { bereich: "Antenne", titel: "Rotor und Log in die Breite",
         text: "Zieht man das Feld ROTOR / LOG in die Breite, steht neben dem Kompass nicht mehr leerer Platz: Rufzeichen und der Rest wandern in eine Spalte rechts davon, soweit der Platz reicht, und ist das Feld breit genug, kommt ein kleines Foto dazu.",
         marken: ["Spalte neben dem Kompass", "Kleines Foto"], neu: true },
+      { bereich: "Fernbedienung", titel: "Rotor per Rufzeichen oder Locator",
+        text: "Im Rotorfeld der App steht eine Eingabezeile für Rufzeichen oder Locator. „PEILEN“ oder die Eingabetaste, und Longpath peilt: ein Rufzeichen auf die Mitte seines Landes, einen Locator mit vier oder sechs Zeichen genau auf diesen Ort. Der erlaubte Weg ist auf der Scheibe vorgewählt; gedreht wird erst mit „KURZ“, „LANG“ oder „AUF … DREHEN“. Ein Tipp auf das Rufzeichen einer Spot-Marke im Bild trägt es ein und peilt, ohne zu drehen. Belegt ist das gegen eine Attrappe der Station.",
+        marken: ["Rufzeichen oder Locator", "Spot antippen", "Dreht erst auf Druck"], neu: true },
     ],
     hardwareKopf: { kicker: "Am Gerät geprüft", h2: "Auf echter Hardware freigefahren, nicht angenommen." },
     hardware: [
@@ -503,6 +506,9 @@ export const longpathContent: Record<Locale, LongpathContent> = {
       { bereich: "Antenna", titel: "Rotor and log, pulled wide",
         text: "Pull the ROTOR / LOG field wide and the space beside the compass no longer stays empty: callsign and the rest move into a column to its right, as far as the room allows, and when the field is wide enough, a small photo is added.",
         marken: ["Column beside the compass", "Small photo"], neu: true },
+      { bereich: "Remote operation", titel: "Rotator by callsign or locator",
+        text: "The app's rotator panel has an input line for a callsign or a locator. \"PEILEN\" or the Enter key, and Longpath works out the bearing: a callsign to the centre of its country, a four- or six-character locator to exactly that spot. The permitted path is preselected on the dial; the rotator only turns on \"KURZ\" (short), \"LANG\" (long) or \"AUF … DREHEN\" (turn to …). A tap on the callsign of a spot mark in the picture enters it and takes the bearing without turning. This is verified against a mock-up of the station.",
+        marken: ["Callsign or locator", "Tap a spot", "Turns only on press"], neu: true },
     ],
     hardwareKopf: { kicker: "Verified on hardware", h2: "Cleared on real hardware, not assumed." },
     hardware: [
@@ -746,6 +752,9 @@ export const longpathContent: Record<Locale, LongpathContent> = {
       { bereich: "Antena", titel: "Rotor y log a lo ancho",
         text: "Al estirar a lo ancho el campo ROTOR / LOG, el espacio junto a la brújula ya no queda vacío: el indicativo y lo demás pasan a una columna a su derecha, hasta donde alcanza el sitio, y si el campo es lo bastante ancho, se añade una foto pequeña.",
         marken: ["Columna junto a la brújula", "Foto pequeña"], neu: true },
+      { bereich: "Mando a distancia", titel: "Rotor por indicativo o locator",
+        text: "El panel del rotor de la app tiene una línea de entrada para un indicativo o un locator. «PEILEN» o la tecla Intro, y Longpath calcula el rumbo: un indicativo hacia el centro de su país, un locator de cuatro o seis caracteres exactamente a ese lugar. El camino permitido queda preseleccionado en el dial; el rotor solo gira con «KURZ» (corto), «LANG» (largo) o «AUF … DREHEN» (girar a …). Un toque en el indicativo de una marca de spot en la imagen lo introduce y calcula el rumbo sin girar. Está comprobado contra una maqueta de la estación.",
+        marken: ["Indicativo o locator", "Tocar un spot", "Gira solo al pulsar"], neu: true },
     ],
     hardwareKopf: { kicker: "Verificado en el equipo", h2: "Probado en hardware real, no supuesto." },
     hardware: [
