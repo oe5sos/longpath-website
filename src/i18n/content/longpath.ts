@@ -269,6 +269,9 @@ export const longpathContent: Record<Locale, LongpathContent> = {
       { bereich: "Fernbedienung", titel: "Antenne, Bandspeicher und Lautsprecher in der App",
         text: "Eine Pille zeigt Empfangs- und Sendeantenne; ein Tipp öffnet die Auswahl mit beiden Reihen, die Liste kommt vom Gerät. Beim Senden schaltet die Sendeantenne nicht um. Die Bandtaste nimmt jetzt denselben Weg wie am Mac: Ein anderes Band führt zur letzten Stelle dort, mit Frequenz, Betriebsart und Filter, ein weiterer Druck auf dasselbe Band zum nächsten Eintrag im Bandstapel; wohin es ging, steht kurz unten im Wasserfall. Alle Betriebsarten und Bänder sind erreichbar, 60 m ist dazugekommen. Neben AF sitzt ein Lautsprecherknopf, der den Lautsprecher an der Station stummschaltet — der Ton zur App läuft weiter. Squelch-Schwelle und AGC-T lassen sich über ein Regler-Blatt stellen. Bandspeicher und Lautsprecherknopf sind am Gerät ungeprüft.",
         marken: ["RX- und TX-Antenne", "Bandstapel", "Station stumm"], neu: true },
+      { bereich: "Fernbedienung", titel: "Die App sieht aus wie Longpath",
+        text: "Die App im Browser sieht jetzt fast wie Longpath am Mac aus: Panelköpfe mit Messingstrich, Kopf- und Fußzeile, die Pillenleiste über die ganze Breite und die Frequenz in einer Größe. Stehwelle und S-Meter sind nach den Instrumenten am Mac gezeichnet, mit voller Teilung und ohne roten Bereich. Der Wasserfall läuft mit derselben Farbrampe bis Rot, die Kurve ist messingfarben ohne Füllung, und das Feld Combined ist in Abschnitte für Lautstärke, Filter und Regelung geteilt. Am 2. Dezember am Gerät geprüft.",
+        marken: ["Instrumente wie am Mac", "Wasserfall bis Rot", "Combined in Abschnitten"], neu: true },
     ],
     hardwareKopf: { kicker: "Am Gerät geprüft", h2: "Auf echter Hardware freigefahren, nicht angenommen." },
     hardware: [
@@ -521,6 +524,9 @@ export const longpathContent: Record<Locale, LongpathContent> = {
       { bereich: "Remote control", titel: "Antenna, band memory and speaker in the app",
         text: "One pill shows receive and transmit antenna; a tap opens the selection with both rows, and the list comes from the radio. The transmit antenna does not switch while transmitting. The band button now takes the same route as on the Mac: another band leads to the last place there, with frequency, mode and filter, and another press on the same band to the next entry in the band stack; where it went shows briefly at the bottom of the waterfall. All modes and bands are reachable, and 60 m has been added. Next to AF sits a speaker button that mutes the speaker at the station — the audio to the app keeps running. Squelch threshold and AGC-T can be set on a slider sheet. Band memory and speaker button are untested on the radio.",
         marken: ["RX and TX antenna", "Band stack", "Station muted"], neu: true },
+      { bereich: "Remote control", titel: "The app looks like Longpath",
+        text: "The browser app now looks almost like Longpath on the Mac: panel headers with a brass bar, header and footer, the pill bar across the full width and the frequency in a single size. SWR and S-meter are drawn after the instruments on the Mac, with the full scale and no red area. The waterfall uses the same colour ramp up to red, the trace is brass without a fill, and the Combined panel is divided into sections for volume, filter and control. Checked on the radio on 2 December.",
+        marken: ["Meters as on the Mac", "Waterfall up to red", "Combined in sections"], neu: true },
     ],
     hardwareKopf: { kicker: "Verified on hardware", h2: "Cleared on real hardware, not assumed." },
     hardware: [
@@ -773,6 +779,9 @@ export const longpathContent: Record<Locale, LongpathContent> = {
       { bereich: "Mando a distancia", titel: "Antena, memoria de banda y altavoz en la app",
         text: "Una píldora muestra la antena de recepción y la de transmisión; un toque abre la selección con ambas filas, y la lista viene del equipo. La antena de transmisión no conmuta mientras se transmite. La tecla de banda sigue ahora el mismo camino que en el Mac: otra banda lleva al último lugar allí, con frecuencia, modo y filtro, y otra pulsación en la misma banda a la siguiente entrada de la pila de bandas; adónde fue se ve un momento al pie de la cascada. Todos los modos y bandas son accesibles, y se ha sumado 60 m. Junto a AF hay un botón de altavoz que silencia el altavoz de la estación — el audio hacia la app sigue corriendo. El umbral del silenciador y AGC-T se ajustan en una hoja con regulador. La memoria de banda y el botón de altavoz están sin probar en el equipo.",
         marken: ["Antena RX y TX", "Pila de bandas", "Estación en silencio"], neu: true },
+      { bereich: "Mando a distancia", titel: "La app se parece a Longpath",
+        text: "La app del navegador se ve ahora casi como Longpath en el Mac: cabeceras de panel con una raya de latón, líneas de cabecera y de pie, la barra de píldoras a todo el ancho y la frecuencia en un solo tamaño. La ROE y el S-meter están dibujados según los instrumentos del Mac, con la escala completa y sin zona roja. La cascada usa la misma rampa de color hasta el rojo, la curva es de color latón sin relleno, y el panel Combined está dividido en secciones de volumen, filtro y regulación. Comprobado en el equipo el 2 de diciembre.",
+        marken: ["Instrumentos como en el Mac", "Cascada hasta el rojo", "Combined en secciones"], neu: true },
     ],
     hardwareKopf: { kicker: "Verificado en el equipo", h2: "Probado en hardware real, no supuesto." },
     hardware: [
