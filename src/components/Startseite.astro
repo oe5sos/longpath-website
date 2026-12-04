@@ -18,7 +18,7 @@ import Wordmark from "./Wordmark.astro";
 import Spektrum from "./Spektrum.astro";
 import LangSwitch from "./LangSwitch.astro";
 import Hoehenlinien from "./Hoehenlinien.astro";
-import { alleBeitraege, blossId } from "../lib/sota";
+import { aktiveBeitraege, blossId } from "../lib/sota";
 import { useTranslations } from "../i18n/utils";
 import { DEFAULT_LOCALE, LOCALE_TAG, type Locale } from "../i18n/ui";
 
@@ -26,7 +26,7 @@ interface Props { lang: Locale }
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const vor = lang === DEFAULT_LOCALE ? "" : `/${lang}`;
-const neu = (await alleBeitraege(lang)).slice(0, 4);
+const neu = (await aktiveBeitraege(lang)).slice(0, 4);
 const zuletzt = { de: "zuletzt", en: "latest", es: "lo último" }[lang];
 ---
 

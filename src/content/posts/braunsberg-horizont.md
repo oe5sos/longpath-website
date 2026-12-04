@@ -32,8 +32,7 @@ zwischen −0,3° und null, **zu** heißt Gelände über der Waagrechten.
 
 ![Polardiagramm des Radiohorizonts vom Braunsberg-Parkplatz: nach Südosten und Osten ein grüner Bogen, nach Westen und Nordwesten durchgehend bernstein, nach Südwesten und Nordosten rote Flächen bis knapp drei Grad](../../assets/karten/braunsberg-horizont-rundum-karte.png)
 
-Von 360 Grad sind **107 frei, 113 knapp und 140 zu**. Das ist das schlechteste Verhältnis
-der ganzen Reihe — und trotzdem ist der Platz nicht schlecht, weil die freien Grade
+Von 360 Grad sind **107 frei, 113 knapp und 140 zu**. Das ist das kleinste freie Feld der drei Standorte — und trotzdem ist der Platz nicht schlecht, weil die freien Grade
 dorthin zeigen, wo etwas los ist.
 
 | Richtung | Was den Horizont setzt | Entfernung | Winkel |
@@ -165,7 +164,7 @@ nummerierten Liste.
 
 Von den 1 887 Stationen, die in den Logs bis 700 Kilometer auftauchen, stehen **1 172 über dem Horizont** — Deutschland 454 von 480. Das ist die Obergrenze: mehr kann keine Antenne herausholen, egal wie groß sie ist.
 
-Die Zahl hat aber zwei Hälften. **Wirklich frei** — der Horizont liegt mehr als drei Zehntelgrad unter der Waagrechten — sind 341 Stationen, davon 0 in Deutschland. Die übrigen 831 liegen **knapp**: zwischen −0,3° und null, also im Streifschatten einer Kante. Dort geht etwas, aber mit Verlust — drei bis acht Dezibel, je nach Tag. Der Beitrag nennt beide Zahlen, weil nur beide zusammen den Platz beschreiben. Von den 107 Grad, die frei sind, kommen 113 Grad knappe dazu.
+Die Zahl hat aber zwei Hälften. **Wirklich frei** — der Horizont liegt mehr als drei Zehntelgrad unter der Waagrechten — sind 341 Stationen, davon 0 in Deutschland. Die übrigen 831 liegen **knapp**: zwischen −0,3° und null, also im Streifschatten einer Kante. Dort geht etwas, aber mit Verlust — drei bis acht Dezibel, je nach Tag. Der Beitrag nennt beide Zahlen, weil nur beide zusammen den Platz beschreiben. Bei den Richtungen sind es 107 freie Grad und 113 knappe.
 
 ## Die Anlage
 
@@ -177,9 +176,9 @@ Gerechnet ist überall dieselbe Anlage wie am Stuhleck, mit **drei Masten**:
 - **Mast 1**, 10 Meter, Rotor: zwei 12JXX2 gestockt auf 6,9 und 9,7 m, 34° breit, 17,8 dBi.
 - **Mast 3**, 7 Meter, ohne Rotor: zwei gestockte 9-Element-Tonna auf 3,9 und 6,7 m, 44° breit, 14,3 dBi — fest auf eine Richtung.
 
-Die Stellungen sind nicht geraten, sondern gesucht: Für Braunsberg fallen sie auf **308° / 280° / 326°** am DL-Stack, **4° / 156° / 106°** am Rotor-Stack und **168°** für die festen Tonnas.
+Die Stellungen sind nicht geraten, sondern gesucht. Bei halber Leistung je Stack fallen sie für Braunsberg auf **308° / 280° / 326°** am DL-Stack und **4° / 156° / 106°** am Rotor-Stack, bei voller Leistung auf einem Stack auf **298° / 320° / 276°** und **358° / 144° / 96°**; die festen Tonnas stehen auf **168°**.
 
-Gespeist wird über einen Umschalter. Liegen die vollen 1 000 Watt auf dem System, auf dem gerade gearbeitet wird, und drehen die beiden Rotoren über den Contest, kommt die Anlage auf **1 172 Stationen** (Deutschland 454, nach der DARC-Liste 814). Teilt man die Leistung auf die beiden Rotor-Stacks, also 500 Watt je Stack, sind es 947; mit nur drei festen Stellungen je Rotor 1 124; auf alle drei Systeme zugleich verteilt nur noch 757 — drei Richtungen kosten mehr Leistung, als sie an Fläche bringen. Der Tonna-Mast allein steuert 20 Stationen bei, die ohne ihn fehlen würden.
+Gespeist wird über einen Umschalter. Liegt die volle Leistung auf dem System, auf dem gerade gearbeitet wird, und drehen die beiden Rotoren über den Contest, kommt die Anlage auf **1 172 Stationen** (Deutschland 454, nach der DARC-Liste 814, diese mit drei festen Stellungen je Rotor). Teilt man die Leistung auf die beiden Rotor-Stacks, also die halbe je Stack, sind es 947; mit nur drei festen Stellungen je Rotor 1 124; auf alle drei Systeme zugleich verteilt nur noch 757 — drei Richtungen kosten mehr Leistung, als sie an Fläche bringen. Bei festen Stellungen steuert der Tonna-Mast allein 20 Stationen bei, die ohne ihn fehlen würden.
 
 ## In drei Dimensionen
 
@@ -198,26 +197,19 @@ Derselbe Blick für jeden Standort: das Gelände kommt aus dem Laserscan des BEV
 
 ## Der Vergleich
 
-![Balkendiagramm aller Standorte der Reihe mit derselben Anlage: je Standort ein Balken der erreichbaren Stationen, nach Ländern gestapelt](../../assets/karten/standorte-vergleich-serie.png)
+Nachgerechnet am 4. Dezember: die drei Standorte der engeren Wahl, dieselbe Anlage, dieselbe Zählregel, dieselben Logs. Beide großen Antennen drehen, volle Leistung auf dem System, mit dem gearbeitet wird.
 
-Alle Standorte dieser Reihe mit **derselben Anlage, derselben Zählregel und denselben Logs** — nur so sind die Zahlen vergleichbar. Erreichbar heißt: Horizont unter der Waagrechten und genug Gewinn für die Entfernung (6 dBi bis 300 km, danach 3 dB je weitere 100 km), bei 1 000 Watt auf dem System, mit dem gerade gearbeitet wird. **Beide großen Antennen hängen am Rotor** — gezählt wird deshalb, was über den ganzen Contest erreichbar ist, nicht was eine feste Stellung gerade abdeckt.
+Gezählt wird auf den IARU-Logs 2024/2025 und dem Marconi 2025. **Erreichbar** heißt: Horizont unter der Waagrechten und genug Gewinn für die Entfernung (6 dBi bis 300 km, danach 3 dB je weitere 100 km).
 
-Gezählt wird auf den **IARU-Logs 2024/2025 und dem Marconi 2025**: die erfassen jedes Land gleich. Die DARC-Liste deckt nur Deutschland ab — sie steht als eigene Spalte daneben, sonst gewinnt jeder Standort, der nach Westen schaut, allein durch die Datenlage.
+| Standort | erreichbar | davon nur knapp | Deutschland | davon nur knapp |
+|---|---:|---:|---:|---:|
+| Stuhleck | 1 549 | 373 | 326 | 180 |
+| Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
+| Braunsberg | 1 172 | 831 | 454 | 454 |
 
-| Standort | erreichbar | Deutschland | DARC-Liste | ≤ 500 km | Zugang |
-|---|---:|---:|---:|---:|---|
-| Stuhleck · 1 770 m | 1 549 | 326 | 569 | 962 | Auto bis oben |
-| Traisner Hütte · 1 304 m | 1 482 | 569 | 988 | 877 | Sessellift, dann zu Fuß |
-| Grünberg · 989 m | 1 417 | 700 | 1 271 | 826 | Seilbahn, Gasthaus |
-| Feuerkogelhaus · 1 591 m | 1 302 | 588 | 1 056 | 726 | Seilbahn, Gasthaus |
-| **Braunsberg** · 337 m | 1 172 | 454 | 814 | 740 | Auto bis oben |
-| Gaisberg · 1 272 m | 1 055 | 628 | 1 199 | 618 | Auto bis oben |
-| Hochkar · 1 478 m | 438 | 321 | 559 | 247 | Auto bis oben |
-| Loser · 1 585 m | 0 | 0 | 0 | 0 | Auto bis oben |
+**Knapp** heißt: das Gelände liegt weniger als drei Zehntelgrad unter der Waagrechten. Zählt man nur die freien Richtungen, dreht sich die Reihenfolge: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
-Braunsberg steht damit auf **Platz 5 von 8**.
-
-Wer die älteren Beiträge dieser Reihe kennt, findet dort andere Zahlen: Die wurden mit der ersten Bestückung gerechnet — ein Yagi-Stack und ein Vierfachquad-Stack mit 69° Keulenbreite. Seit die Wahl auf zwei schmale 12JXX2-Stacks gefallen ist, verschiebt sich die Reihenfolge: Mehr Gewinn, weniger Breite bevorzugt die Standorte, deren Stationen in einer Richtung gebündelt liegen, und kostet die, die rundum offen sind. Die festen Tonnas auf Mast 3 holen einen Teil dieser Breite zurück.
+[Die drei nebeneinander, mit Horizont, Karten und Plätzen](/blog/drei-berge/)
 
 ## Die Daten
 
@@ -226,19 +218,19 @@ Wer die älteren Beiträge dieser Reihe kennt, findet dort andere Zahlen: Die wu
 | Standort | Braunsberg — Parkplatz am Gipfel über Hainburg |
 | Koordinaten | 48,15348 N / 16,95733 O · 337 m · JN88LD |
 | Zugang | Straße bis zum Platz |
-| Horizont frei | 287°–23°, 78°–182°, 269°–284° |
+| Horizont unter 0° (frei oder knapp) | 287°–23°, 78°–182°, 269°–284° |
 | Grad frei / knapp / zu | 107° / 113° / 140° |
 | Stationen ≤ 700 km | 341 frei, 831 knapp, von 1 887 |
 | Deutschland (IARU) | 0 frei, 454 knapp, von 480 |
 | Deutschland (DARC-Liste) | 842 unter der Waagrechten von 882 |
 | Anlage | drei Masten · Mast 1 10 m (2 × 12JXX2 auf 6,9/9,7 m, Rotor) · Mast 2 7 m (2 × 12JXX2 auf 3,9/6,7 m, Rotor) · Mast 3 7 m (2 × 9-el-Tonna auf 3,9/6,7 m, fest) |
-| Stellungen | DL-Stack 308° / 280° / 326° · Rotor-Stack 4° / 156° / 106° · Tonna fest 168° |
-| umgeschaltet · 1 000 W | 1 172 · ≤ 500 km 740 · DL 454 · mit drei festen Stellungen je Rotor 1 124 |
-| geteilt · je 500 W | 947 · ≤ 500 km 740 · DL 300 |
-| alle drei zugleich · je 333 W | 757 · ≤ 500 km 713 · DL 207 |
+| Stellungen bei halber Leistung | DL-Stack 308° / 280° / 326° · Rotor-Stack 4° / 156° / 106° · Tonna fest 168° |
+| umgeschaltet · volle Leistung | 1 172 · ≤ 500 km 740 · DL 454 · mit drei festen Stellungen je Rotor 1 124 |
+| geteilt · halbe Leistung je Stack | 947 · ≤ 500 km 740 · DL 300 |
+| alle drei zugleich · je ein Drittel | 757 · ≤ 500 km 713 · DL 207 |
 | ohne den Tonna-Mast | 1 104 statt 1 124 |
 | Σ Kilometer | 505 452 km |
-| mit strengem Maß | nur Richtungen unter −0,3°: 297 · ≤ 500 km 240 · DL 0 |
+| mit strengem Maß | nur Richtungen unter −0,3°, halbe Leistung, drei feste Stellungen: 297 · ≤ 500 km 240 · DL 0 |
 
 ## Was das heißt
 
@@ -248,13 +240,13 @@ Komfort, den keiner der Bergstandorte bietet: hinauffahren, aufbauen, fertig. **
 Breslau −0,31°** — alles frei, das meiste über flaches Land. In der Kleinen Ungarischen
 Tiefebene und entlang der Donau sitzt im Contest genug, und die Entfernungen zählen doppelt.
 
-Nach Deutschland ist er der schwächste Platz der Reihe, und zwar nicht ein bisschen.
+Nach Deutschland ist er der unsicherste der drei Standorte, und zwar nicht ein bisschen.
 **Keine einzige der dreißig deutschen Städte steht wirklich frei:** München −0,05°,
 Passau −0,02°, Stuttgart −0,07°, Nürnberg −0,12°, Frankfurt −0,09°, Leipzig −0,13°,
 Dresden −0,20°, Hamburg −0,21°, Berlin −0,24°, Köln −0,23°. Alle zwischen null und einem
 Viertelgrad darunter — der Wienerwald schneidet jede dieser Verbindungen an. Das bedeutet
 nicht, dass nichts geht: Eine Kante in fünfzig Kilometern kostet je nach Tag drei bis acht
-Dezibel, und mit 1 000 Watt auf einem Stack sind 454 deutsche Stationen in der Rechnung (nach der
+Dezibel, und mit voller Leistung auf einem Stack sind 454 deutsche Stationen in der Rechnung (nach der
 DARC-Liste 814), die auch anderswo erreichbar wären. Aber sie kommen nie sauber an, und ein
 Tropo-Abend hilft hier weniger als auf einem Berg, der frei steht.
 
@@ -265,9 +257,7 @@ sondern Kilometer Abstand zum Wienerwald — oder eine Position dahinter.
 Wer vom Braunsberg aus Contest macht, dreht also nach Osten und Südosten und nimmt
 Deutschland als das, was es dort ist: ein Sektor, in dem man arbeitet, wenn die
 Bedingungen mitspielen, und nicht der, auf den man die feste Antenne stellt. Für
-Deutschland bleiben [Grünberg](/blog/gruenberg-horizont/),
-[Gaisberg](/blog/gaisberg-horizont/) und [Feuerkogel](/blog/feuerkogel-horizont/) die
-Adressen.
+Deutschland bleibt von den dreien der [Feuerkogel](/blog/feuerkogel-horizont/) die Adresse.
 
 ## Vorbehalt
 

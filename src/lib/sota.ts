@@ -22,6 +22,11 @@ export async function alleBeitraege(lang: Locale = DEFAULT_LOCALE): Promise<Beit
   return alle.sort((a, b) => b.data.datum.valueOf() - a.data.datum.valueOf());
 }
 
+/** Ohne die zurueckgestellten — fuer alles, was Beitraege anbietet. */
+export async function aktiveBeitraege(lang: Locale = DEFAULT_LOCALE): Promise<Beitrag[]> {
+  return (await alleBeitraege(lang)).filter((b) => !b.data.ruht);
+}
+
 /** Die reine Kennung ohne Sprachordner, fuer Links auf denselben Beitrag. */
 export function blossId(b: Beitrag): string {
   const i = b.id.indexOf("/");

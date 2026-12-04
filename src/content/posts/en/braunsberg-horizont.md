@@ -33,8 +33,7 @@ Three classes: **clear** means more than three tenths of a degree below the hori
 
 ![Polar chart of the radio horizon from the Braunsberg car park: a green arc to the south-east and east, continuous amber to the west and north-west, red areas up to almost three degrees to the south-west and north-east](../../../assets/karten/braunsberg-horizont-rundum-karte.png)
 
-Of 360 degrees, **107 are clear, 113 marginal and 140 blocked**. That is the worst ratio
-in the whole series — and still the site is not bad, because the clear degrees point where
+Of 360 degrees, **107 are clear, 113 marginal and 140 blocked**. That is the smallest clear field of the three sites — and still the site is not bad, because the clear degrees point where
 the activity is.
 
 | Direction | What sets the horizon | Distance | Angle |
@@ -164,7 +163,7 @@ the numbered list.
 
 Of the 1 887 stations that appear in the logs within 700 kilometres, **1 172 are above the horizon** — Germany 454 of 480. That is the ceiling: no antenna, however large, gets past it.
 
-The figure has two halves. **Genuinely clear** — horizon more than three tenths of a degree below the horizontal — are 341 stations, 0 of them in Germany. The other 831 are **marginal**: between −0.3° and zero, in the grazing shadow of an edge. Something works there, but at a loss of three to eight decibels depending on the day. Both numbers are given, because only both together describe the site. Of the 107 degrees that are clear, 113 marginal degrees come on top.
+The figure has two halves. **Genuinely clear** — horizon more than three tenths of a degree below the horizontal — are 341 stations, 0 of them in Germany. The other 831 are **marginal**: between −0.3° and zero, in the grazing shadow of an edge. Something works there, but at a loss of three to eight decibels depending on the day. Both numbers are given, because only both together describe the site. By direction it is 107 clear degrees and 113 marginal ones.
 
 ## The antennas
 
@@ -176,9 +175,9 @@ The same array is computed everywhere as the one on the Stuhleck, with **three m
 - **Mast 1**, 10 metres, rotator: two 12JXX2 stacked at 6.9 and 9.7 m, 34° wide, 17.8 dBi.
 - **Mast 3**, 7 metres, no rotator: two stacked 9-element Tonnas at 3.9 and 6.7 m, 44° wide, 14.3 dBi — fixed on one heading.
 
-The headings are not guessed but searched: for Braunsberg they come out at **308° / 280° / 326°** for the DL stack, **4° / 156° / 106°** for the rotator stack and **168°** for the fixed Tonnas.
+The headings are not guessed but searched. With half power on each stack they come out for Braunsberg at **308° / 280° / 326°** on the DL stack and **4° / 156° / 106°** on the rotator stack, with full power on one stack at **298° / 320° / 276°** and **358° / 144° / 96°**; the fixed Tonnas point at **168°**.
 
-Feeding goes through a switch. With the full 1 000 watts on whichever system is being worked, the array reaches **1 172 stations** across the contest (Germany 454, by the DARC list 814). Split across the two rotator stacks, 500 watts each, it is 947; with only three fixed headings per rotator 1 124; spread over all three systems at once only 757 — three directions cost more power than they gain in coverage. The Tonna mast alone adds 20 stations that would otherwise be missing.
+Feeding goes through a switch. With full power on whichever system is being worked, the array reaches **1 172 stations** across the contest (Germany 454, by the DARC list 814, that one with three fixed headings per rotator). Split across the two rotator stacks, half power each, it is 947; with only three fixed headings per rotator 1 124; spread over all three systems at once only 757 — three directions cost more power than they gain in coverage. With fixed headings the Tonna mast alone adds 20 stations that would otherwise be missing.
 
 ## In three dimensions
 
@@ -197,26 +196,19 @@ The same view for every site: the terrain comes from the Austrian lidar survey, 
 
 ## The comparison
 
-![Bar chart of every site in the series with the same array: one bar per site of the stations it reaches, stacked by country](../../../assets/karten/standorte-vergleich-serie.png)
+Checked again on 4 December: the three shortlisted sites, the same array, the same counting rule, the same logs. Both large antennas rotate, full power on whichever system is being worked.
 
-Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with 1 000 watts on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
+Counted on the IARU logs 2024/2025 and the Marconi 2025. **Reached** means: horizon below the horizontal and enough gain for the distance (6 dBi up to 300 km, then 3 dB for every further 100 km).
 
-The count runs on the **IARU logs 2024/2025 and the Marconi 2025**: they record every country alike. The DARC list covers Germany only — it sits in its own column, otherwise every site that looks west wins on the data alone.
+| Site | reached | of which only marginal | Germany | of which only marginal |
+|---|---:|---:|---:|---:|
+| Stuhleck | 1 549 | 373 | 326 | 180 |
+| Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
+| Braunsberg | 1 172 | 831 | 454 | 454 |
 
-| Site | reached | Germany | DARC list | ≤ 500 km | Access |
-|---|---:|---:|---:|---:|---|
-| Stuhleck · 1 770 m | 1 549 | 326 | 569 | 962 | drive to the top |
-| Traisner Hütte · 1 304 m | 1 482 | 569 | 988 | 877 | chairlift, then on foot |
-| Grünberg · 989 m | 1 417 | 700 | 1 271 | 826 | cable car, inn |
-| Feuerkogelhaus · 1 591 m | 1 302 | 588 | 1 056 | 726 | cable car, inn |
-| **Braunsberg** · 337 m | 1 172 | 454 | 814 | 740 | drive to the top |
-| Gaisberg · 1 272 m | 1 055 | 628 | 1 199 | 618 | drive to the top |
-| Hochkar · 1 478 m | 438 | 321 | 559 | 247 | drive to the top |
-| Loser · 1 585 m | 0 | 0 | 0 | 0 | drive to the top |
+**Marginal** means the terrain lies less than three tenths of a degree below the horizontal. Count only the clear directions and the order changes: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
-Braunsberg therefore comes **5 of 8**.
-
-Anyone who knows the earlier articles in this series will find different numbers there: those were computed with the first line-up — one Yagi stack and one quad stack with a 69° beamwidth. Since the choice fell on two narrow 12JXX2 stacks, the order shifts: more gain and less width favours the sites whose stations bunch in one direction, and costs the ones that stand open all round. The fixed Tonnas on mast 3 win part of that width back.
+[The three side by side, with horizon, maps and sites](/en/blog/drei-berge/)
 
 ## The data
 
@@ -225,19 +217,19 @@ Anyone who knows the earlier articles in this series will find different numbers
 | Site | Braunsberg — Parkplatz am Gipfel über Hainburg |
 | Coordinates | 48,15348 N / 16,95733 O · 337 m · JN88LD |
 | Access | road all the way up |
-| Horizon clear | 287°–23°, 78°–182°, 269°–284° |
+| Horizon below 0° (clear or marginal) | 287°–23°, 78°–182°, 269°–284° |
 | Degrees clear / marginal / blocked | 107° / 113° / 140° |
 | Stations ≤ 700 km | 341 clear, 831 marginal, of 1 887 |
 | Germany (IARU) | 0 clear, 454 marginal, of 480 |
 | Germany (DARC list) | 842 below the horizontal of 882 |
 | Array | three masts · mast 1 10 m (2 × 12JXX2 at 6.9/9.7 m, rotator) · mast 2 7 m (2 × 12JXX2 at 3.9/6.7 m, rotator) · mast 3 7 m (2 × 9-el Tonna at 3.9/6.7 m, fixed) |
-| Headings | DL-Stack 308° / 280° / 326° · Rotor-Stack 4° / 156° / 106° · Tonna fest 168° |
-| switched · 1 000 W | 1 172 · ≤ 500 km 740 · DL 454 · with three fixed headings per rotator 1 124 |
-| split · 500 W each | 947 · ≤ 500 km 740 · DL 300 |
-| all three at once · 333 W each | 757 · ≤ 500 km 713 · DL 207 |
+| Headings at half power | DL-Stack 308° / 280° / 326° · Rotor-Stack 4° / 156° / 106° · Tonna fest 168° |
+| switched · full power | 1 172 · ≤ 500 km 740 · DL 454 · with three fixed headings per rotator 1 124 |
+| split · half power each | 947 · ≤ 500 km 740 · DL 300 |
+| all three at once · a third each | 757 · ≤ 500 km 713 · DL 207 |
 | without the Tonna mast | 1 104 instead of 1 124 |
 | Σ kilometres | 505 452 km |
-| strict count | only directions below −0.3°: 297 · ≤ 500 km 240 · DL 0 |
+| strict count | only directions below −0.3°, half power, three fixed headings: 297 · ≤ 500 km 240 · DL 0 |
 
 ## What it means
 
@@ -247,12 +239,12 @@ Timișoara −0.42°, Belgrade −0.30°, Bucharest −0.32°, Brno −0.30°, W
 clear, most of it over flat land. There is enough activity in the Little Hungarian Plain
 and along the Danube during a contest, and the distances count double.
 
-Towards Germany it is the weakest site in the series, and not by a little. **Not one of
+Towards Germany it is the least dependable of the three sites, and not by a little. **Not one of
 the thirty German cities stands genuinely clear:** Munich −0.05°, Passau −0.02°, Stuttgart
 −0.07°, Nuremberg −0.12°, Frankfurt −0.09°, Leipzig −0.13°, Dresden −0.20°, Hamburg −0.21°,
 Berlin −0.24°, Cologne −0.23°. All of them between zero and a quarter of a degree below —
 the Vienna Woods clip every one of those paths. That does not mean nothing works: an edge
-at fifty kilometres costs three to eight decibels depending on the day, and with 1 000 watts
+at fifty kilometres costs three to eight decibels depending on the day, and with full power
 on one stack 454 German stations are in the calculation (814 by the DARC list) that would be reachable elsewhere. But they never arrive cleanly, and a tropo evening helps less here than on a
 mountain that stands free.
 
@@ -262,9 +254,8 @@ metres but kilometres of distance from the Vienna Woods — or a position behind
 
 So anyone running a contest from the Braunsberg turns east and south-east and takes Germany
 for what it is there: a sector you work when conditions play along, not the one you point
-the fixed antenna at. For Germany, [Grünberg](/en/blog/gruenberg-horizont/),
-[Gaisberg](/en/blog/gaisberg-horizont/) and [Feuerkogel](/en/blog/feuerkogel-horizont/)
-remain the addresses.
+the fixed antenna at. For Germany,
+of the three, [Feuerkogel](/en/blog/feuerkogel-horizont/) remains the address.
 
 ## Caveat
 

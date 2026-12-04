@@ -83,6 +83,10 @@ interface UiStrings {
     thHoehe: string;
     thPunkte: string;
   };
+  ruht: {
+    kennzeichen: string; kopf: string; erklaerung: string; hinweis: string;
+    vergleich: string; vergleichText: string;
+  };
   archiv: {
     titel: string;
     beschreibung: string;
@@ -189,6 +193,14 @@ export const ui: Record<Locale, UiStrings> = {
       aktivierungenLede: "Diese Tabelle wird nicht gepflegt. Sie entsteht beim Bauen aus den Kopfdaten der Beiträge — wer einen Beitrag schreibt, hat sie schon geschrieben.",
       thDatum: "Datum", thReferenz: "Referenz", thGipfel: "Gipfel", thHoehe: "Höhe", thPunkte: "Pkt",
     },
+    ruht: {
+      kennzeichen: "zurückgestellt",
+      kopf: "Zurückgestellte Standorte",
+      erklaerung: "Gerechnet, aber nicht mehr in der engeren Wahl.",
+      hinweis: "Dieser Standort ist zurückgestellt. In der engeren Wahl sind Stuhleck, Feuerkogel und Braunsberg.",
+      vergleich: "Stuhleck, Feuerkogel, Braunsberg nebeneinander",
+      vergleichText: "Die drei Standorte der engeren Wahl, nachgerechnet und gegenübergestellt.",
+    },
     archiv: {
       titel: "Archiv — Longpath Blog",
       beschreibung: "Alle Beiträge chronologisch.",
@@ -284,6 +296,14 @@ export const ui: Record<Locale, UiStrings> = {
       aktivierungenLede: "This table isn't maintained by hand. It's generated at build time from each post's front matter — writing the post already writes the row.",
       thDatum: "Date", thReferenz: "Reference", thGipfel: "Summit", thHoehe: "Height", thPunkte: "Pts",
     },
+    ruht: {
+      kennzeichen: "set aside",
+      kopf: "Sites set aside",
+      erklaerung: "Calculated, but no longer on the shortlist.",
+      hinweis: "This site has been set aside. The shortlist is Stuhleck, Feuerkogel and Braunsberg.",
+      vergleich: "Stuhleck, Feuerkogel, Braunsberg side by side",
+      vergleichText: "The three shortlisted sites, checked again and set against each other.",
+    },
     archiv: {
       titel: "Archive — Longpath Blog",
       beschreibung: "All posts, chronologically.",
@@ -378,6 +398,14 @@ export const ui: Record<Locale, UiStrings> = {
       aktivierungenTitel: "Cada cumbre, extraída directamente de las entradas.",
       aktivierungenLede: "Esta tabla no se mantiene a mano. Se genera al compilar a partir de los metadatos de cada entrada — quien escribe una entrada ya ha escrito la fila.",
       thDatum: "Fecha", thReferenz: "Referencia", thGipfel: "Cumbre", thHoehe: "Altura", thPunkte: "Pts",
+    },
+    ruht: {
+      kennzeichen: "descartado",
+      kopf: "Emplazamientos descartados",
+      erklaerung: "Calculados, pero ya fuera de la selección.",
+      hinweis: "Este emplazamiento está descartado. En la selección quedan Stuhleck, Feuerkogel y Braunsberg.",
+      vergleich: "Stuhleck, Feuerkogel, Braunsberg frente a frente",
+      vergleichText: "Los tres emplazamientos seleccionados, revisados y comparados.",
     },
     archiv: {
       titel: "Archivo — Longpath Blog",

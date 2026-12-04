@@ -12,7 +12,9 @@ const lang = (Astro.currentLocale as Locale | undefined) ?? DEFAULT_LOCALE;
 const t = useTranslations(lang);
 const vor = lang === DEFAULT_LOCALE ? "" : `/${lang}`;
 
-const beitraege = await alleBeitraege(lang);
+const alle = await alleBeitraege(lang);
+const beitraege = alle.filter((b) => !b.data.ruht);
+const ruhend = alle.filter((b) => b.data.ruht);
 const [aufmacher, ...rest] = beitraege;
 const marken = schlagworte(beitraege).slice(0, 6);
 const gipfel = alleGipfel(beitraege);
@@ -39,11 +41,27 @@ const gipfel = alleGipfel(beitraege);
       </div>
     )}
 
+    <a class="vergleich" href={`${vor}/blog/drei-berge/`}>
+      <strong>{t.ruht.vergleich}</strong>
+      <span>{t.ruht.vergleichText}</span>
+      <span class="vergleich__pfeil" aria-hidden="true">→</span>
+    </a>
+
     {aufmacher && <PostCard beitrag={aufmacher} gross lang={lang} />}
 
     <section class="posts">
       {rest.map((b) => <PostCard beitrag={b} lang={lang} />)}
     </section>
+
+    {ruhend.length > 0 && (
+      <section class="ruht" aria-labelledby="ruht-kopf">
+        <h2 id="ruht-kopf" class="caps">{t.ruht.kopf}</h2>
+        <p>{t.ruht.erklaerung}</p>
+        <ul>
+          {ruhend.map((b) => <li aria-disabled="true">{b.data.titel}</li>)}
+        </ul>
+      </section>
+    )}
 
     {gipfel.length > 0 && (
       <section class="section">
@@ -103,6 +121,27 @@ const gipfel = alleGipfel(beitraege);
     display: grid; grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
     gap: clamp(1.6rem, 3.6vw, 2.6rem);
     padding-block: clamp(2.5rem, 6vh, 4rem);
+  }
+
+  .vergleich {
+    display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; align-items: center;
+    margin-bottom: clamp(1.6rem, 4vh, 2.6rem); padding: 1rem 1.2rem;
+    background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+    transition: border-color var(--ease);
+  }
+  .vergleich:hover { border-color: var(--sel-border); }
+  .vergleich strong { font-family: var(--ff-cond); font-weight: 500; font-size: clamp(1.15rem, 2.6vw, 1.5rem); color: var(--t1); }
+  .vergleich span { grid-column: 1; color: var(--t4); font-size: .95rem; }
+  .vergleich .vergleich__pfeil { grid-column: 2; grid-row: 1 / span 2; font-size: 1.3rem; color: var(--t3); }
+
+  /* Zurueckgestellt: lesbar, aber nichts zum Anfassen. */
+  .ruht { padding-block: clamp(1.6rem, 4vh, 2.4rem); border-top: 1px solid var(--border-fine); color: var(--t6); }
+  .ruht h2 { margin: 0 0 .5rem; color: var(--t5); }
+  .ruht p { margin: 0 0 .8rem; font-size: .9rem; }
+  .ruht ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+  .ruht li {
+    font-size: .88rem; padding: .35rem .7rem; cursor: default;
+    border: 1px dashed var(--border); border-radius: var(--radius-s);
   }
 
   .section { padding-block: clamp(3rem, 8vh, 5.5rem); border-top: 1px solid var(--border-fine); }

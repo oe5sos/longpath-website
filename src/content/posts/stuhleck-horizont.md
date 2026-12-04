@@ -25,7 +25,7 @@ Der Standpunkt ist der Parkplatz beim Haus, 47,57444 N / 15,79055 O, Locator JN7
 
 ![Polardiagramm des Radiohorizonts vom Stuhleck: von 11° über Osten und Süden bis 226° durchgehend grün und unter −0,3°, nach Westen bernstein, nach Nordwesten und Norden kurze rote Zacken bis +0,8°](../../assets/karten/stuhleck-horizont-rundum-karte.png)
 
-**Von 11° bis 226° ist der Horizont frei**, 215 Grad am Stück, und zwar nicht knapp: −0,3° bis −1,1° unter der Waagrechten. Was ihn bildet, steht weit weg — der Altvater in 298 Kilometern, die Große Fatra in 286, die Niedere Tatra in 322, der Papuk in 269, der Snežnik in 243. Wien liegt bei −1,04°, Bratislava bei −1,07°, Budapest bei −1,05°, Belgrad bei −1,11°, Zagreb bei −0,88°, Ljubljana bei −0,52°, Graz bei −0,75°. Das ist kein Fenster, das ist ein halber Kreis.
+**Von 11° bis 226° ist der Horizont frei**, 215 Grad fast am Stück (nur bei 118°, 215° und 216° wird es knapp), und zwar nicht knapp: −0,3° bis −1,1° unter der Waagrechten. Was ihn bildet, steht weit weg — der Altvater in 298 Kilometern, die Große Fatra in 286, die Niedere Tatra in 322, der Papuk in 269, der Snežnik in 243. Wien liegt bei −1,04°, Bratislava bei −1,07°, Budapest bei −1,05°, Belgrad bei −1,11°, Zagreb bei −0,88°, Ljubljana bei −0,52°, Graz bei −0,75°. Das ist kein Fenster, das ist ein halber Kreis.
 
 | Richtung | Was den Horizont setzt | Entfernung | Winkel |
 |---|---|---|---|
@@ -116,16 +116,16 @@ gerade abdeckt, sondern was die Antenne über den ganzen Contest erreicht.
 
 | Mast 1, Rotor dreht | 2 × 12JXX2 | Vierfachquad | Unterschied |
 |---|---:|---:|---:|
-| 1 000 W · Stationen | 1 636 | 1 178 | +458 |
-| 1 000 W · Σ Kilometer | 691 031 | 408 844 | +282 187 |
-| 500 W · Stationen | 1 224 | 859 | +365 |
-| 500 W · Σ Kilometer | 438 146 | 250 058 | +188 088 |
-| 500 W · jenseits 500 km | 233 | 0 | +233 |
+| volle Leistung · Stationen | 1 636 | 1 178 | +458 |
+| volle Leistung · Σ Kilometer | 691 031 | 408 844 | +282 187 |
+| halbe Leistung · Stationen | 1 224 | 859 | +365 |
+| halbe Leistung · Σ Kilometer | 438 146 | 250 058 | +188 088 |
+| halbe Leistung · jenseits 500 km | 233 | 0 | +233 |
 
 **Bis 300 Kilometer sind beide gleich** — 432 Stationen hier wie dort. Dort reicht der Gewinn so oder so.
 Darüber zieht der Gewinn davon: Die Reichweitenregel verlangt 6 dBi bis 300 km und danach 3 dB je weitere
 100 km. Damit trägt der 12JXX2-Stack mit voller Leistung bis 693 Kilometer, der Quad bis 583 — und mit
-halber Leistung nur bis 483. **Mit 500 Watt erreicht der Quad-Stack jenseits von 500 Kilometern keine einzige
+halber Leistung nur bis 483. **Mit halber Leistung erreicht der Quad-Stack jenseits von 500 Kilometern keine einzige
 Station mehr**, der 12JXX2-Stack dort noch 233.
 
 Eine Stellung für sich betrachtet sieht es anders aus: Über alle Stellungspaare gemittelt hat der Quad
@@ -248,7 +248,7 @@ Beide Karten als PDF: [Zoom 180 km](/karten/stuhleck-horizont-zoom-180km.pdf) mi
 
 Von den 2 003 Stationen, die in den Logs bis 700 Kilometer auftauchen, stehen **1 647 über dem Horizont** — Deutschland 326 von 513. Das ist die Obergrenze: mehr kann keine Antenne herausholen, egal wie groß sie ist.
 
-Die Zahl hat aber zwei Hälften. **Wirklich frei** — der Horizont liegt mehr als drei Zehntelgrad unter der Waagrechten — sind 1 256 Stationen, davon 146 in Deutschland. Die übrigen 391 liegen **knapp**: zwischen −0,3° und null, also im Streifschatten einer Kante. Dort geht etwas, aber mit Verlust — drei bis acht Dezibel, je nach Tag. Der Beitrag nennt beide Zahlen, weil nur beide zusammen den Platz beschreiben. Von den 248 Grad, die frei sind, kommen 64 Grad knappe dazu.
+Die Zahl hat aber zwei Hälften. **Wirklich frei** — der Horizont liegt mehr als drei Zehntelgrad unter der Waagrechten — sind 1 256 Stationen, davon 146 in Deutschland. Die übrigen 391 liegen **knapp**: zwischen −0,3° und null, also im Streifschatten einer Kante. Dort geht etwas, aber mit Verlust — drei bis acht Dezibel, je nach Tag. Der Beitrag nennt beide Zahlen, weil nur beide zusammen den Platz beschreiben. Bei den Richtungen sind es 248 freie Grad und 64 knappe.
 
 ## Die Anlage
 
@@ -260,9 +260,9 @@ Gerechnet ist überall dieselbe Anlage wie am Stuhleck, mit **drei Masten**:
 - **Mast 1**, 10 Meter, Rotor: zwei 12JXX2 gestockt auf 6,9 und 9,7 m, 34° breit, 17,8 dBi.
 - **Mast 3**, 7 Meter, ohne Rotor: zwei gestockte 9-Element-Tonna auf 3,9 und 6,7 m, 44° breit, 14,3 dBi — fest auf eine Richtung.
 
-Die Stellungen sind nicht geraten, sondern gesucht: Für Stuhleck fallen sie auf **300° / 340° / 290°** am DL-Stack, **32° / 218° / 158°** am Rotor-Stack und **90°** für die festen Tonnas.
+Die Stellungen sind nicht geraten, sondern gesucht. Bei halber Leistung je Stack fallen sie für Stuhleck auf **300° / 340° / 290°** am DL-Stack und **32° / 218° / 158°** am Rotor-Stack, bei voller Leistung auf einem Stack auf **310° / 330° / 292°** und **38° / 218° / 152°**; die festen Tonnas stehen auf **90°**. Das ist die gemeinsame Vergleichsrechnung; der Bauplan weiter oben ist davon unabhängig.
 
-Gespeist wird über einen Umschalter. Liegen die vollen 1 000 Watt auf dem System, auf dem gerade gearbeitet wird, und drehen die beiden Rotoren über den Contest, kommt die Anlage auf **1 549 Stationen** (Deutschland 326, nach der DARC-Liste 569). Teilt man die Leistung auf die beiden Rotor-Stacks, also 500 Watt je Stack, sind es 1 157; mit nur drei festen Stellungen je Rotor 1 298; auf alle drei Systeme zugleich verteilt nur noch 804 — drei Richtungen kosten mehr Leistung, als sie an Fläche bringen. Der Tonna-Mast allein steuert 75 Stationen bei, die ohne ihn fehlen würden.
+Gespeist wird über einen Umschalter. Liegt die volle Leistung auf dem System, auf dem gerade gearbeitet wird, und drehen die beiden Rotoren über den Contest, kommt die Anlage auf **1 549 Stationen** (Deutschland 326, nach der DARC-Liste 569, diese mit drei festen Stellungen je Rotor). Teilt man die Leistung auf die beiden Rotor-Stacks, also die halbe je Stack, sind es 1 157; mit nur drei festen Stellungen je Rotor 1 298; auf alle drei Systeme zugleich verteilt nur noch 804 — drei Richtungen kosten mehr Leistung, als sie an Fläche bringen. Bei festen Stellungen steuert der Tonna-Mast allein 75 Stationen bei, die ohne ihn fehlen würden.
 
 ## In drei Dimensionen
 
@@ -283,26 +283,19 @@ Das Orthofoto von basemap.at liegt auf dem Laserscan-Gelände, ein Pixel ist zwa
 
 ## Der Vergleich
 
-![Balkendiagramm aller Standorte der Reihe mit derselben Anlage: je Standort ein Balken der erreichbaren Stationen, nach Ländern gestapelt](../../assets/karten/standorte-vergleich-serie.png)
+Nachgerechnet am 4. Dezember: die drei Standorte der engeren Wahl, dieselbe Anlage, dieselbe Zählregel, dieselben Logs. Beide großen Antennen drehen, volle Leistung auf dem System, mit dem gearbeitet wird.
 
-Alle Standorte dieser Reihe mit **derselben Anlage, derselben Zählregel und denselben Logs** — nur so sind die Zahlen vergleichbar. Erreichbar heißt: Horizont unter der Waagrechten und genug Gewinn für die Entfernung (6 dBi bis 300 km, danach 3 dB je weitere 100 km), bei 1 000 Watt auf dem System, mit dem gerade gearbeitet wird. **Beide großen Antennen hängen am Rotor** — gezählt wird deshalb, was über den ganzen Contest erreichbar ist, nicht was eine feste Stellung gerade abdeckt.
+Gezählt wird auf den IARU-Logs 2024/2025 und dem Marconi 2025. **Erreichbar** heißt: Horizont unter der Waagrechten und genug Gewinn für die Entfernung (6 dBi bis 300 km, danach 3 dB je weitere 100 km).
 
-Gezählt wird auf den **IARU-Logs 2024/2025 und dem Marconi 2025**: die erfassen jedes Land gleich. Die DARC-Liste deckt nur Deutschland ab — sie steht als eigene Spalte daneben, sonst gewinnt jeder Standort, der nach Westen schaut, allein durch die Datenlage.
+| Standort | erreichbar | davon nur knapp | Deutschland | davon nur knapp |
+|---|---:|---:|---:|---:|
+| Stuhleck | 1 549 | 373 | 326 | 180 |
+| Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
+| Braunsberg | 1 172 | 831 | 454 | 454 |
 
-| Standort | erreichbar | Deutschland | DARC-Liste | ≤ 500 km | Zugang |
-|---|---:|---:|---:|---:|---|
-| **Stuhleck** · 1 770 m | 1 549 | 326 | 569 | 962 | Auto bis oben |
-| Traisner Hütte · 1 304 m | 1 482 | 569 | 988 | 877 | Sessellift, dann zu Fuß |
-| Grünberg · 989 m | 1 417 | 700 | 1 271 | 826 | Seilbahn, Gasthaus |
-| Feuerkogelhaus · 1 591 m | 1 302 | 588 | 1 056 | 726 | Seilbahn, Gasthaus |
-| Braunsberg · 337 m | 1 172 | 454 | 814 | 740 | Auto bis oben |
-| Gaisberg · 1 272 m | 1 055 | 628 | 1 199 | 618 | Auto bis oben |
-| Hochkar · 1 478 m | 438 | 321 | 559 | 247 | Auto bis oben |
-| Loser · 1 585 m | 0 | 0 | 0 | 0 | Auto bis oben |
+**Knapp** heißt: das Gelände liegt weniger als drei Zehntelgrad unter der Waagrechten. Zählt man nur die freien Richtungen, dreht sich die Reihenfolge: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
-Stuhleck steht damit auf **Platz 1 von 8**.
-
-Wer die älteren Beiträge dieser Reihe kennt, findet dort andere Zahlen: Die wurden mit der ersten Bestückung gerechnet — ein Yagi-Stack und ein Vierfachquad-Stack mit 69° Keulenbreite. Seit die Wahl auf zwei schmale 12JXX2-Stacks gefallen ist, verschiebt sich die Reihenfolge: Mehr Gewinn, weniger Breite bevorzugt die Standorte, deren Stationen in einer Richtung gebündelt liegen, und kostet die, die rundum offen sind. Die festen Tonnas auf Mast 3 holen einen Teil dieser Breite zurück.
+[Die drei nebeneinander, mit Horizont, Karten und Plätzen](/blog/drei-berge/)
 
 ## Die Daten
 
@@ -311,25 +304,25 @@ Wer die älteren Beiträge dieser Reihe kennt, findet dort andere Zahlen: Die wu
 | Standort | Stuhleck — Gipfelparkplatz beim Alois-Günther-Haus |
 | Koordinaten | 47,57444 N / 15,79055 O · 1 770 m · JN77VN |
 | Zugang | Straße bis zum Platz |
-| Horizont frei | 345°–1°, 9°–251°, 264°–273°, 289°–310° … |
+| Horizont unter 0° (frei oder knapp) | 345°–1°, 9°–251°, 264°–273°, 289°–310° … |
 | Grad frei / knapp / zu | 248° / 64° / 48° |
 | Stationen ≤ 700 km | 1 256 frei, 391 knapp, von 2 003 |
 | Deutschland (IARU) | 146 frei, 180 knapp, von 513 |
 | Deutschland (DARC-Liste) | 605 unter der Waagrechten von 943 |
 | Anlage | drei Masten · Mast 1 10 m (2 × 12JXX2 auf 6,9/9,7 m, Rotor) · Mast 2 7 m (2 × 12JXX2 auf 3,9/6,7 m, Rotor) · Mast 3 7 m (2 × 9-el-Tonna auf 3,9/6,7 m, fest) |
-| Stellungen | DL-Stack 300° / 340° / 290° · Rotor-Stack 32° / 218° / 158° · Tonna fest 90° |
-| umgeschaltet · 1 000 W | 1 549 · ≤ 500 km 962 · DL 326 · mit drei festen Stellungen je Rotor 1 298 |
-| geteilt · je 500 W | 1 157 · ≤ 500 km 932 · DL 202 |
-| alle drei zugleich · je 333 W | 804 · ≤ 500 km 768 · DL 131 |
+| Stellungen bei halber Leistung | DL-Stack 300° / 340° / 290° · Rotor-Stack 32° / 218° / 158° · Tonna fest 90° |
+| umgeschaltet · volle Leistung | 1 549 · ≤ 500 km 962 · DL 326 · mit drei festen Stellungen je Rotor 1 298 |
+| geteilt · halbe Leistung je Stack | 1 157 · ≤ 500 km 932 · DL 202 |
+| alle drei zugleich · je ein Drittel | 804 · ≤ 500 km 768 · DL 131 |
 | ohne den Tonna-Mast | 1 223 statt 1 298 |
 | Σ Kilometer | 656 878 km |
-| mit strengem Maß | nur Richtungen unter −0,3°: 737 · ≤ 500 km 611 · DL 71 |
+| mit strengem Maß | nur Richtungen unter −0,3°, halbe Leistung, drei feste Stellungen: 737 · ≤ 500 km 611 · DL 71 |
 
 ## Was das heißt
 
-Das Stuhleck ist der Standort dieser Reihe mit dem breitesten Horizont: 248 von 360 Grad liegen mehr als drei Zehntelgrad unter der Waagrechten, achtzehn Länder sind frei erreichbar, und der Platz ist mit dem Auto erreichbar. Was fehlt, ist Deutschland: Rax, Schneeberg, Schneealpe und Hochschwab stehen zwischen 274° und 344° mit bis zu +0,8° im Weg, und dahinter liegt die Masse der deutschen Stationen.
+Das Stuhleck ist der Standort dieser Reihe mit dem breitesten Horizont: 248 von 360 Grad liegen mehr als drei Zehntelgrad unter der Waagrechten, achtzehn Länder sind frei erreichbar, und der Platz ist mit dem Auto erreichbar. Was fehlt, ist Deutschland: Hochschwab, Schneealpe, Rax und Schneeberg stehen zwischen 274° und 8° mit bis zu +0,8° im Weg, und dahinter liegt die Masse der deutschen Stationen.
 
-Für einen Contest heißt das: Der Stuhleck gewinnt über die Summe — Italien, Kroatien, Slowenien, Ungarn, Slowakei, Polen, Tschechien — und verliert gegen [Grünberg](/blog/gruenberg-horizont/), [Gaisberg](/blog/gaisberg-horizont/) und [Feuerkogel](/blog/feuerkogel-horizont/), sobald nur Deutschland zählt. Mit der Anlage aus drei Masten und 1 000 Watt auf dem jeweils arbeitenden System sind es 1 549 Stationen, davon 962 innerhalb von 500 Kilometern — mit nur drei festen Stellungen je Rotor wären es 1 298.
+Für einen Contest heißt das: Der Stuhleck gewinnt über die Summe — Italien, Kroatien, Slowenien, Ungarn, Slowakei, Polen, Tschechien — und verliert gegen den [Feuerkogel](/blog/feuerkogel-horizont/), sobald nur Deutschland zählt. Mit der Anlage aus drei Masten und voller Leistung auf dem jeweils arbeitenden System sind es 1 549 Stationen, davon 962 innerhalb von 500 Kilometern — mit nur drei festen Stellungen je Rotor wären es 1 298.
 
 ## Vorbehalt
 

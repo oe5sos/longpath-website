@@ -7,6 +7,7 @@ aufmacherAlt: "Dark map 700 kilometres around the Grünberg with national border
 aufmacherRef: "989 m · JN67VV"
 aufmacherFormat: "breit"
 schlagworte: ["2026", "Traunsee", "Contest", "Site"]
+ruht: true
 ---
 
 After the [Feuerkogel](/en/blog/feuerkogel-horizont/), the mountain on the other side of the lake: the **Grünberg above Gmunden**, **989 metres**, JN67VV. Not a peak, a ridge — ten minutes up by cable car from Gmunden, the inn stands at the top end. I calculated for the spot **a hundred metres west behind the inn**, because of all points on the ridge it has the freest view to the west. It makes little difference: the whole top lies within two hundredths of a degree.
@@ -132,7 +133,7 @@ The same array is computed everywhere as the one on the Stuhleck, with **three m
 
 The headings are not guessed but searched: for Grünberg they come out at **304° / 346° / 286°** for the DL stack, **42° / 70° / 16°** for the rotator stack and **250°** for the fixed Tonnas.
 
-Feeding goes through a switch. With the full 1 000 watts on whichever system is being worked, the array reaches **1 417 stations** across the contest (Germany 700, by the DARC list 1 271). Split across the two rotator stacks, 500 watts each, it is 1 132; with only three fixed headings per rotator 1 376; spread over all three systems at once only 869 — three directions cost more power than they gain in coverage. The Tonna mast alone adds 3 stations that would otherwise be missing.
+Feeding goes through a switch. With full power on whichever system is being worked, the array reaches **1 417 stations** across the contest (Germany 700, by the DARC list 1 271). Split across the two rotator stacks, half power each, it is 1 132; with only three fixed headings per rotator 1 376; spread over all three systems at once only 869 — three directions cost more power than they gain in coverage. The Tonna mast alone adds 3 stations that would otherwise be missing.
 
 ## In three dimensions
 
@@ -154,7 +155,7 @@ The same view for every site: the terrain comes from the Austrian lidar survey, 
 
 ![Bar chart of every site in the series with the same array: one bar per site of the stations it reaches, stacked by country](../../../assets/karten/standorte-vergleich-serie.png)
 
-Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with 1 000 watts on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
+Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with full power on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
 
 The count runs on the **IARU logs 2024/2025 and the Marconi 2025**: they record every country alike. The DARC list covers Germany only — it sits in its own column, otherwise every site that looks west wins on the data alone.
 
@@ -187,9 +188,9 @@ Anyone who knows the earlier articles in this series will find different numbers
 | Germany (DARC list) | 1 324 below the horizontal of 1 325 |
 | Array | three masts · mast 1 10 m (2 × 12JXX2 at 6.9/9.7 m, rotator) · mast 2 7 m (2 × 12JXX2 at 3.9/6.7 m, rotator) · mast 3 7 m (2 × 9-el Tonna at 3.9/6.7 m, fixed) |
 | Headings | DL-Stack 304° / 346° / 286° · Rotor-Stack 42° / 70° / 16° · Tonna fest 250° |
-| switched · 1 000 W | 1 417 · ≤ 500 km 826 · DL 700 · with three fixed headings per rotator 1 376 |
-| split · 500 W each | 1 132 · ≤ 500 km 826 · DL 544 |
-| all three at once · 333 W each | 869 · ≤ 500 km 809 · DL 407 |
+| switched · full power | 1 417 · ≤ 500 km 826 · DL 700 · with three fixed headings per rotator 1 376 |
+| split · half power each | 1 132 · ≤ 500 km 826 · DL 544 |
+| all three at once · a third each | 869 · ≤ 500 km 809 · DL 407 |
 | without the Tonna mast | 1 373 instead of 1 376 |
 | Σ kilometres | 623 181 km |
 | strict count | only directions below −0.3°: 836 · ≤ 500 km 634 · DL 416 |

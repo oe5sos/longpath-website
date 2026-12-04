@@ -7,6 +7,7 @@ aufmacherAlt: "Dark map 700 kilometres around the Loser car park with national b
 aufmacherRef: "1,585 m · JN67VP"
 aufmacherFormat: "breit"
 schlagworte: ["2026", "Ausseerland", "Contest", "Site"]
+ruht: true
 ---
 
 The third site after the [Feuerkogel](/en/blog/feuerkogel-horizont/) and the [Grünberg](/en/blog/gruenberg-horizont/), and the first with a road: the **Loser Panoramastraße** climbs from Altaussee to **1,585 metres**, at the top a car park with a turning area, the mountain restaurant, the top station of the Panoramabahn gondola. Below it, at the Loserhütte, a second car park at 1,506 metres. Drive up, set up, done — that was the idea.
@@ -177,7 +178,7 @@ Of the 2 120 stations in the logs, **not a single one is above the horizon**. 
 
 ![Sheet “The antenna array”: polar chart of the stations within 500 kilometres of Loser, stacked by country in ten-degree bins, with the three headings of the DL stack and the three of the rotator stack](../../../assets/karten/loser-anlage.png)
 
-The array that stands on the Stuhleck gets nowhere here: three masts, two rotators, 1 000 watts — and not one station, because the horizon is above the horizontal in every direction. The figure is shown anyway so the comparison stays honest.
+The array that stands on the Stuhleck gets nowhere here: three masts, two rotators, full power — and not one station, because the horizon is above the horizontal in every direction. The figure is shown anyway so the comparison stays honest.
 
 ## In three dimensions
 
@@ -199,7 +200,7 @@ The same view for every site: the terrain comes from the Austrian lidar survey, 
 
 ![Bar chart of every site in the series with the same array: one bar per site of the stations it reaches, stacked by country](../../../assets/karten/standorte-vergleich-serie.png)
 
-Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with 1 000 watts on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
+Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with full power on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
 
 The count runs on the **IARU logs 2024/2025 and the Marconi 2025**: they record every country alike. The DARC list covers Germany only — it sits in its own column, otherwise every site that looks west wins on the data alone.
 
@@ -232,9 +233,9 @@ Anyone who knows the earlier articles in this series will find different numbers
 | Germany (DARC list) | 0 below the horizontal of 1 287 |
 | Array | three masts · mast 1 10 m (2 × 12JXX2 at 6.9/9.7 m, rotator) · mast 2 7 m (2 × 12JXX2 at 3.9/6.7 m, rotator) · mast 3 7 m (2 × 9-el Tonna at 3.9/6.7 m, fixed) |
 | Headings | — |
-| switched · 1 000 W | 0 · ≤ 500 km 0 · DL 0 · with three fixed headings per rotator 0 |
-| split · 500 W each | 0 · ≤ 500 km 0 · DL 0 |
-| all three at once · 333 W each | 0 · ≤ 500 km 0 · DL 0 |
+| switched · full power | 0 · ≤ 500 km 0 · DL 0 · with three fixed headings per rotator 0 |
+| split · half power each | 0 · ≤ 500 km 0 · DL 0 |
+| all three at once · a third each | 0 · ≤ 500 km 0 · DL 0 |
 | without the Tonna mast | 0 instead of 0 |
 | Σ kilometres | 0 km |
 | strict count | only directions below −0.3°: 0 · ≤ 500 km 0 · DL 0 |

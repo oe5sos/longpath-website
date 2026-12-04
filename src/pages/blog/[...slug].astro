@@ -9,15 +9,20 @@ import { DEFAULT_LOCALE, LOCALE_TAG, type Locale } from "../../i18n/ui";
 
 export async function getStaticPaths() {
   const beitraege = await alleBeitraege();
-  return beitraege.map((beitrag, i) => ({
+  const aktiv = beitraege.filter((b) => !b.data.ruht);
+  return beitraege.map((beitrag) => {
+    // Blaettern fuehrt nur durch die aktiven Beitraege; ein ruhender hat keine Nachbarn.
+    const i = aktiv.indexOf(beitrag);
+    return {
     params: { slug: beitrag.id },
     props: {
       beitrag,
       // Neuere zuerst sortiert: [i-1] ist der neuere, [i+1] der aeltere.
-      neuer: beitraege[i - 1],
-      aelter: beitraege[i + 1],
-    },
-  }));
+      neuer: i < 0 ? undefined : aktiv[i - 1],
+      aelter: i < 0 ? undefined : aktiv[i + 1],
+      },
+    };
+  });
 }
 
 interface Props { beitrag: Beitrag; neuer?: Beitrag; aelter?: Beitrag; }
@@ -48,6 +53,13 @@ const zeigeGitter = gipfel.length > 0 && gefuellt.length > 0;
 
 <Base titel={`${d.titel} — Longpath Blog`} beschreibung={d.vorspann} raum="blog">
   <article class="article wrap">
+
+    {d.ruht && (
+      <p class="ruhthinweis" role="note">
+        <span class="caps">{t.ruht.kennzeichen}</span>
+        {t.ruht.hinweis} <a href={`${lang === "de" ? "" : "/" + lang}/blog/drei-berge/`}>{t.ruht.vergleich}</a>
+      </p>
+    )}
 
     <header class="head">
       {gipfel.length > 0 && (
@@ -111,6 +123,12 @@ const zeigeGitter = gipfel.length > 0 && gefuellt.length > 0;
 </Base>
 
 <style>
+  .ruhthinweis {
+    max-width: var(--measure); margin: 1.6rem auto 0; padding: .8rem 1rem;
+    display: flex; flex-direction: column; gap: .3rem; font-size: .95rem; color: var(--t3);
+    border: 1px dashed var(--border-2); border-radius: var(--radius);
+  }
+  .ruhthinweis a { color: var(--t2); border-bottom: 1px solid var(--border-2); width: fit-content; }
   .article { padding-bottom: clamp(3rem, 8vh, 5rem); }
 
   .head {

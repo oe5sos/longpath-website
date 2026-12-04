@@ -1,12 +1,12 @@
 import rss from "@astrojs/rss";
 import type { APIContext } from "astro";
-import { alleBeitraege, blossId } from "../../../lib/sota";
+import { aktiveBeitraege, blossId } from "../../../lib/sota";
 import { ui, LOCALE_TAG } from "../../../i18n/ui";
 
 const lang = "es" as const;
 
 export async function GET(context: APIContext) {
-  const beitraege = await alleBeitraege(lang);
+  const beitraege = await aktiveBeitraege(lang);
   return rss({
     title: ui[lang].blogIndex.titel,
     description: ui[lang].blogIndex.beschreibung,

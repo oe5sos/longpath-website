@@ -7,6 +7,7 @@ aufmacherAlt: "Mapa oscuro de 700 kilómetros alrededor del Grünberg con fronte
 aufmacherRef: "989 m · JN67VV"
 aufmacherFormat: "breit"
 schlagworte: ["2026", "Traunsee", "Concurso", "Emplazamiento"]
+ruht: true
 ---
 
 Después del [Feuerkogel](/es/blog/feuerkogel-horizont/), la montaña del otro lado del lago: el **Grünberg sobre Gmunden**, **989 metros**, JN67VV. No es una cumbre sino un lomo — diez minutos en teleférico desde Gmunden, la hostería está en el extremo superior. Calculé para el punto **cien metros al oeste detrás de la casa**, porque de todos los puntos del lomo es el que tiene la vista más libre hacia el oeste. Tampoco cambia mucho: toda la loma queda dentro de dos centésimas de grado.
@@ -132,7 +133,7 @@ En todos los emplazamientos se calcula la misma instalación que en el Stuhleck,
 
 Las posiciones no están supuestas, sino buscadas: para Grünberg salen **304° / 346° / 286°** en la pila DL, **42° / 70° / 16°** en la pila del rotor y **250°** para las Tonna fijas.
 
-La alimentación pasa por un conmutador. Con los 1 000 vatios completos en el sistema con el que se trabaja y girando ambos rotores a lo largo del concurso, la instalación alcanza **1 417 estaciones** (Alemania 700, según la lista DARC 1 271). Repartida entre las dos pilas con rotor, 500 vatios cada una, son 1 132; con solo tres posiciones fijas por rotor 1 376; repartida entre los tres sistemas a la vez, solo 869 — tres direcciones cuestan más potencia de la que aportan en cobertura. El mástil con las Tonna aporta por sí solo 3 estaciones que de otro modo faltarían.
+La alimentación pasa por un conmutador. Con la potencia completa en el sistema con el que se trabaja y girando ambos rotores a lo largo del concurso, la instalación alcanza **1 417 estaciones** (Alemania 700, según la lista DARC 1 271). Repartida entre las dos pilas con rotor, media potencia cada una, son 1 132; con solo tres posiciones fijas por rotor 1 376; repartida entre los tres sistemas a la vez, solo 869 — tres direcciones cuestan más potencia de la que aportan en cobertura. El mástil con las Tonna aporta por sí solo 3 estaciones que de otro modo faltarían.
 
 ## En tres dimensiones
 
@@ -154,7 +155,7 @@ La misma vista para cada emplazamiento: el terreno procede del escaneo láser de
 
 ![Diagrama de barras de todos los emplazamientos de la serie con la misma instalación: una barra por emplazamiento con las estaciones alcanzables, apiladas por país](../../../assets/karten/standorte-vergleich-serie.png)
 
-Todos los emplazamientos de la serie con **la misma instalación, la misma regla de recuento y los mismos registros** — solo así las cifras son comparables. Alcanzable significa: horizonte por debajo de la horizontal y ganancia suficiente para la distancia (6 dBi hasta 300 km, después 3 dB por cada 100 km), con 1 000 vatios en el sistema con el que se trabaja. **Las dos antenas grandes van sobre rotor** — por eso se cuenta lo alcanzable a lo largo de todo el concurso, no lo que cubre una posición fija.
+Todos los emplazamientos de la serie con **la misma instalación, la misma regla de recuento y los mismos registros** — solo así las cifras son comparables. Alcanzable significa: horizonte por debajo de la horizontal y ganancia suficiente para la distancia (6 dBi hasta 300 km, después 3 dB por cada 100 km), con la potencia completa en el sistema con el que se trabaja. **Las dos antenas grandes van sobre rotor** — por eso se cuenta lo alcanzable a lo largo de todo el concurso, no lo que cubre una posición fija.
 
 El recuento se hace sobre los **registros IARU 2024/2025 y el Marconi 2025**: registran todos los países por igual. La lista DARC cubre solo Alemania — va en columna aparte, si no, cualquier emplazamiento que mire al oeste gana solo por los datos.
 
@@ -187,9 +188,9 @@ Quien conozca los artículos anteriores de la serie encontrará allí otras cifr
 | Alemania (lista DARC) | 1 324 por debajo de la horizontal de 1 325 |
 | Instalación | tres mástiles · mástil 1 10 m (2 × 12JXX2 a 6,9/9,7 m, rotor) · mástil 2 7 m (2 × 12JXX2 a 3,9/6,7 m, rotor) · mástil 3 7 m (2 × Tonna 9 el a 3,9/6,7 m, fijo) |
 | Posiciones | DL-Stack 304° / 346° / 286° · Rotor-Stack 42° / 70° / 16° · Tonna fest 250° |
-| conmutada · 1 000 W | 1 417 · ≤ 500 km 826 · DL 700 · con tres posiciones fijas por rotor 1 376 |
-| repartida · 500 W cada una | 1 132 · ≤ 500 km 826 · DL 544 |
-| las tres a la vez · 333 W | 869 · ≤ 500 km 809 · DL 407 |
+| conmutada · potencia completa | 1 417 · ≤ 500 km 826 · DL 700 · con tres posiciones fijas por rotor 1 376 |
+| repartida · media potencia cada una | 1 132 · ≤ 500 km 826 · DL 544 |
+| las tres a la vez · un tercio cada una | 869 · ≤ 500 km 809 · DL 407 |
 | sin el mástil de las Tonna | 1 373 en vez de 1 376 |
 | Σ kilómetros | 623 181 km |
 | recuento estricto | solo direcciones por debajo de −0,3°: 836 · ≤ 500 km 634 · DL 416 |

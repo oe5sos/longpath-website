@@ -128,7 +128,7 @@ Both maps as PDF, to zoom into and print: [zoom 180 km](/karten/feuerkogelhaus-h
 
 Of the 2 130 stations that appear in the logs within 700 kilometres, **1 302 are above the horizon** — Germany 588 of 699. That is the ceiling: no antenna, however large, gets past it.
 
-The figure has two halves. **Genuinely clear** — horizon more than three tenths of a degree below the horizontal — are 1 269 stations, 588 of them in Germany. The other 33 are **marginal**: between −0.3° and zero, in the grazing shadow of an edge. Something works there, but at a loss of three to eight decibels depending on the day. Both numbers are given, because only both together describe the site. Of the 154 degrees that are clear, 13 marginal degrees come on top.
+The figure has two halves. **Genuinely clear** — horizon more than three tenths of a degree below the horizontal — are 1 269 stations, 588 of them in Germany. The other 33 are **marginal**: between −0.3° and zero, in the grazing shadow of an edge. Something works there, but at a loss of three to eight decibels depending on the day. Both numbers are given, because only both together describe the site. By direction it is 154 clear degrees and 13 marginal ones.
 
 ## The antennas
 
@@ -140,9 +140,9 @@ The same array is computed everywhere as the one on the Stuhleck, with **three m
 - **Mast 1**, 10 metres, rotator: two 12JXX2 stacked at 6.9 and 9.7 m, 34° wide, 17.8 dBi.
 - **Mast 3**, 7 metres, no rotator: two stacked 9-element Tonnas at 3.9 and 6.7 m, 44° wide, 14.3 dBi — fixed on one heading.
 
-The headings are not guessed but searched: for Feuerkogelhaus they come out at **338° / 306° / 0°** for the DL stack, **50° / 82° / 20°** for the rotator stack and **94°** for the fixed Tonnas.
+The headings are not guessed but searched. With half power on each stack they come out for Feuerkogelhaus at **338° / 306° / 0°** on the DL stack and **50° / 82° / 20°** on the rotator stack, with full power on one stack at **322° / 344° / 308°** and **48° / 74° / 18°**; the fixed Tonnas point at **94°**. This is the common comparison calculation; the build plan in [the antenna post](/en/blog/feuerkogel-antennen/) and in the 3D scene is independent of it.
 
-Feeding goes through a switch. With the full 1 000 watts on whichever system is being worked, the array reaches **1 302 stations** across the contest (Germany 588, by the DARC list 1 056). Split across the two rotator stacks, 500 watts each, it is 998; with only three fixed headings per rotator 1 258; spread over all three systems at once only 782 — three directions cost more power than they gain in coverage. The Tonna mast alone adds 4 stations that would otherwise be missing.
+Feeding goes through a switch. With full power on whichever system is being worked, the array reaches **1 302 stations** across the contest (Germany 588, by the DARC list 1 056, that one with three fixed headings per rotator). Split across the two rotator stacks, half power each, it is 998; with only three fixed headings per rotator 1 258; spread over all three systems at once only 782 — three directions cost more power than they gain in coverage. With fixed headings the Tonna mast alone adds 4 stations that would otherwise be missing.
 
 ## In three dimensions
 
@@ -163,26 +163,19 @@ The scene shows the summit as the laser scan knows it: the inn, the Christophoru
 
 ## The comparison
 
-![Bar chart of every site in the series with the same array: one bar per site of the stations it reaches, stacked by country](../../../assets/karten/standorte-vergleich-serie.png)
+Checked again on 4 December: the three shortlisted sites, the same array, the same counting rule, the same logs. Both large antennas rotate, full power on whichever system is being worked.
 
-Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with 1 000 watts on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
+Counted on the IARU logs 2024/2025 and the Marconi 2025. **Reached** means: horizon below the horizontal and enough gain for the distance (6 dBi up to 300 km, then 3 dB for every further 100 km).
 
-The count runs on the **IARU logs 2024/2025 and the Marconi 2025**: they record every country alike. The DARC list covers Germany only — it sits in its own column, otherwise every site that looks west wins on the data alone.
+| Site | reached | of which only marginal | Germany | of which only marginal |
+|---|---:|---:|---:|---:|
+| Stuhleck | 1 549 | 373 | 326 | 180 |
+| Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
+| Braunsberg | 1 172 | 831 | 454 | 454 |
 
-| Site | reached | Germany | DARC list | ≤ 500 km | Access |
-|---|---:|---:|---:|---:|---|
-| Stuhleck · 1 770 m | 1 549 | 326 | 569 | 962 | drive to the top |
-| Traisner Hütte · 1 304 m | 1 482 | 569 | 988 | 877 | chairlift, then on foot |
-| Grünberg · 989 m | 1 417 | 700 | 1 271 | 826 | cable car, inn |
-| **Feuerkogelhaus** · 1 591 m | 1 302 | 588 | 1 056 | 726 | cable car, inn |
-| Braunsberg · 337 m | 1 172 | 454 | 814 | 740 | drive to the top |
-| Gaisberg · 1 272 m | 1 055 | 628 | 1 199 | 618 | drive to the top |
-| Hochkar · 1 478 m | 438 | 321 | 559 | 247 | drive to the top |
-| Loser · 1 585 m | 0 | 0 | 0 | 0 | drive to the top |
+**Marginal** means the terrain lies less than three tenths of a degree below the horizontal. Count only the clear directions and the order changes: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
-Feuerkogelhaus therefore comes **4 of 8**.
-
-Anyone who knows the earlier articles in this series will find different numbers there: those were computed with the first line-up — one Yagi stack and one quad stack with a 69° beamwidth. Since the choice fell on two narrow 12JXX2 stacks, the order shifts: more gain and less width favours the sites whose stations bunch in one direction, and costs the ones that stand open all round. The fixed Tonnas on mast 3 win part of that width back.
+[The three side by side, with horizon, maps and sites](/en/blog/drei-berge/)
 
 ## The data
 
@@ -191,26 +184,26 @@ Anyone who knows the earlier articles in this series will find different numbers
 | Site | Feuerkogelhaus — Gasthaus im Höllengebirge |
 | Coordinates | 47,81581 N / 13,72151 O · 1 591 m · JN67UT |
 | Access | cable car, inn on site |
-| Horizon clear | 294°–52°, 55°–92°, 96°–105° |
+| Horizon below 0° (clear or marginal) | 294°–52°, 55°–92°, 96°–105° |
 | Degrees clear / marginal / blocked | 154° / 13° / 193° |
 | Stations ≤ 700 km | 1 269 clear, 33 marginal, of 2 130 |
 | Germany (IARU) | 588 clear, 0 marginal, of 699 |
 | Germany (DARC list) | 1 094 below the horizontal of 1 319 |
 | Array | three masts · mast 1 10 m (2 × 12JXX2 at 6.9/9.7 m, rotator) · mast 2 7 m (2 × 12JXX2 at 3.9/6.7 m, rotator) · mast 3 7 m (2 × 9-el Tonna at 3.9/6.7 m, fixed) |
-| Headings | DL-Stack 338° / 306° / 0° · Rotor-Stack 50° / 82° / 20° · Tonna fest 94° |
-| switched · 1 000 W | 1 302 · ≤ 500 km 726 · DL 588 · with three fixed headings per rotator 1 258 |
-| split · 500 W each | 998 · ≤ 500 km 726 · DL 420 |
-| all three at once · 333 W each | 782 · ≤ 500 km 719 · DL 312 |
+| Headings at half power | DL-Stack 338° / 306° / 0° · Rotor-Stack 50° / 82° / 20° · Tonna fest 94° |
+| switched · full power | 1 302 · ≤ 500 km 726 · DL 588 · with three fixed headings per rotator 1 258 |
+| split · half power each | 998 · ≤ 500 km 726 · DL 420 |
+| all three at once · a third each | 782 · ≤ 500 km 719 · DL 312 |
 | without the Tonna mast | 1 254 instead of 1 258 |
 | Σ kilometres | 588 859 km |
-| strict count | only directions below −0.3°: 933 · ≤ 500 km 701 · DL 406 |
+| strict count | only directions below −0.3°, half power, three fixed headings: 933 · ≤ 500 km 701 · DL 406 |
 
 ## What it means
 
 
 For a contest what counts is where the other stations sit — and most of them sit in Germany. From Franconia over North Rhine-Westphalia to Berlin and Saxony the horizon from the Feuerkogelhaus is as clear as it can be on a mountain: Nuremberg −0.9°, Cologne −0.9°, Erfurt −0.8°, Berlin −0.6°, Passau −1.0°.
 
-The sore spot lies at 281° to 292°: **Munich, Stuttgart, Rosenheim**. Exactly there the Feuerkogel knoll stands in front of the house. But the calculation also shows the way out: **200 to 300 metres to the west, up on the knoll** — 1,610 metres — Munich (−0.35°) and Stuttgart (−0.88°) are open, without losing anything to the north. Rosenheim and the Allgäu stay behind the Alberfeldkogel; the mountain won't give that up.
+The sore spot lies at 273° to 292°: **Rosenheim, Munich, Stuttgart**. There the Alberfeldkogel and the Feuerkogel knoll stand in front of the house. But the calculation also shows the way out: **200 to 300 metres to the west, up on the knoll** — 1,610 metres — Munich (−0.35°) and Stuttgart (−0.88°) are open, without losing anything to the north. Rosenheim and the Allgäu stay behind the Alberfeldkogel; the mountain won't give that up.
 
 
 ## Caveat

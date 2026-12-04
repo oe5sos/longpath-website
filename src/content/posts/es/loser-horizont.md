@@ -7,6 +7,7 @@ aufmacherAlt: "Mapa oscuro de 700 kilómetros alrededor del aparcamiento del Los
 aufmacherRef: "1585 m · JN67VP"
 aufmacherFormat: "breit"
 schlagworte: ["2026", "Ausseerland", "Concurso", "Emplazamiento"]
+ruht: true
 ---
 
 El tercer emplazamiento tras el [Feuerkogel](/es/blog/feuerkogel-horizont/) y el [Grünberg](/es/blog/gruenberg-horizont/), y el primero con carretera: la **Loser Panoramastraße** sube desde Altaussee hasta **1585 metros**, arriba un aparcamiento con zona para dar la vuelta, el restaurante de montaña, la estación superior de la góndola Panoramabahn. Más abajo, junto a la Loserhütte, un segundo aparcamiento a 1506 metros. Subes en coche, montas, listo — esa era la idea.
@@ -177,7 +178,7 @@ De las 2 120 estaciones de los registros, **ninguna está por encima del horiz
 
 ![Lámina «La instalación de antenas»: diagrama polar de las estaciones hasta 500 kilómetros alrededor de Loser, apiladas por país cada diez grados, con las tres posiciones de la pila DL y las tres de la pila del rotor](../../../assets/karten/loser-anlage.png)
 
-La instalación del Stuhleck no sirve de nada aquí: tres mástiles, dos rotores, 1 000 vatios — y ni una sola estación, porque el horizonte está por encima de la horizontal en todas las direcciones. El cálculo se muestra igualmente para que la comparación sea honesta.
+La instalación del Stuhleck no sirve de nada aquí: tres mástiles, dos rotores, potencia completa — y ni una sola estación, porque el horizonte está por encima de la horizontal en todas las direcciones. El cálculo se muestra igualmente para que la comparación sea honesta.
 
 ## En tres dimensiones
 
@@ -199,7 +200,7 @@ La misma vista para cada emplazamiento: el terreno procede del escaneo láser de
 
 ![Diagrama de barras de todos los emplazamientos de la serie con la misma instalación: una barra por emplazamiento con las estaciones alcanzables, apiladas por país](../../../assets/karten/standorte-vergleich-serie.png)
 
-Todos los emplazamientos de la serie con **la misma instalación, la misma regla de recuento y los mismos registros** — solo así las cifras son comparables. Alcanzable significa: horizonte por debajo de la horizontal y ganancia suficiente para la distancia (6 dBi hasta 300 km, después 3 dB por cada 100 km), con 1 000 vatios en el sistema con el que se trabaja. **Las dos antenas grandes van sobre rotor** — por eso se cuenta lo alcanzable a lo largo de todo el concurso, no lo que cubre una posición fija.
+Todos los emplazamientos de la serie con **la misma instalación, la misma regla de recuento y los mismos registros** — solo así las cifras son comparables. Alcanzable significa: horizonte por debajo de la horizontal y ganancia suficiente para la distancia (6 dBi hasta 300 km, después 3 dB por cada 100 km), con la potencia completa en el sistema con el que se trabaja. **Las dos antenas grandes van sobre rotor** — por eso se cuenta lo alcanzable a lo largo de todo el concurso, no lo que cubre una posición fija.
 
 El recuento se hace sobre los **registros IARU 2024/2025 y el Marconi 2025**: registran todos los países por igual. La lista DARC cubre solo Alemania — va en columna aparte, si no, cualquier emplazamiento que mire al oeste gana solo por los datos.
 
@@ -232,9 +233,9 @@ Quien conozca los artículos anteriores de la serie encontrará allí otras cifr
 | Alemania (lista DARC) | 0 por debajo de la horizontal de 1 287 |
 | Instalación | tres mástiles · mástil 1 10 m (2 × 12JXX2 a 6,9/9,7 m, rotor) · mástil 2 7 m (2 × 12JXX2 a 3,9/6,7 m, rotor) · mástil 3 7 m (2 × Tonna 9 el a 3,9/6,7 m, fijo) |
 | Posiciones | — |
-| conmutada · 1 000 W | 0 · ≤ 500 km 0 · DL 0 · con tres posiciones fijas por rotor 0 |
-| repartida · 500 W cada una | 0 · ≤ 500 km 0 · DL 0 |
-| las tres a la vez · 333 W | 0 · ≤ 500 km 0 · DL 0 |
+| conmutada · potencia completa | 0 · ≤ 500 km 0 · DL 0 · con tres posiciones fijas por rotor 0 |
+| repartida · media potencia cada una | 0 · ≤ 500 km 0 · DL 0 |
+| las tres a la vez · un tercio cada una | 0 · ≤ 500 km 0 · DL 0 |
 | sin el mástil de las Tonna | 0 en vez de 0 |
 | Σ kilómetros | 0 km |
 | recuento estricto | solo direcciones por debajo de −0,3°: 0 · ≤ 500 km 0 · DL 0 |

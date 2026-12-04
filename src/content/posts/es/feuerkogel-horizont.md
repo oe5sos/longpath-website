@@ -128,7 +128,7 @@ Ambos mapas en PDF, para ampliar e imprimir: [zoom 180 km](/karten/feuerkogelhau
 
 De las 2 130 estaciones que aparecen en los registros hasta 700 kilómetros, **1 302 están por encima del horizonte** — Alemania 588 de 699. Ese es el techo: ninguna antena, por grande que sea, lo supera.
 
-La cifra tiene dos mitades. **Realmente libres** — el horizonte más de tres décimas de grado por debajo de la horizontal — son 1 269 estaciones, 588 de ellas en Alemania. Las otras 33 quedan **justas**: entre −0,3° y cero, en la sombra rasante de un borde. Algo se hace, pero con pérdida de tres a ocho decibelios según el día. Se dan ambas cifras porque solo juntas describen el emplazamiento. A los 154 grados libres se suman 13 grados justos.
+La cifra tiene dos mitades. **Realmente libres** — el horizonte más de tres décimas de grado por debajo de la horizontal — son 1 269 estaciones, 588 de ellas en Alemania. Las otras 33 quedan **justas**: entre −0,3° y cero, en la sombra rasante de un borde. Algo se hace, pero con pérdida de tres a ocho decibelios según el día. Se dan ambas cifras porque solo juntas describen el emplazamiento. Por direcciones son 154 grados libres y 13 justos.
 
 ## Las antenas
 
@@ -140,9 +140,9 @@ En todos los emplazamientos se calcula la misma instalación que en el Stuhleck,
 - **Mástil 1**, 10 metros, rotor: dos 12JXX2 apiladas a 6,9 y 9,7 m, 34° de ancho, 17,8 dBi.
 - **Mástil 3**, 7 metros, sin rotor: dos Tonna de 9 elementos apiladas a 3,9 y 6,7 m, 44° de ancho, 14,3 dBi — fijas en una dirección.
 
-Las posiciones no están supuestas, sino buscadas: para Feuerkogelhaus salen **338° / 306° / 0°** en la pila DL, **50° / 82° / 20°** en la pila del rotor y **94°** para las Tonna fijas.
+Las posiciones no están supuestas, sino buscadas. Con media potencia en cada pila salen para Feuerkogelhaus en **338° / 306° / 0°** en la pila DL y **50° / 82° / 20°** en la pila del rotor; con la potencia completa en una pila, en **322° / 344° / 308°** y **48° / 74° / 18°**; las Tonna fijas apuntan a **94°**. Este es el cálculo comparativo común; el plan de montaje de [la entrada sobre las antenas](/es/blog/feuerkogel-antennen/) y de la escena 3D es independiente.
 
-La alimentación pasa por un conmutador. Con los 1 000 vatios completos en el sistema con el que se trabaja y girando ambos rotores a lo largo del concurso, la instalación alcanza **1 302 estaciones** (Alemania 588, según la lista DARC 1 056). Repartida entre las dos pilas con rotor, 500 vatios cada una, son 998; con solo tres posiciones fijas por rotor 1 258; repartida entre los tres sistemas a la vez, solo 782 — tres direcciones cuestan más potencia de la que aportan en cobertura. El mástil con las Tonna aporta por sí solo 4 estaciones que de otro modo faltarían.
+La alimentación pasa por un conmutador. Con la potencia completa en el sistema con el que se trabaja y girando ambos rotores a lo largo del concurso, la instalación alcanza **1 302 estaciones** (Alemania 588, según la lista DARC 1 056, esta con tres posiciones fijas por rotor). Repartida entre las dos pilas con rotor, media potencia cada una, son 998; con solo tres posiciones fijas por rotor 1 258; repartida entre los tres sistemas a la vez, solo 782 — tres direcciones cuestan más potencia de la que aportan en cobertura. Con posiciones fijas, el mástil de las Tonna aporta por sí solo 4 estaciones que de otro modo faltarían.
 
 ## En tres dimensiones
 
@@ -163,26 +163,19 @@ La escena muestra la cumbre tal como la conoce el escaneo láser: el refugio, la
 
 ## La comparación
 
-![Diagrama de barras de todos los emplazamientos de la serie con la misma instalación: una barra por emplazamiento con las estaciones alcanzables, apiladas por país](../../../assets/karten/standorte-vergleich-serie.png)
+Revisado el 4 de diciembre: los tres emplazamientos seleccionados, la misma instalación, la misma regla de recuento, los mismos registros. Las dos antenas grandes giran, potencia completa en el sistema con el que se trabaja.
 
-Todos los emplazamientos de la serie con **la misma instalación, la misma regla de recuento y los mismos registros** — solo así las cifras son comparables. Alcanzable significa: horizonte por debajo de la horizontal y ganancia suficiente para la distancia (6 dBi hasta 300 km, después 3 dB por cada 100 km), con 1 000 vatios en el sistema con el que se trabaja. **Las dos antenas grandes van sobre rotor** — por eso se cuenta lo alcanzable a lo largo de todo el concurso, no lo que cubre una posición fija.
+El recuento se hace sobre los registros IARU 2024/2025 y el Marconi 2025. **Alcanzable** significa: horizonte por debajo de la horizontal y ganancia suficiente para la distancia (6 dBi hasta 300 km, después 3 dB por cada 100 km más).
 
-El recuento se hace sobre los **registros IARU 2024/2025 y el Marconi 2025**: registran todos los países por igual. La lista DARC cubre solo Alemania — va en columna aparte, si no, cualquier emplazamiento que mire al oeste gana solo por los datos.
+| Emplazamiento | alcanzables | de ellas solo justas | Alemania | de ellas solo justas |
+|---|---:|---:|---:|---:|
+| Stuhleck | 1 549 | 373 | 326 | 180 |
+| Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
+| Braunsberg | 1 172 | 831 | 454 | 454 |
 
-| Emplazamiento | alcanzadas | Alemania | lista DARC | ≤ 500 km | Acceso |
-|---|---:|---:|---:|---:|---|
-| Stuhleck · 1 770 m | 1 549 | 326 | 569 | 962 | coche hasta arriba |
-| Traisner Hütte · 1 304 m | 1 482 | 569 | 988 | 877 | telesilla y luego a pie |
-| Grünberg · 989 m | 1 417 | 700 | 1 271 | 826 | teleférico, posada |
-| **Feuerkogelhaus** · 1 591 m | 1 302 | 588 | 1 056 | 726 | teleférico, posada |
-| Braunsberg · 337 m | 1 172 | 454 | 814 | 740 | coche hasta arriba |
-| Gaisberg · 1 272 m | 1 055 | 628 | 1 199 | 618 | coche hasta arriba |
-| Hochkar · 1 478 m | 438 | 321 | 559 | 247 | coche hasta arriba |
-| Loser · 1 585 m | 0 | 0 | 0 | 0 | coche hasta arriba |
+**Justo** significa que el terreno queda menos de tres décimas de grado por debajo de la horizontal. Si solo se cuentan las direcciones libres, cambia el orden: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
-Feuerkogelhaus ocupa así el **puesto 4 de 8**.
-
-Quien conozca los artículos anteriores de la serie encontrará allí otras cifras: se calcularon con la primera configuración — una pila Yagi y una pila de cuads con 69° de anchura de haz. Desde que la elección recayó en dos pilas estrechas de 12JXX2, el orden cambia: más ganancia y menos anchura favorece a los sitios cuyas estaciones se concentran en una dirección y perjudica a los que están abiertos en todo el horizonte. Las Tonna fijas del mástil 3 recuperan parte de esa anchura.
+[Los tres frente a frente, con horizonte, mapas y sitios](/es/blog/drei-berge/)
 
 ## Los datos
 
@@ -191,26 +184,26 @@ Quien conozca los artículos anteriores de la serie encontrará allí otras cifr
 | Emplazamiento | Feuerkogelhaus — Gasthaus im Höllengebirge |
 | Coordenadas | 47,81581 N / 13,72151 O · 1 591 m · JN67UT |
 | Acceso | teleférico, posada en el sitio |
-| Horizonte libre | 294°–52°, 55°–92°, 96°–105° |
+| Horizonte bajo 0° (libre o justo) | 294°–52°, 55°–92°, 96°–105° |
 | Grados libres / justos / cerrados | 154° / 13° / 193° |
 | Estaciones ≤ 700 km | 1 269 libres, 33 justas, de 2 130 |
 | Alemania (IARU) | 588 libres, 0 justas, de 699 |
 | Alemania (lista DARC) | 1 094 por debajo de la horizontal de 1 319 |
 | Instalación | tres mástiles · mástil 1 10 m (2 × 12JXX2 a 6,9/9,7 m, rotor) · mástil 2 7 m (2 × 12JXX2 a 3,9/6,7 m, rotor) · mástil 3 7 m (2 × Tonna 9 el a 3,9/6,7 m, fijo) |
-| Posiciones | DL-Stack 338° / 306° / 0° · Rotor-Stack 50° / 82° / 20° · Tonna fest 94° |
-| conmutada · 1 000 W | 1 302 · ≤ 500 km 726 · DL 588 · con tres posiciones fijas por rotor 1 258 |
-| repartida · 500 W cada una | 998 · ≤ 500 km 726 · DL 420 |
-| las tres a la vez · 333 W | 782 · ≤ 500 km 719 · DL 312 |
+| Posiciones con media potencia | DL-Stack 338° / 306° / 0° · Rotor-Stack 50° / 82° / 20° · Tonna fest 94° |
+| conmutada · potencia completa | 1 302 · ≤ 500 km 726 · DL 588 · con tres posiciones fijas por rotor 1 258 |
+| repartida · media potencia cada una | 998 · ≤ 500 km 726 · DL 420 |
+| las tres a la vez · un tercio cada una | 782 · ≤ 500 km 719 · DL 312 |
 | sin el mástil de las Tonna | 1 254 en vez de 1 258 |
 | Σ kilómetros | 588 859 km |
-| recuento estricto | solo direcciones por debajo de −0,3°: 933 · ≤ 500 km 701 · DL 406 |
+| recuento estricto | solo direcciones por debajo de −0,3°, media potencia, tres posiciones fijas: 933 · ≤ 500 km 701 · DL 406 |
 
 ## Qué significa
 
 
 En un concurso cuenta dónde están las otras estaciones — y la mayoría están en Alemania. De Franconia por Renania del Norte-Westfalia hasta Berlín y Sajonia el horizonte desde el Feuerkogelhaus está tan libre como puede estarlo en una montaña: Núremberg −0,9°, Colonia −0,9°, Erfurt −0,8°, Berlín −0,6°, Passau −1,0°.
 
-El punto flaco está entre 281° y 292°: **Múnich, Stuttgart, Rosenheim**. Justo ahí se levanta la loma del Feuerkogel delante de la casa. Pero el cálculo también muestra la salida: **200 a 300 metros al oeste, arriba en la loma** — 1610 metros — Múnich (−0,35°) y Stuttgart (−0,88°) quedan abiertos, sin perder nada hacia el norte. Rosenheim y el Allgäu se quedan detrás del Alberfeldkogel; eso la montaña no lo suelta.
+El punto flaco está entre 273° y 292°: **Rosenheim, Múnich, Stuttgart**. Ahí se levantan el Alberfeldkogel y la loma del Feuerkogel delante de la casa. Pero el cálculo también muestra la salida: **200 a 300 metros al oeste, arriba en la loma** — 1610 metros — Múnich (−0,35°) y Stuttgart (−0,88°) quedan abiertos, sin perder nada hacia el norte. Rosenheim y el Allgäu se quedan detrás del Alberfeldkogel; eso la montaña no lo suelta.
 
 
 ## Reserva

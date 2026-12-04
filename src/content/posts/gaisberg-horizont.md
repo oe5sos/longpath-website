@@ -7,6 +7,7 @@ aufmacherAlt: "Dunkle Karte 700 Kilometer um den Gaisberg-Gipfelparkplatz mit St
 aufmacherRef: "1 272 m · JN67NT"
 aufmacherFormat: "breit"
 schlagworte: ["2026", "Salzburg", "Contest", "Standort"]
+ruht: true
 ---
 
 Der Gaisberg ist der bequemste Berg der Gegend. Eine Straße führt bis ganz hinauf, oben ist ein Parkplatz, daneben eine Wiese, und wer aus Salzburg kommt, ist in zwanzig Minuten da. Von den Salzburger Autoplätzen war er schon bei der [ersten Runde](/blog/feuerkogel-horizont/) der einzige, der Richtung Deutschland überhaupt in Frage kam. Also habe ich ihn ganz gerechnet.
@@ -147,7 +148,7 @@ Gerechnet ist überall dieselbe Anlage wie am Stuhleck, mit **drei Masten**:
 
 Die Stellungen sind nicht geraten, sondern gesucht: Für Gaisberg fallen sie auf **312° / 342° / 290°** am DL-Stack, **60° / 46° / 78°** am Rotor-Stack und **0°** für die festen Tonnas.
 
-Gespeist wird über einen Umschalter. Liegen die vollen 1 000 Watt auf dem System, auf dem gerade gearbeitet wird, und drehen die beiden Rotoren über den Contest, kommt die Anlage auf **1 055 Stationen** (Deutschland 628, nach der DARC-Liste 1 199). Teilt man die Leistung auf die beiden Rotor-Stacks, also 500 Watt je Stack, sind es 862; mit nur drei festen Stellungen je Rotor 1 036; auf alle drei Systeme zugleich verteilt nur noch 664 — drei Richtungen kosten mehr Leistung, als sie an Fläche bringen. Der Tonna-Mast allein steuert 0 Stationen bei, die ohne ihn fehlen würden.
+Gespeist wird über einen Umschalter. Liegt die volle Leistung auf dem System, auf dem gerade gearbeitet wird, und drehen die beiden Rotoren über den Contest, kommt die Anlage auf **1 055 Stationen** (Deutschland 628, nach der DARC-Liste 1 199). Teilt man die Leistung auf die beiden Rotor-Stacks, also die halbe je Stack, sind es 862; mit nur drei festen Stellungen je Rotor 1 036; auf alle drei Systeme zugleich verteilt nur noch 664 — drei Richtungen kosten mehr Leistung, als sie an Fläche bringen. Der Tonna-Mast allein steuert 0 Stationen bei, die ohne ihn fehlen würden.
 
 ## In drei Dimensionen
 
@@ -169,7 +170,7 @@ Derselbe Blick für jeden Standort: das Gelände kommt aus dem Laserscan des BEV
 
 ![Balkendiagramm aller Standorte der Reihe mit derselben Anlage: je Standort ein Balken der erreichbaren Stationen, nach Ländern gestapelt](../../assets/karten/standorte-vergleich-serie.png)
 
-Alle Standorte dieser Reihe mit **derselben Anlage, derselben Zählregel und denselben Logs** — nur so sind die Zahlen vergleichbar. Erreichbar heißt: Horizont unter der Waagrechten und genug Gewinn für die Entfernung (6 dBi bis 300 km, danach 3 dB je weitere 100 km), bei 1 000 Watt auf dem System, mit dem gerade gearbeitet wird. **Beide großen Antennen hängen am Rotor** — gezählt wird deshalb, was über den ganzen Contest erreichbar ist, nicht was eine feste Stellung gerade abdeckt.
+Alle Standorte dieser Reihe mit **derselben Anlage, derselben Zählregel und denselben Logs** — nur so sind die Zahlen vergleichbar. Erreichbar heißt: Horizont unter der Waagrechten und genug Gewinn für die Entfernung (6 dBi bis 300 km, danach 3 dB je weitere 100 km), bei voller Leistung auf dem System, mit dem gerade gearbeitet wird. **Beide großen Antennen hängen am Rotor** — gezählt wird deshalb, was über den ganzen Contest erreichbar ist, nicht was eine feste Stellung gerade abdeckt.
 
 Gezählt wird auf den **IARU-Logs 2024/2025 und dem Marconi 2025**: die erfassen jedes Land gleich. Die DARC-Liste deckt nur Deutschland ab — sie steht als eigene Spalte daneben, sonst gewinnt jeder Standort, der nach Westen schaut, allein durch die Datenlage.
 
@@ -202,9 +203,9 @@ Wer die älteren Beiträge dieser Reihe kennt, findet dort andere Zahlen: Die wu
 | Deutschland (DARC-Liste) | 1 217 unter der Waagrechten von 1 327 |
 | Anlage | drei Masten · Mast 1 10 m (2 × 12JXX2 auf 6,9/9,7 m, Rotor) · Mast 2 7 m (2 × 12JXX2 auf 3,9/6,7 m, Rotor) · Mast 3 7 m (2 × 9-el-Tonna auf 3,9/6,7 m, fest) |
 | Stellungen | DL-Stack 312° / 342° / 290° · Rotor-Stack 60° / 46° / 78° · Tonna fest 0° |
-| umgeschaltet · 1 000 W | 1 055 · ≤ 500 km 618 · DL 628 · mit drei festen Stellungen je Rotor 1 036 |
-| geteilt · je 500 W | 862 · ≤ 500 km 618 · DL 526 |
-| alle drei zugleich · je 333 W | 664 · ≤ 500 km 612 · DL 380 |
+| umgeschaltet · volle Leistung | 1 055 · ≤ 500 km 618 · DL 628 · mit drei festen Stellungen je Rotor 1 036 |
+| geteilt · halbe Leistung je Stack | 862 · ≤ 500 km 618 · DL 526 |
+| alle drei zugleich · je ein Drittel | 664 · ≤ 500 km 612 · DL 380 |
 | ohne den Tonna-Mast | 1 036 statt 1 036 |
 | Σ Kilometer | 465 682 km |
 | mit strengem Maß | nur Richtungen unter −0,3°: 788 · ≤ 500 km 578 · DL 483 |

@@ -7,6 +7,7 @@ aufmacherAlt: "Dark map 700 kilometres around the Gaisberg summit car park with 
 aufmacherRef: "1,272 m · JN67NT"
 aufmacherFormat: "breit"
 schlagworte: ["2026", "Salzburg", "Contest", "Site"]
+ruht: true
 ---
 
 The Gaisberg is the most convenient mountain around. A road runs all the way to the top, there is a car park up there and a meadow next to it, and anyone coming from Salzburg is there in twenty minutes. Among the Salzburg drive-up sites it was the only one that came into question towards Germany at all, back in the [first round](/en/blog/feuerkogel-horizont/). So I calculated it in full.
@@ -147,7 +148,7 @@ The same array is computed everywhere as the one on the Stuhleck, with **three m
 
 The headings are not guessed but searched: for Gaisberg they come out at **312° / 342° / 290°** for the DL stack, **60° / 46° / 78°** for the rotator stack and **0°** for the fixed Tonnas.
 
-Feeding goes through a switch. With the full 1 000 watts on whichever system is being worked, the array reaches **1 055 stations** across the contest (Germany 628, by the DARC list 1 199). Split across the two rotator stacks, 500 watts each, it is 862; with only three fixed headings per rotator 1 036; spread over all three systems at once only 664 — three directions cost more power than they gain in coverage. The Tonna mast alone adds 0 stations that would otherwise be missing.
+Feeding goes through a switch. With full power on whichever system is being worked, the array reaches **1 055 stations** across the contest (Germany 628, by the DARC list 1 199). Split across the two rotator stacks, half power each, it is 862; with only three fixed headings per rotator 1 036; spread over all three systems at once only 664 — three directions cost more power than they gain in coverage. The Tonna mast alone adds 0 stations that would otherwise be missing.
 
 ## In three dimensions
 
@@ -169,7 +170,7 @@ The same view for every site: the terrain comes from the Austrian lidar survey, 
 
 ![Bar chart of every site in the series with the same array: one bar per site of the stations it reaches, stacked by country](../../../assets/karten/standorte-vergleich-serie.png)
 
-Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with 1 000 watts on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
+Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with full power on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
 
 The count runs on the **IARU logs 2024/2025 and the Marconi 2025**: they record every country alike. The DARC list covers Germany only — it sits in its own column, otherwise every site that looks west wins on the data alone.
 
@@ -202,9 +203,9 @@ Anyone who knows the earlier articles in this series will find different numbers
 | Germany (DARC list) | 1 217 below the horizontal of 1 327 |
 | Array | three masts · mast 1 10 m (2 × 12JXX2 at 6.9/9.7 m, rotator) · mast 2 7 m (2 × 12JXX2 at 3.9/6.7 m, rotator) · mast 3 7 m (2 × 9-el Tonna at 3.9/6.7 m, fixed) |
 | Headings | DL-Stack 312° / 342° / 290° · Rotor-Stack 60° / 46° / 78° · Tonna fest 0° |
-| switched · 1 000 W | 1 055 · ≤ 500 km 618 · DL 628 · with three fixed headings per rotator 1 036 |
-| split · 500 W each | 862 · ≤ 500 km 618 · DL 526 |
-| all three at once · 333 W each | 664 · ≤ 500 km 612 · DL 380 |
+| switched · full power | 1 055 · ≤ 500 km 618 · DL 628 · with three fixed headings per rotator 1 036 |
+| split · half power each | 862 · ≤ 500 km 618 · DL 526 |
+| all three at once · a third each | 664 · ≤ 500 km 612 · DL 380 |
 | without the Tonna mast | 1 036 instead of 1 036 |
 | Σ kilometres | 465 682 km |
 | strict count | only directions below −0.3°: 788 · ≤ 500 km 578 · DL 483 |

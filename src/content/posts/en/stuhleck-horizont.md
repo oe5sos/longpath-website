@@ -25,7 +25,7 @@ The reference point is the car park by the hut, 47.57444 N / 15.79055 E, locator
 
 ![Polar diagram of the radio horizon from the Stuhleck: green without a break from 11° through east and south to 226° and below −0.3°, amber to the west, short red spikes up to +0.8° to the north-west and north](../../../assets/karten/stuhleck-horizont-rundum-karte.png)
 
-**From 11° to 226° the horizon is clear**, 215 degrees in one piece, and not by a whisker: −0.3° to −1.1° below the horizontal. What forms it stands far away — the Altvater at 298 kilometres, the Greater Fatra at 286, the Low Tatra at 322, the Papuk at 269, the Snežnik at 243. Vienna lies at −1.04°, Bratislava at −1.07°, Budapest at −1.05°, Belgrade at −1.11°, Zagreb at −0.88°, Ljubljana at −0.52°, Graz at −0.75°. That is not a window, that is half a circle.
+**From 11° to 226° the horizon is clear**, 215 degrees almost in one piece (only at 118°, 215° and 216° is it marginal), and not by a whisker: −0.3° to −1.1° below the horizontal. What forms it stands far away — the Altvater at 298 kilometres, the Greater Fatra at 286, the Low Tatra at 322, the Papuk at 269, the Snežnik at 243. Vienna lies at −1.04°, Bratislava at −1.07°, Budapest at −1.05°, Belgrade at −1.11°, Zagreb at −0.88°, Ljubljana at −0.52°, Graz at −0.75°. That is not a window, that is half a circle.
 
 | Direction | What sets the horizon | Distance | Angle |
 |---|---|---|---|
@@ -116,16 +116,16 @@ at a given moment but what the antenna reaches across the whole contest.
 
 | Mast 1, rotator turning | 2 × 12JXX2 | quad stack | difference |
 |---|---:|---:|---:|
-| 1 000 W · stations | 1 636 | 1 178 | +458 |
-| 1 000 W · Σ kilometres | 691 031 | 408 844 | +282 187 |
-| 500 W · stations | 1 224 | 859 | +365 |
-| 500 W · Σ kilometres | 438 146 | 250 058 | +188 088 |
-| 500 W · beyond 500 km | 233 | 0 | +233 |
+| full power · stations | 1 636 | 1 178 | +458 |
+| full power · Σ kilometres | 691 031 | 408 844 | +282 187 |
+| half power · stations | 1 224 | 859 | +365 |
+| half power · Σ kilometres | 438 146 | 250 058 | +188 088 |
+| half power · beyond 500 km | 233 | 0 | +233 |
 
 **Out to 300 kilometres the two are equal** — 432 stations either way. There the gain is enough regardless.
 Beyond that the gain pulls ahead: the range rule asks for 6 dBi to 300 km and then 3 dB per further 100 km.
 That takes the 12JXX2 stack to 693 kilometres at full power, the quad to 583 — and at half power only to 483.
-**At 500 watts the quad stack reaches not a single station beyond 500 kilometres**, the 12JXX2 stack still 233.
+**At half power the quad stack reaches not a single station beyond 500 kilometres**, the 12JXX2 stack still 233.
 
 Looked at one heading at a time it reads differently: averaged over all heading pairs the quad has 493
 stations open, the 12JXX2 471 — the wider beam wins. In kilometres it is 145 833 against 146 474, level:
@@ -245,7 +245,7 @@ Both maps as PDF: [zoom 180 km](/karten/stuhleck-horizont-zoom-180km.pdf) with t
 
 Of the 2 003 stations that appear in the logs within 700 kilometres, **1 647 are above the horizon** — Germany 326 of 513. That is the ceiling: no antenna, however large, gets past it.
 
-The figure has two halves. **Genuinely clear** — horizon more than three tenths of a degree below the horizontal — are 1 256 stations, 146 of them in Germany. The other 391 are **marginal**: between −0.3° and zero, in the grazing shadow of an edge. Something works there, but at a loss of three to eight decibels depending on the day. Both numbers are given, because only both together describe the site. Of the 248 degrees that are clear, 64 marginal degrees come on top.
+The figure has two halves. **Genuinely clear** — horizon more than three tenths of a degree below the horizontal — are 1 256 stations, 146 of them in Germany. The other 391 are **marginal**: between −0.3° and zero, in the grazing shadow of an edge. Something works there, but at a loss of three to eight decibels depending on the day. Both numbers are given, because only both together describe the site. By direction it is 248 clear degrees and 64 marginal ones.
 
 ## The antennas
 
@@ -257,9 +257,9 @@ The same array is computed everywhere as the one on the Stuhleck, with **three m
 - **Mast 1**, 10 metres, rotator: two 12JXX2 stacked at 6.9 and 9.7 m, 34° wide, 17.8 dBi.
 - **Mast 3**, 7 metres, no rotator: two stacked 9-element Tonnas at 3.9 and 6.7 m, 44° wide, 14.3 dBi — fixed on one heading.
 
-The headings are not guessed but searched: for Stuhleck they come out at **300° / 340° / 290°** for the DL stack, **32° / 218° / 158°** for the rotator stack and **90°** for the fixed Tonnas.
+The headings are not guessed but searched. With half power on each stack they come out for Stuhleck at **300° / 340° / 290°** on the DL stack and **32° / 218° / 158°** on the rotator stack, with full power on one stack at **310° / 330° / 292°** and **38° / 218° / 152°**; the fixed Tonnas point at **90°**. This is the common comparison calculation; the build plan further up is independent of it.
 
-Feeding goes through a switch. With the full 1 000 watts on whichever system is being worked, the array reaches **1 549 stations** across the contest (Germany 326, by the DARC list 569). Split across the two rotator stacks, 500 watts each, it is 1 157; with only three fixed headings per rotator 1 298; spread over all three systems at once only 804 — three directions cost more power than they gain in coverage. The Tonna mast alone adds 75 stations that would otherwise be missing.
+Feeding goes through a switch. With full power on whichever system is being worked, the array reaches **1 549 stations** across the contest (Germany 326, by the DARC list 569, that one with three fixed headings per rotator). Split across the two rotator stacks, half power each, it is 1 157; with only three fixed headings per rotator 1 298; spread over all three systems at once only 804 — three directions cost more power than they gain in coverage. With fixed headings the Tonna mast alone adds 75 stations that would otherwise be missing.
 
 ## In three dimensions
 
@@ -280,26 +280,19 @@ The orthophoto from basemap.at lies on the laser-scan terrain, one pixel is twen
 
 ## The comparison
 
-![Bar chart of every site in the series with the same array: one bar per site of the stations it reaches, stacked by country](../../../assets/karten/standorte-vergleich-serie.png)
+Checked again on 4 December: the three shortlisted sites, the same array, the same counting rule, the same logs. Both large antennas rotate, full power on whichever system is being worked.
 
-Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with 1 000 watts on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
+Counted on the IARU logs 2024/2025 and the Marconi 2025. **Reached** means: horizon below the horizontal and enough gain for the distance (6 dBi up to 300 km, then 3 dB for every further 100 km).
 
-The count runs on the **IARU logs 2024/2025 and the Marconi 2025**: they record every country alike. The DARC list covers Germany only — it sits in its own column, otherwise every site that looks west wins on the data alone.
+| Site | reached | of which only marginal | Germany | of which only marginal |
+|---|---:|---:|---:|---:|
+| Stuhleck | 1 549 | 373 | 326 | 180 |
+| Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
+| Braunsberg | 1 172 | 831 | 454 | 454 |
 
-| Site | reached | Germany | DARC list | ≤ 500 km | Access |
-|---|---:|---:|---:|---:|---|
-| **Stuhleck** · 1 770 m | 1 549 | 326 | 569 | 962 | drive to the top |
-| Traisner Hütte · 1 304 m | 1 482 | 569 | 988 | 877 | chairlift, then on foot |
-| Grünberg · 989 m | 1 417 | 700 | 1 271 | 826 | cable car, inn |
-| Feuerkogelhaus · 1 591 m | 1 302 | 588 | 1 056 | 726 | cable car, inn |
-| Braunsberg · 337 m | 1 172 | 454 | 814 | 740 | drive to the top |
-| Gaisberg · 1 272 m | 1 055 | 628 | 1 199 | 618 | drive to the top |
-| Hochkar · 1 478 m | 438 | 321 | 559 | 247 | drive to the top |
-| Loser · 1 585 m | 0 | 0 | 0 | 0 | drive to the top |
+**Marginal** means the terrain lies less than three tenths of a degree below the horizontal. Count only the clear directions and the order changes: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
-Stuhleck therefore comes **1 of 8**.
-
-Anyone who knows the earlier articles in this series will find different numbers there: those were computed with the first line-up — one Yagi stack and one quad stack with a 69° beamwidth. Since the choice fell on two narrow 12JXX2 stacks, the order shifts: more gain and less width favours the sites whose stations bunch in one direction, and costs the ones that stand open all round. The fixed Tonnas on mast 3 win part of that width back.
+[The three side by side, with horizon, maps and sites](/en/blog/drei-berge/)
 
 ## The data
 
@@ -308,25 +301,25 @@ Anyone who knows the earlier articles in this series will find different numbers
 | Site | Stuhleck — Gipfelparkplatz beim Alois-Günther-Haus |
 | Coordinates | 47,57444 N / 15,79055 O · 1 770 m · JN77VN |
 | Access | road all the way up |
-| Horizon clear | 345°–1°, 9°–251°, 264°–273°, 289°–310° … |
+| Horizon below 0° (clear or marginal) | 345°–1°, 9°–251°, 264°–273°, 289°–310° … |
 | Degrees clear / marginal / blocked | 248° / 64° / 48° |
 | Stations ≤ 700 km | 1 256 clear, 391 marginal, of 2 003 |
 | Germany (IARU) | 146 clear, 180 marginal, of 513 |
 | Germany (DARC list) | 605 below the horizontal of 943 |
 | Array | three masts · mast 1 10 m (2 × 12JXX2 at 6.9/9.7 m, rotator) · mast 2 7 m (2 × 12JXX2 at 3.9/6.7 m, rotator) · mast 3 7 m (2 × 9-el Tonna at 3.9/6.7 m, fixed) |
-| Headings | DL-Stack 300° / 340° / 290° · Rotor-Stack 32° / 218° / 158° · Tonna fest 90° |
-| switched · 1 000 W | 1 549 · ≤ 500 km 962 · DL 326 · with three fixed headings per rotator 1 298 |
-| split · 500 W each | 1 157 · ≤ 500 km 932 · DL 202 |
-| all three at once · 333 W each | 804 · ≤ 500 km 768 · DL 131 |
+| Headings at half power | DL-Stack 300° / 340° / 290° · Rotor-Stack 32° / 218° / 158° · Tonna fest 90° |
+| switched · full power | 1 549 · ≤ 500 km 962 · DL 326 · with three fixed headings per rotator 1 298 |
+| split · half power each | 1 157 · ≤ 500 km 932 · DL 202 |
+| all three at once · a third each | 804 · ≤ 500 km 768 · DL 131 |
 | without the Tonna mast | 1 223 instead of 1 298 |
 | Σ kilometres | 656 878 km |
-| strict count | only directions below −0.3°: 737 · ≤ 500 km 611 · DL 71 |
+| strict count | only directions below −0.3°, half power, three fixed headings: 737 · ≤ 500 km 611 · DL 71 |
 
 ## What it means
 
-The Stuhleck has the widest horizon of any site in this series: 248 of 360 degrees lie more than three tenths of a degree below the horizontal, eighteen countries are clear, and you can drive to the spot. What is missing is Germany: Rax, Schneeberg, Schneealpe and Hochschwab stand between 274° and 344° at up to +0.8°, and behind them sits the mass of German stations.
+The Stuhleck has the widest horizon of any site in this series: 248 of 360 degrees lie more than three tenths of a degree below the horizontal, eighteen countries are clear, and you can drive to the spot. What is missing is Germany: Hochschwab, Schneealpe, Rax and Schneeberg stand between 274° and 8° at up to +0.8°, and behind them sits the mass of German stations.
 
-For a contest that means: the Stuhleck wins on the sum — Italy, Croatia, Slovenia, Hungary, Slovakia, Poland, Czechia — and loses to [Grünberg](/en/blog/gruenberg-horizont/), [Gaisberg](/en/blog/gaisberg-horizont/) and [Feuerkogel](/en/blog/feuerkogel-horizont/) as soon as only Germany counts. With the three-mast array and 1 000 watts on whichever system is being worked it reaches 1 549 stations, 962 of them within 500 kilometres — with only three fixed headings per rotator it would be 1 298.
+For a contest that means: the Stuhleck wins on the sum — Italy, Croatia, Slovenia, Hungary, Slovakia, Poland, Czechia — and loses to the [Feuerkogel](/en/blog/feuerkogel-horizont/) as soon as only Germany counts. With the three-mast array and full power on whichever system is being worked it reaches 1 549 stations, 962 of them within 500 kilometres — with only three fixed headings per rotator it would be 1 298.
 
 ## Caveat
 

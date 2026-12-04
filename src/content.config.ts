@@ -84,6 +84,12 @@ const beitraege = defineCollection({
         .optional(),
 
       schlagworte: z.array(z.string()).default([]),
+      /**
+       * true = zurueckgestellt. Der Beitrag wird gebaut und seine Adresse
+       * bleibt erreichbar, aber er steht in keiner Liste mehr als Beitrag:
+       * nur grau und ohne Verweis (Betreiber, 04.12.2026).
+       */
+      ruht: z.boolean().default(false),
       /** true = wird nicht gebaut. */
       entwurf: z.boolean().default(false),
     }),

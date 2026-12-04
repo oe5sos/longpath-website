@@ -7,6 +7,7 @@ aufmacherAlt: "Dark map 700 kilometres around the Hochkar car park with national
 aufmacherRef: "1,478 m · JN77LR"
 aufmacherFormat: "breit"
 schlagworte: ["2026", "Ybbstal Alps", "Contest", "Site"]
+ruht: true
 ---
 
 The fourth site, and the first outside the Salzkammergut: the **Hochkar** near Göstling an der Ybbs, 1,808 metres, with the **Hochkar Alpenstraße** up to the ski area. The toll road ends at the Hochkarhof at **1,478 metres**, JN77LR — you cannot get higher by car in Lower Austria. Exactly this point is calculated: the car park at the end of the road.
@@ -136,7 +137,7 @@ The same array is computed everywhere as the one on the Stuhleck, with **three m
 
 The headings are not guessed but searched: for Hochkar they come out at **338° / 318° / 348°** for the DL stack, **328° / 0° / 312°** for the rotator stack and **0°** for the fixed Tonnas.
 
-Feeding goes through a switch. With the full 1 000 watts on whichever system is being worked, the array reaches **438 stations** across the contest (Germany 321, by the DARC list 559). Split across the two rotator stacks, 500 watts each, it is 334; with only three fixed headings per rotator 438; spread over all three systems at once only 267 — three directions cost more power than they gain in coverage. The Tonna mast alone adds 0 stations that would otherwise be missing.
+Feeding goes through a switch. With full power on whichever system is being worked, the array reaches **438 stations** across the contest (Germany 321, by the DARC list 559). Split across the two rotator stacks, half power each, it is 334; with only three fixed headings per rotator 438; spread over all three systems at once only 267 — three directions cost more power than they gain in coverage. The Tonna mast alone adds 0 stations that would otherwise be missing.
 
 ## In three dimensions
 
@@ -158,7 +159,7 @@ The same view for every site: the terrain comes from the Austrian lidar survey, 
 
 ![Bar chart of every site in the series with the same array: one bar per site of the stations it reaches, stacked by country](../../../assets/karten/standorte-vergleich-serie.png)
 
-Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with 1 000 watts on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
+Every site in this series with **the same array, the same counting rule and the same logs** — only then are the numbers comparable. Reached means: horizon below the horizontal and enough gain for the distance (6 dBi to 300 km, then 3 dB per further 100 km), with full power on whichever system is being worked. **Both large antennas sit on rotators** — so the count is what is reachable across the whole contest, not what one fixed heading covers.
 
 The count runs on the **IARU logs 2024/2025 and the Marconi 2025**: they record every country alike. The DARC list covers Germany only — it sits in its own column, otherwise every site that looks west wins on the data alone.
 
@@ -191,9 +192,9 @@ Anyone who knows the earlier articles in this series will find different numbers
 | Germany (DARC list) | 562 below the horizontal of 1 125 |
 | Array | three masts · mast 1 10 m (2 × 12JXX2 at 6.9/9.7 m, rotator) · mast 2 7 m (2 × 12JXX2 at 3.9/6.7 m, rotator) · mast 3 7 m (2 × 9-el Tonna at 3.9/6.7 m, fixed) |
 | Headings | DL-Stack 338° / 318° / 348° · Rotor-Stack 328° / 0° / 312° · Tonna fest 0° |
-| switched · 1 000 W | 438 · ≤ 500 km 247 · DL 321 · with three fixed headings per rotator 438 |
-| split · 500 W each | 334 · ≤ 500 km 247 · DL 226 |
-| all three at once · 333 W each | 267 · ≤ 500 km 247 · DL 162 |
+| switched · full power | 438 · ≤ 500 km 247 · DL 321 · with three fixed headings per rotator 438 |
+| split · half power each | 334 · ≤ 500 km 247 · DL 226 |
+| all three at once · a third each | 267 · ≤ 500 km 247 · DL 162 |
 | without the Tonna mast | 438 instead of 438 |
 | Σ kilometres | 196 655 km |
 | strict count | only directions below −0.3°: 334 · ≤ 500 km 247 · DL 226 |

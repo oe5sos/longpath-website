@@ -34,11 +34,19 @@ const jahre = nachJahr(await alleBeitraege(lang));
           </div>
           <div class="rows">
             {beitraege.map((p) => (
-              <a class="row" href={`${vor}/blog/${blossId(p)}/`}>
-                <span class="row__date">{datumKurz(p.data.datum, lang)}</span>
-                <span class="row__title">{p.data.titel}</span>
-                <span class="row__ref">{wert(p.data.sota?.referenz)}</span>
-              </a>
+              p.data.ruht ? (
+                <div class="row row--ruht" aria-disabled="true">
+                  <span class="row__date">{datumKurz(p.data.datum, lang)}</span>
+                  <span class="row__title">{p.data.titel}</span>
+                  <span class="row__ref">{t.ruht.kennzeichen}</span>
+                </div>
+              ) : (
+                <a class="row" href={`${vor}/blog/${blossId(p)}/`}>
+                  <span class="row__date">{datumKurz(p.data.datum, lang)}</span>
+                  <span class="row__title">{p.data.titel}</span>
+                  <span class="row__ref">{wert(p.data.sota?.referenz)}</span>
+                </a>
+              )
             ))}
           </div>
         </>
@@ -74,4 +82,6 @@ const jahre = nachJahr(await alleBeitraege(lang));
     .row__date { grid-column: 1; }
     .row__title, .row__ref { grid-column: 1 / -1; }
   }
+  .row--ruht { opacity: .38; cursor: default; }
+  .row--ruht:hover { background: none; }
 </style>
