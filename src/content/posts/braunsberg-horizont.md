@@ -201,13 +201,13 @@ Nachgerechnet am 4. Dezember: die drei Standorte der engeren Wahl, dieselbe Anla
 
 Gezählt wird auf den IARU-Logs 2024/2025 und dem Marconi 2025. **Erreichbar** heißt: Horizont unter der Waagrechten und genug Gewinn für die Entfernung (6 dBi bis 300 km, danach 3 dB je weitere 100 km).
 
-| Standort | erreichbar | davon nur knapp | Deutschland | davon nur knapp |
+| Standort | erreichbar | knapp | Deutschland | knapp |
 |---|---:|---:|---:|---:|
 | Stuhleck | 1 549 | 373 | 326 | 180 |
 | Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
 | Braunsberg | 1 172 | 831 | 454 | 454 |
 
-**Knapp** heißt: das Gelände liegt weniger als drei Zehntelgrad unter der Waagrechten. Zählt man nur die freien Richtungen, dreht sich die Reihenfolge: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
+Die Spalten **knapp** sind darin schon enthalten. **Knapp** heißt: das Gelände liegt weniger als drei Zehntelgrad unter der Waagrechten. Zählt man nur die freien Richtungen, dreht sich die Reihenfolge: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
 [Die drei nebeneinander, mit Horizont, Karten und Plätzen](/blog/drei-berge/)
 

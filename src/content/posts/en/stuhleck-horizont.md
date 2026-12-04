@@ -154,6 +154,7 @@ Masts 1 and 2 are 11.7 metres apart, mast 3 a good 21 metres from mast 1. No guy
 
 ## Stuhleck and Feuerkogel
 
+*An earlier calculation from September, with its own antenna plan for each hill. The current common basis is further down under “The comparison”.*
 
 ![Comparison sheet "Two sites, two directions": for the Feuerkogelhaus and the Stuhleck one bar each of the clearly visible stations by country — Feuerkogel 1,388 with a large German, Polish and Czech share, Stuhleck 1,741 with Italy, Croatia and Slovenia on top —, next to it Germany clear, the figures of the planned installation, switched and split, and the sum of kilometres](../../../assets/karten/feuerkogel-stuhleck-vergleich.png)
 
@@ -284,13 +285,13 @@ Checked again on 4 December: the three shortlisted sites, the same array, the sa
 
 Counted on the IARU logs 2024/2025 and the Marconi 2025. **Reached** means: horizon below the horizontal and enough gain for the distance (6 dBi up to 300 km, then 3 dB for every further 100 km).
 
-| Site | reached | of which only marginal | Germany | of which only marginal |
+| Site | reached | marginal | Germany | marginal |
 |---|---:|---:|---:|---:|
 | Stuhleck | 1 549 | 373 | 326 | 180 |
 | Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
 | Braunsberg | 1 172 | 831 | 454 | 454 |
 
-**Marginal** means the terrain lies less than three tenths of a degree below the horizontal. Count only the clear directions and the order changes: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
+The **marginal** columns are included in the figure before them. **Marginal** means the terrain lies less than three tenths of a degree below the horizontal. Count only the clear directions and the order changes: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
 [The three side by side, with horizon, maps and sites](/en/blog/drei-berge/)
 

@@ -178,6 +178,13 @@ const zeigeGitter = gipfel.length > 0 && gefuellt.length > 0;
     letter-spacing: .14em; text-transform: uppercase; color: var(--t5);
   }
   .body :global(hr) { border: 0; border-top: 1px solid var(--border-fine); margin: 2.5rem 0; }
+  /* Tabellen: Spalten duerfen nicht aneinanderkleben, schmal nichts hinausragen. */
+  .body :global(th + th), .body :global(td + td) { padding-left: .6rem; }
+  @media (max-width: 480px) {
+    .body :global(table) { font-size: .8em; max-width: 100%; }
+    .body :global(th), .body :global(td) { overflow-wrap: anywhere; }
+    .body :global(th + th), .body :global(td + td) { padding-left: .35rem; }
+  }
 
   .kit { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
   .kit li {

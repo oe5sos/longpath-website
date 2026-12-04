@@ -1,0 +1,444 @@
+---
+/* Stuhleck, Feuerkogelhaus und Braunsberg sehend nebeneinander.
+   Daten: horizont-werkzeug/serie/drei_berge.py → src/data/drei-berge.json */
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import daten from "../data/drei-berge.json";
+import { DEFAULT_LOCALE, type Locale } from "../i18n/ui";
+
+import lpStuhleck from "../assets/karten/stuhleck-lageplan.png";
+import lpFeuerkogel from "../assets/karten/feuerkogelhaus-lageplan.png";
+import lpBraunsberg from "../assets/karten/braunsberg-lageplan.png";
+import skStuhleck from "../assets/karten/stuhleck-stationen.png";
+import skFeuerkogel from "../assets/karten/feuerkogelhaus-stationen.png";
+import skBraunsberg from "../assets/karten/braunsberg-stationen.png";
+
+const lang = (Astro.currentLocale as Locale | undefined) ?? DEFAULT_LOCALE;
+const vor = lang === DEFAULT_LOCALE ? "" : `/${lang}`;
+
+const T = {
+  de: {
+    titel: "Drei Berge nebeneinander",
+    beschreibung: "Stuhleck, Feuerkogel und Braunsberg auf 145 MHz im direkten Vergleich: Horizont, Stationen und die Plätze.",
+    kicker: "ENGERE WAHL · 145 MHz", h1: "DREI BERGE",
+    lede: "Stuhleck, Feuerkogel, Braunsberg — dieselbe Anlage, dieselbe Zählregel, dieselben Logs.",
+    frei: "frei", knapp: "knapp", zu: "zu",
+    legende: "frei: Gelände mindestens drei Zehntelgrad unter der Waagrechten · knapp: bis null · zu: darüber",
+    rose: "Wohin der Platz offen ist",
+    roseText: "Der Ring ist der Horizont, die Balken sind die Contest-Stationen bis 700 km je zehn Grad. Alle drei im selben Maßstab.",
+    erreichbar: "Stationen erreichbar", davon: (n: string) => `davon ${n} nur knapp`, ohne: "keine davon knapp",
+    bericht: "Zum Bericht",
+    zaehlen: "Was verlässlich ist und was knapp",
+    zaehlenText: "Beide großen Antennen drehen, volle Leistung auf dem System, mit dem gearbeitet wird. Grün steht frei, Bernstein hängt am Abend.",
+    masse: ["Stationen bis 700 km", "Deutschland (IARU-Logs)", "Deutschland (DARC-Liste)", "Stationen bis 500 km", "Kilometersumme"],
+    ringsum: "Der Horizont ringsum",
+    ringsumText: "Je niedriger, desto besser. Die Linie ist die Waagrechte, der Maßstab bei allen dreien gleich; über +3° ist abgeschnitten.",
+    richtungen: ["N", "O", "S", "W", "N"],
+    staedte: "Richtung für Richtung",
+    staedteText: "Winkel des Geländes in der Peilung zur Stadt, 10 m Antennenhöhe.",
+    stadt: "Stadt",
+    namen: { muenchen: "München", stuttgart: "Stuttgart", nuernberg: "Nürnberg", frankfurt: "Frankfurt", berlin: "Berlin", prag: "Prag", warschau: "Warschau", budapest: "Budapest", belgrad: "Belgrad", zagreb: "Zagreb", ljubljana: "Ljubljana", venedig: "Venedig" },
+    platz: "Am Platz",
+    boden: "Mastplatz", zugang: "Zugang", nahfeld: "Eigenes Nahfeld sperrt", beachten: "Zu beachten", laender: "Länder erreichbar", grad: "Grad frei / knapp / zu",
+    plaene: "Die Plätze von oben", karten: "Wo die Stationen sind",
+    kartenText: "Die Karten zählen mit drei festen Stellungen je Rotor und liegen deshalb unter den Zahlen oben. Zum Vergrößern anklicken.",
+    folgt: "Was daraus folgt",
+    vorbehalt: "Rechnung, keine Messung. Fernhorizont aus SRTM mit dreißig Meter Raster, 10 m Antennenhöhe, Standardatmosphäre. Gezählt werden Logs der Jahre 2024 und 2025, keine zugesagten Verbindungen. Gerade die knappen Richtungen entscheidet der Abend.",
+    zurueck: "Zurück zum Blog",
+  },
+  en: {
+    titel: "Three hills side by side",
+    beschreibung: "Stuhleck, Feuerkogel and Braunsberg on 145 MHz compared directly: horizon, stations and the sites.",
+    kicker: "SHORTLIST · 145 MHz", h1: "THREE HILLS",
+    lede: "Stuhleck, Feuerkogel, Braunsberg — the same array, the same counting rule, the same logs.",
+    frei: "clear", knapp: "marginal", zu: "blocked",
+    legende: "clear: terrain at least three tenths of a degree below the horizontal · marginal: up to zero · blocked: above",
+    rose: "Where each site is open",
+    roseText: "The ring is the horizon, the bars are contest stations up to 700 km per ten degrees. All three on the same scale.",
+    erreichbar: "stations reached", davon: (n: string) => `of which ${n} only marginal`, ohne: "none of them marginal",
+    bericht: "Read the report",
+    zaehlen: "What is dependable and what is marginal",
+    zaehlenText: "Both large antennas rotate, full power on whichever system is being worked. Green stands clear, amber depends on the evening.",
+    masse: ["Stations up to 700 km", "Germany (IARU logs)", "Germany (DARC list)", "Stations up to 500 km", "Sum of kilometres"],
+    ringsum: "The horizon all round",
+    ringsumText: "The lower the better. The line is the horizontal; all three share one scale, cut off above +3°.",
+    richtungen: ["N", "E", "S", "W", "N"],
+    staedte: "Direction by direction",
+    staedteText: "Terrain angle on the bearing to each city, antenna at 10 m.",
+    stadt: "City",
+    namen: { muenchen: "Munich", stuttgart: "Stuttgart", nuernberg: "Nuremberg", frankfurt: "Frankfurt", berlin: "Berlin", prag: "Prague", warschau: "Warsaw", budapest: "Budapest", belgrad: "Belgrade", zagreb: "Zagreb", ljubljana: "Ljubljana", venedig: "Venice" },
+    platz: "On the ground",
+    boden: "Mast position", zugang: "Access", nahfeld: "Blocked by the near field", beachten: "Mind", laender: "Countries reached", grad: "Degrees clear / marginal / blocked",
+    plaene: "The sites from above", karten: "Where the stations are",
+    kartenText: "The maps count with three fixed headings per rotator and are therefore below the figures above. Click to enlarge.",
+    folgt: "What follows from it",
+    vorbehalt: "A calculation, not a measurement. Far horizon from SRTM on a thirty metre grid, antenna at 10 m, standard atmosphere. The counts are logs from 2024 and 2025, not promised contacts. The marginal directions in particular are decided by the evening.",
+    zurueck: "Back to the blog",
+  },
+  es: {
+    titel: "Tres montes frente a frente",
+    beschreibung: "Stuhleck, Feuerkogel y Braunsberg en 145 MHz, comparados directamente: horizonte, estaciones y los sitios.",
+    kicker: "SELECCIÓN · 145 MHz", h1: "TRES MONTES",
+    lede: "Stuhleck, Feuerkogel, Braunsberg — la misma instalación, la misma regla de recuento, los mismos registros.",
+    frei: "libre", knapp: "justo", zu: "cerrado",
+    legende: "libre: el terreno queda al menos tres décimas de grado por debajo de la horizontal · justo: hasta cero · cerrado: por encima",
+    rose: "Hacia dónde está abierto cada sitio",
+    roseText: "El anillo es el horizonte; las barras, las estaciones de concurso hasta 700 km cada diez grados. Los tres a la misma escala.",
+    erreichbar: "estaciones alcanzables", davon: (n: string) => `de ellas ${n} solo justas`, ohne: "ninguna de ellas justa",
+    bericht: "Leer el informe",
+    zaehlen: "Qué es seguro y qué es justo",
+    zaehlenText: "Las dos antenas grandes giran, potencia completa en el sistema con el que se trabaja. El verde está libre, el ámbar depende de la tarde.",
+    masse: ["Estaciones hasta 700 km", "Alemania (registros IARU)", "Alemania (lista DARC)", "Estaciones hasta 500 km", "Suma de kilómetros"],
+    ringsum: "El horizonte alrededor",
+    ringsumText: "Cuanto más bajo, mejor. La línea es la horizontal; la escala es la misma en los tres, recortada por encima de +3°.",
+    richtungen: ["N", "E", "S", "O", "N"],
+    staedte: "Rumbo por rumbo",
+    staedteText: "Ángulo del terreno en el rumbo hacia cada ciudad, antena a 10 m.",
+    stadt: "Ciudad",
+    namen: { muenchen: "Múnich", stuttgart: "Stuttgart", nuernberg: "Núremberg", frankfurt: "Fráncfort", berlin: "Berlín", prag: "Praga", warschau: "Varsovia", budapest: "Budapest", belgrad: "Belgrado", zagreb: "Zagreb", ljubljana: "Liubliana", venedig: "Venecia" },
+    platz: "Sobre el terreno",
+    boden: "Lugar de los mástiles", zugang: "Acceso", nahfeld: "El entorno cercano tapa", beachten: "A tener en cuenta", laender: "Países alcanzables", grad: "Grados libres / justos / cerrados",
+    plaene: "Los sitios desde arriba", karten: "Dónde están las estaciones",
+    kartenText: "Los mapas cuentan con tres posiciones fijas por rotor y por eso quedan por debajo de las cifras de arriba. Clic para ampliar.",
+    folgt: "Qué se desprende",
+    vorbehalt: "Es un cálculo, no una medición. Horizonte lejano de SRTM con malla de treinta metros, antena a 10 m, atmósfera estándar. Se cuentan registros de 2024 y 2025, no contactos garantizados. Precisamente los rumbos justos los decide la tarde.",
+    zurueck: "Volver al blog",
+  },
+}[lang];
+
+/* Was nicht aus dem Rechenwerk kommt, sondern aus den drei Berichten. */
+const PLATZ: Record<string, { post: string; boden: string; zugang: Record<Locale, string>; nahfeld: [number, number, number]; beachten: Record<Locale, string> }> = {
+  stuhleck: {
+    post: "stuhleck-horizont", boden: "1 778 m", nahfeld: [65, 56, 0],
+    zugang: { de: "Mit dem Auto bis oben. Forststraße, das Haus gehört dem Alpenverein — Zufahrt vorher klären.", en: "Drive to the top. Forest road, the hut belongs to the Alpine Club — clear access beforehand.", es: "En coche hasta arriba. Pista forestal; el refugio es del Club Alpino: aclarar antes el acceso." },
+    beachten: { de: "Richtung Seilbahn wird nicht gesendet; die Rechnung spart den Sektor und sein Gegenüber aus.", en: "No transmitting towards the lift; the calculation leaves out that sector and the opposite one.", es: "No se transmite hacia el remonte; el cálculo excluye ese sector y el opuesto." },
+  },
+  feuerkogelhaus: {
+    post: "feuerkogel-horizont", boden: "1 594 m", nahfeld: [57, 43, 24],
+    zugang: { de: "Seilbahn, Gasthaus am Platz.", en: "Cable car, inn on site.", es: "Teleférico, posada en el sitio." },
+    beachten: { de: "Masten eng am Haus zwischen Weg, Paragleiter-Rampe und Abbruch; Umsetzer OE5XFK an der Westecke.", en: "Masts tight against the house between path, paraglider ramp and drop; repeater OE5XFK at the west corner.", es: "Mástiles pegados a la casa entre camino, rampa de parapente y cortado; repetidor OE5XFK en la esquina oeste." },
+  },
+  braunsberg: {
+    post: "braunsberg-horizont", boden: "341 m", nahfeld: [6, 1, 0],
+    zugang: { de: "Straße bis zum Parkplatz, die Masten in der Wiese daneben.", en: "Road up to the car park, masts in the meadow beside it.", es: "Carretera hasta el aparcamiento; los mástiles en el prado contiguo." },
+    beachten: { de: "Keltisches Oppidum, eingetragene archäologische Stätte nebenan, Natura 2000 — Erdnägel vorher klären.", en: "Celtic oppidum, listed archaeological site next door, Natura 2000 — clear ground stakes beforehand.", es: "Oppidum celta, yacimiento arqueológico registrado al lado, Natura 2000: consultar antes de clavar piquetas." },
+  },
+};
+
+const FOLGT = {
+  de: [
+    ["Stuhleck", "erreicht am meisten: 1 549 Stationen, 18 Länder, 248 Grad frei. Die Lücke ist Deutschland — 326, davon 180 nur knapp."],
+    ["Feuerkogelhaus", "ist am verlässlichsten: nur 33 von 1 302 Stationen knapp, Deutschland 588 ohne eine einzige knappe. Nach Süden ist zu."],
+    ["Braunsberg", "ist am einfachsten zu bestücken — aber 831 von 1 172 Stationen liegen nur knapp, die deutschen alle."],
+  ],
+  en: [
+    ["Stuhleck", "reaches the most: 1 549 stations, 18 countries, 248 degrees clear. The gap is Germany — 326, of which 180 only marginal."],
+    ["Feuerkogelhaus", "is the most dependable: only 33 of 1 302 stations marginal, Germany 588 with not a single marginal one. The south is shut."],
+    ["Braunsberg", "is the easiest to set up on — but 831 of 1 172 stations are only marginal, all the German ones."],
+  ],
+  es: [
+    ["Stuhleck", "alcanza lo máximo: 1 549 estaciones, 18 países, 248 grados libres. El hueco es Alemania: 326, de ellas 180 solo justas."],
+    ["Feuerkogelhaus", "es el más seguro: solo 33 de 1 302 estaciones justas, Alemania 588 sin ninguna justa. Hacia el sur está cerrado."],
+    ["Braunsberg", "es el más fácil de montar, pero 831 de 1 172 estaciones son solo justas, todas las alemanas."],
+  ],
+}[lang];
+
+const z = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+const grad = (a: number) => `${a < 0 ? "−" : "+"}${Math.abs(a).toFixed(2).replace(".", lang === "en" ? "." : ",")}°`;
+const KL = ["frei", "knapp", "zu"] as const;
+
+/* ── Windrose ─────────────────────────────────────────────── */
+const punkt = (r: number, w: number) => {
+  const t = (w * Math.PI) / 180;
+  return `${(r * Math.sin(t)).toFixed(2)} ${(-r * Math.cos(t)).toFixed(2)}`;
+};
+const ringstueck = (r0: number, r1: number, w0: number, w1: number) => {
+  const gross = w1 - w0 > 180 ? 1 : 0;
+  return `M${punkt(r1, w0)}A${r1} ${r1} 0 ${gross} 1 ${punkt(r1, w1)}L${punkt(r0, w1)}A${r0} ${r0} 0 ${gross} 0 ${punkt(r0, w0)}Z`;
+};
+const hoechster = Math.max(...daten.flatMap((d) => d.sektoren.map((s) => s[0] + s[1] + s[2])));
+const rose = (d: (typeof daten)[number]) => {
+  const ring: { k: number; pfad: string }[] = [];
+  let von = 0;
+  for (let b = 1; b <= 360; b++) {
+    if (b === 360 || d.klassen[b] !== d.klassen[von]) {
+      ring.push({ k: d.klassen[von], pfad: ringstueck(104, 112, von, Math.min(b, 359.99)) });
+      von = b;
+    }
+  }
+  const balken: { k: number; pfad: string }[] = [];
+  d.sektoren.forEach((s, i) => {
+    let r = 0;
+    s.forEach((n, k) => {
+      if (!n) return;
+      const r1 = r + (n / hoechster) * 100;
+      balken.push({ k, pfad: ringstueck(r, r1, i * 10 + 0.6, i * 10 + 9.4) });
+      r = r1;
+    });
+  });
+  return { ring, balken };
+};
+
+/* ── Horizontstreifen: −1,2° unten bis +3° oben ───────────── */
+const UNTEN = -1.2, OBEN = 3.0;
+const hoehe = (a: number) => ((OBEN - Math.max(UNTEN, Math.min(OBEN, a))) / (OBEN - UNTEN)) * 100;
+const streifen = (d: (typeof daten)[number]) =>
+  [0, 1, 2].map((k) => d.horizont.map((a, b) => (d.klassen[b] === k ? `M${b} 100V${hoehe(a).toFixed(1)}h1.05V100Z` : "")).join(""));
+
+const messwerte = [
+  daten.map((d) => d.erreichbar), daten.map((d) => d.deutschland), daten.map((d) => d.darc),
+  daten.map((d) => d.bis500), daten.map((d) => d.km),
+].map((reihe) => ({ reihe, max: Math.max(...reihe.map((p) => p[0] + p[1])) }));
+
+const staedte = Object.keys(daten[0].staedte) as (keyof (typeof daten)[number]["staedte"])[];
+const lageplaene = [lpStuhleck, lpFeuerkogel, lpBraunsberg];
+const stationskarten = [skStuhleck, skFeuerkogel, skBraunsberg];
+---
+
+<Base titel={T.titel} beschreibung={T.beschreibung} raum="blog">
+  <main class="wrap">
+    <article>
+      <div class="body">
+        <header class="hero">
+          <p class="caps">{T.kicker}</p>
+          <h1>{T.h1}</h1>
+          <p class="lede">{T.lede}</p>
+          <p class="legende">
+            <span class="punkt punkt--frei"></span>{T.frei}
+            <span class="punkt punkt--knapp"></span>{T.knapp}
+            <span class="punkt punkt--zu"></span>{T.zu}
+          </p>
+          <p class="klein">{T.legende}</p>
+        </header>
+
+        <section>
+          <h2>{T.rose}</h2>
+          <p class="klein">{T.roseText}</p>
+          <div class="drei">
+            {daten.map((d) => {
+              const r = rose(d);
+              return (
+                <div class="panel karte">
+                  <div class="panel__head"><h3>{d.name}</h3><span class="caps num">{d.loc}</span></div>
+                  <svg viewBox="-132 -132 264 264" role="img" aria-label={`${d.name}: ${T.grad} ${d.grad.join(" / ")}`}>
+                    <circle r="50" class="gitter" /><circle r="100" class="gitter" />
+                    <line x1="-100" y1="0" x2="100" y2="0" class="gitter" /><line x1="0" y1="-100" x2="0" y2="100" class="gitter" />
+                    {r.balken.map((b) => <path d={b.pfad} class={`f-${KL[b.k]}`} />)}
+                    {r.ring.map((b) => <path d={b.pfad} class={`f-${KL[b.k]}`} />)}
+                    <text x="0" y="-119">{T.richtungen[0]}</text><text x="123" y="4">{T.richtungen[1]}</text>
+                    <text x="0" y="127">{T.richtungen[2]}</text><text x="-123" y="4">{T.richtungen[3]}</text>
+                  </svg>
+                  <div class="karte__zahl">
+                    <p><strong class="num">{z(d.erreichbar[0] + d.erreichbar[1])}</strong> {T.erreichbar}</p>
+                    <p class="klein">{d.erreichbar[1] ? T.davon(z(d.erreichbar[1])) : T.ohne}</p>
+                    <p class="klein num">{T.grad}: {d.grad.join(" / ")}</p>
+                    <a class="go" href={`${vor}/blog/${PLATZ[d.slug].post}/`}>{T.bericht}</a>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        <section>
+          <h2>{T.zaehlen}</h2>
+          <p class="klein">{T.zaehlenText}</p>
+          {messwerte.map((m, i) => (
+            <div class="mass">
+              <h3>{T.masse[i]}</h3>
+              {m.reihe.map((p, j) => (
+                <div class="balkenzeile">
+                  <span class="balkenzeile__name">{daten[j].name}</span>
+                  <span class="balkenzeile__bahn" aria-hidden="true">
+                    <i class="b-frei" style={`width:${(p[0] / m.max) * 100}%`}></i>
+                    <i class="b-knapp" style={`width:${(p[1] / m.max) * 100}%`}></i>
+                  </span>
+                  <span class="balkenzeile__zahl num">
+                    {z(p[0] + p[1])} <small>{z(p[0])} {T.frei} · {z(p[1])} {T.knapp}</small>
+                  </span>
+                </div>
+              ))}
+            </div>
+          ))}
+        </section>
+
+        <section>
+          <h2>{T.ringsum}</h2>
+          <p class="klein">{T.ringsumText}</p>
+          {daten.map((d) => {
+            const s = streifen(d);
+            return (
+              <figure class="streifen">
+                <figcaption>{d.name}</figcaption>
+                <div class="streifen__feld">
+                  <svg viewBox="0 0 360 100" preserveAspectRatio="none" role="img" aria-label={`${d.name}: ${T.ringsum}`}>
+                    {[90, 180, 270].map((x) => <line x1={x} y1="0" x2={x} y2="100" class="gitter" />)}
+                    {s.map((pfad, k) => <path d={pfad} class={`f-${KL[k]}`} />)}
+                    <line x1="0" x2="360" y1={hoehe(0)} y2={hoehe(0)} class="null" />
+                  </svg>
+                  <span class="marke" style={`top:${hoehe(0)}%`}>0°</span>
+                  <span class="marke" style={`top:${hoehe(2)}%`}>+2°</span>
+                  <span class="marke" style={`top:${hoehe(-1)}%`}>−1°</span>
+                </div>
+              </figure>
+            );
+          })}
+          <div class="achse" aria-hidden="true">
+            {T.richtungen.map((n, i) => <span style={`left:${i * 25}%`}>{n}</span>)}
+          </div>
+        </section>
+
+        <section>
+          <h2>{T.staedte}</h2>
+          <p class="klein">{T.staedteText}</p>
+          <table class="staedte">
+            <thead><tr><th>{T.stadt}</th>{daten.map((d) => <th>{d.name === "Feuerkogelhaus" ? "Feuer­kogel" : d.name}</th>)}</tr></thead>
+            <tbody>
+              {staedte.map((s) => (
+                <tr>
+                  <th scope="row">{T.namen[s]}</th>
+                  {daten.map((d) => {
+                    const { winkel, klasse: k } = d.staedte[s];
+                    return <td class="num"><span class={`punkt punkt--${KL[k]}`} title={[T.frei, T.knapp, T.zu][k]}></span>{grad(winkel)}</td>;
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+
+        <section>
+          <h2>{T.platz}</h2>
+          <div class="drei">
+            {daten.map((d) => (
+              <div class="panel karte">
+                <div class="panel__head"><h3>{d.name}</h3></div>
+                <dl>
+                  <dt>{T.boden}</dt><dd class="num">{PLATZ[d.slug].boden}</dd>
+                  <dt>{T.zugang}</dt><dd>{PLATZ[d.slug].zugang[lang]}</dd>
+                  <dt>{T.nahfeld}</dt><dd class="num">6 m: {PLATZ[d.slug].nahfeld[0]}° · 8 m: {PLATZ[d.slug].nahfeld[1]}° · 10 m: {PLATZ[d.slug].nahfeld[2]}°</dd>
+                  <dt>{T.laender}</dt><dd class="num">{d.laender}</dd>
+                  <dt>{T.beachten}</dt><dd>{PLATZ[d.slug].beachten[lang]}</dd>
+                </dl>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section>
+          <h2>{T.plaene}</h2>
+          <div class="drei">
+            {daten.map((d, i) => (
+              <figure class="bild">
+                <Image src={lageplaene[i]} alt={`${T.plaene}: ${d.name}`} widths={[480, 960, 2400]} sizes="(min-width: 900px) 360px, 100vw" />
+                <figcaption>{d.name}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
+        <section>
+          <h2>{T.karten}</h2>
+          <p class="klein">{T.kartenText}</p>
+          <div class="drei">
+            {daten.map((d, i) => (
+              <figure class="bild">
+                <Image src={stationskarten[i]} alt={`${T.karten}: ${d.name}`} widths={[480, 960, 2400]} sizes="(min-width: 900px) 360px, 100vw" />
+                <figcaption>{d.name}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
+        <section>
+          <h2>{T.folgt}</h2>
+          <ul class="folgt">
+            {FOLGT.map(([wer, was]) => <li><strong>{wer}</strong> {was}</li>)}
+          </ul>
+          <p class="klein">{T.vorbehalt}</p>
+          <a class="go" href={`${vor}/blog/`}>{T.zurueck}</a>
+        </section>
+      </div>
+    </article>
+  </main>
+</Base>
+
+<style>
+  .hero { padding: clamp(3rem, 9vh, 6rem) 0 0; display: flex; flex-direction: column; gap: .7rem; }
+  .hero h1 { font-size: clamp(2.2rem, 6.5vw, 4.2rem); letter-spacing: .05em; }
+  .lede { margin: .3rem 0 0; max-width: 52ch; color: var(--t4); }
+  .legende { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .6rem 0 0; font-size: .85rem; color: var(--t3); }
+  .legende .punkt:not(:first-child) { margin-left: .9rem; }
+  .klein { margin: 0; font-size: .85rem; line-height: 1.55; color: var(--t5); max-width: var(--measure); }
+  section { padding-top: clamp(2.8rem, 7vh, 4.5rem); display: flex; flex-direction: column; gap: .8rem; }
+  section h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); }
+
+  .punkt { display: inline-block; width: .6rem; height: .6rem; border-radius: 50%; margin-right: .35rem; flex: none; }
+  .punkt--frei { background: var(--ok); }
+  .punkt--knapp { background: var(--measured-hi); }
+  .punkt--zu { background: #47474f; }
+  .f-frei { fill: var(--ok); }
+  .f-knapp { fill: var(--measured-hi); }
+  .f-zu { fill: #47474f; }
+  .gitter { fill: none; stroke: var(--border); stroke-width: 1; vector-effect: non-scaling-stroke; }
+
+  .drei { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; margin-top: .6rem; align-items: start; }
+  @media (max-width: 900px) { .drei { grid-template-columns: minmax(0, 1fr); } }
+
+  .karte { display: flex; flex-direction: column; min-width: 0; }
+  .karte .panel__head { justify-content: space-between; }
+  .karte .panel__head h3 { font-size: 1rem; letter-spacing: .1em; text-transform: uppercase; color: var(--t2); }
+  .karte svg { display: block; width: 100%; max-width: 420px; margin: .4rem auto 0; height: auto; }
+  .karte svg text { fill: var(--t5); font: 10px var(--ff-mono); text-anchor: middle; }
+  .karte__zahl { display: flex; flex-direction: column; gap: .25rem; padding: .6rem 1rem 1.1rem; }
+  .karte__zahl p { margin: 0; }
+  .karte__zahl strong { font-size: 1.7rem; font-weight: 500; color: var(--t1); margin-right: .3rem; }
+  .karte__zahl .go { margin-top: .7rem; }
+
+  .mass { display: flex; flex-direction: column; gap: .35rem; padding-top: 1rem; }
+  .mass h3 { font-size: 1.05rem; color: var(--t2); }
+  .balkenzeile { display: grid; grid-template-columns: 9rem minmax(0, 1fr) 17rem; gap: .9rem; align-items: center; }
+  .balkenzeile__name { font-size: .9rem; }
+  .balkenzeile__bahn { display: flex; height: 14px; background: var(--panel-2); border-radius: 3px; overflow: hidden; }
+  .balkenzeile__bahn i { display: block; height: 100%; }
+  .b-frei { background: var(--ok); }
+  .b-knapp { background: var(--measured-hi); }
+  .balkenzeile__zahl { font-size: .9rem; color: var(--t1); }
+  .balkenzeile__zahl small { font-size: .72rem; color: var(--t5); margin-left: .4rem; }
+  @media (max-width: 760px) {
+    .balkenzeile { grid-template-columns: minmax(0, 1fr); gap: .2rem; padding-bottom: .5rem; }
+  }
+
+  .streifen { margin: .4rem 0 0; }
+  .streifen figcaption { font-family: var(--ff-cond); font-size: 1.05rem; color: var(--t2); }
+  .streifen__feld { position: relative; margin-left: 2.4rem; border-bottom: 1px solid var(--border); }
+  .streifen__feld svg { display: block; width: 100%; height: clamp(80px, 14vw, 130px); }
+  .null { stroke: var(--t3); stroke-width: 1; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+  .marke { position: absolute; right: calc(100% + .35rem); transform: translateY(-50%); font: .65rem var(--ff-mono); color: var(--t5); }
+  .achse { position: relative; height: 1.2rem; margin-left: 2.4rem; font: .75rem var(--ff-mono); color: var(--t5); }
+  .achse span { position: absolute; transform: translateX(-50%); }
+  .achse span:first-child { transform: none; }
+  .achse span:last-child { transform: translateX(-100%); }
+
+  .staedte { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9rem; }
+  .staedte th, .staedte td { text-align: left; padding: .45rem .3rem; border-bottom: 1px solid var(--border-fine); font-weight: 300; }
+  .staedte thead th { font-family: var(--ff-cond); font-weight: 500; color: var(--t2); border-bottom-color: var(--border); }
+  .staedte td { white-space: nowrap; color: var(--t2); }
+  @media (max-width: 480px) {
+    .staedte { font-size: .74rem; }
+    .staedte td .punkt { width: .45rem; height: .45rem; margin-right: .2rem; }
+  }
+
+  dl { margin: 0; padding: .9rem 1rem 1.1rem; display: flex; flex-direction: column; }
+  dt { font: 9px var(--ff-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--t5); margin-top: .8rem; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: .15rem 0 0; font-size: .92rem; line-height: 1.5; color: var(--t2); }
+
+  .bild { margin: 0; min-width: 0; }
+  .bild :global(img) { display: block; width: 100%; height: auto; border: 1px solid var(--border-fine); border-radius: var(--radius-s); }
+  .bild figcaption { margin-top: .4rem; font-size: .85rem; color: var(--t4); }
+
+  .folgt { margin: 0; padding-left: 1.1rem; max-width: var(--measure); }
+  .folgt li { margin-bottom: .6rem; }
+  .folgt strong { color: var(--t1); font-weight: 500; }
+</style>

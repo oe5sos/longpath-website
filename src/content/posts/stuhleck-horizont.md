@@ -157,6 +157,7 @@ Mast 1 und Mast 2 stehen 11,7 Meter auseinander, Mast 3 gut 21 Meter von Mast 1.
 
 ## Stuhleck und Feuerkogel
 
+*Frühere Rechnung vom September, mit eigenen Antennenplänen je Berg. Der gemeinsame, aktuelle Stand steht weiter unten unter „Der Vergleich“.*
 
 ![Vergleichsblatt „Zwei Standorte, zwei Richtungen“: für Feuerkogelhaus und Stuhleck je ein Balken der frei sichtbaren Stationen nach Land — Feuerkogel 1 388 mit großem deutschem, polnischem und tschechischem Anteil, Stuhleck 1 741 mit Italien, Kroatien und Slowenien dazu —, daneben Deutschland frei, die Zahlen der geplanten Anlage, umgeschaltet und geteilt, und die Summe der Kilometer](../../assets/karten/feuerkogel-stuhleck-vergleich.png)
 
@@ -287,13 +288,13 @@ Nachgerechnet am 4. Dezember: die drei Standorte der engeren Wahl, dieselbe Anla
 
 Gezählt wird auf den IARU-Logs 2024/2025 und dem Marconi 2025. **Erreichbar** heißt: Horizont unter der Waagrechten und genug Gewinn für die Entfernung (6 dBi bis 300 km, danach 3 dB je weitere 100 km).
 
-| Standort | erreichbar | davon nur knapp | Deutschland | davon nur knapp |
+| Standort | erreichbar | knapp | Deutschland | knapp |
 |---|---:|---:|---:|---:|
 | Stuhleck | 1 549 | 373 | 326 | 180 |
 | Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
 | Braunsberg | 1 172 | 831 | 454 | 454 |
 
-**Knapp** heißt: das Gelände liegt weniger als drei Zehntelgrad unter der Waagrechten. Zählt man nur die freien Richtungen, dreht sich die Reihenfolge: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
+Die Spalten **knapp** sind darin schon enthalten. **Knapp** heißt: das Gelände liegt weniger als drei Zehntelgrad unter der Waagrechten. Zählt man nur die freien Richtungen, dreht sich die Reihenfolge: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
 [Die drei nebeneinander, mit Horizont, Karten und Plätzen](/blog/drei-berge/)
 

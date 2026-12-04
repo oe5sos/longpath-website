@@ -201,13 +201,13 @@ Revisado el 4 de diciembre: los tres emplazamientos seleccionados, la misma inst
 
 El recuento se hace sobre los registros IARU 2024/2025 y el Marconi 2025. **Alcanzable** significa: horizonte por debajo de la horizontal y ganancia suficiente para la distancia (6 dBi hasta 300 km, después 3 dB por cada 100 km más).
 
-| Emplazamiento | alcanzables | de ellas solo justas | Alemania | de ellas solo justas |
+| Emplazamiento | alcanz. | justas | Alemania | justas |
 |---|---:|---:|---:|---:|
 | Stuhleck | 1 549 | 373 | 326 | 180 |
 | Feuerkogelhaus | 1 302 | 33 | 588 | 0 |
 | Braunsberg | 1 172 | 831 | 454 | 454 |
 
-**Justo** significa que el terreno queda menos de tres décimas de grado por debajo de la horizontal. Si solo se cuentan las direcciones libres, cambia el orden: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
+Las columnas **justas** ya están incluidas en la cifra anterior. **Justo** significa que el terreno queda menos de tres décimas de grado por debajo de la horizontal. Si solo se cuentan las direcciones libres, cambia el orden: Feuerkogel 1 269, Stuhleck 1 176, Braunsberg 341.
 
 [Los tres frente a frente, con horizonte, mapas y sitios](/es/blog/drei-berge/)
 
