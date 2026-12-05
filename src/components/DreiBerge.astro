@@ -23,13 +23,21 @@ const T = {
     kicker: "ENGERE WAHL · 145 MHz", h1: "DREI BERGE",
     lede: "Stuhleck, Feuerkogel, Braunsberg — dieselbe Anlage, dieselbe Zählregel, dieselben Logs.",
     frei: "frei", knapp: "knapp", zu: "zu",
-    legende: "frei: Gelände mindestens drei Zehntelgrad unter der Waagrechten · knapp: bis null · zu: darüber",
+    farbenTitel: "Was Grün, Gelb und Grau heißen",
+    farbenText: "Von der Antenne aus, zehn Meter über dem Boden, reicht der Blick in jede Richtung bis zu einer Geländekante. Die Farbe sagt, ob diese Kante unter oder über der Waagrechten liegt.",
+    farben: [
+      ["frei", "Grün · frei", "Kante mindestens 0,3° unter der Waagrechten", "Das Gelände steht nicht im Weg. Das sind die verlässlichen Richtungen."],
+      ["knapp", "Gelb · knapp", "Kante zwischen −0,3° und 0°", "Das Signal streift die Kante. Es geht etwas, aber mit Verlust; ob es reicht, entscheidet der Abend. Zählt als erreichbar mit."],
+      ["zu", "Grau · zu", "Kante bei 0° oder höher", "Das Gelände steht im Weg. Stationen in diesen Richtungen zählen nicht als erreichbar."],
+    ],
+    skizze: "Gestrichelt die Waagrechte. Winkel stark überhöht.",
+    farbenNur: "Grün oder Gelb allein heißt noch nicht erreichbar: Die Antennen müssen für die Entfernung auch ausreichen. Die Farben bewerten nur das ferne Gelände, nicht Häuser oder Bäume am Platz. Alles gerechnet, nicht gemessen.",
     rose: "Wohin der Platz offen ist",
-    roseText: "Der Ring ist der Horizont, die Balken sind die Contest-Stationen bis 700 km je zehn Grad. Alle drei im selben Maßstab.",
+    roseText: "Der Ring zeigt je Grad die Farbe des Horizonts. Die Balken sind die Contest-Stationen bis 700 km je zehn Grad, aufgeteilt nach Grün, Gelb und Grau. Alle drei im selben Maßstab.",
     erreichbar: "Stationen erreichbar", davon: (n: string) => `davon ${n} nur knapp`, ohne: "keine davon knapp",
     bericht: "Zum Bericht",
     zaehlen: "Was verlässlich ist und was knapp",
-    zaehlenText: "Beide großen Antennen drehen, volle Leistung auf dem System, mit dem gearbeitet wird. Grün steht frei, Bernstein hängt am Abend.",
+    zaehlenText: "Beide großen Antennen drehen, volle Leistung auf dem System, mit dem gearbeitet wird. Grün steht frei, Gelb hängt am Abend. Grau kommt hier nicht vor, diese Stationen zählen nicht; der dunkle Rest einer Leiste ist nur der Abstand zum besten Standort.",
     masse: ["Stationen bis 700 km", "Deutschland (IARU-Logs)", "Deutschland (DARC-Liste)", "Stationen bis 500 km", "Kilometersumme"],
     ringsum: "Der Horizont ringsum",
     ringsumText: "Je niedriger, desto besser. Die Linie ist die Waagrechte, der Maßstab bei allen dreien gleich; über +3° ist abgeschnitten.",
@@ -41,7 +49,8 @@ const T = {
     platz: "Am Platz",
     boden: "Mastplatz", zugang: "Zugang", nahfeld: "Eigenes Nahfeld sperrt", beachten: "Zu beachten", laender: "Länder erreichbar", grad: "Grad frei / knapp / zu",
     plaene: "Die Plätze von oben", karten: "Wo die Stationen sind",
-    kartenText: "Die Karten zählen mit drei festen Stellungen je Rotor und liegen deshalb unter den Zahlen oben. Zum Vergrößern anklicken.",
+    plaeneText: "Hier bedeuten die Farben etwas anderes: Sie unterscheiden die Masten. Grün ist Mast 1, Gelb Mast 2, Hellblau Mast 3.",
+    kartenText: "Die Karten zählen mit drei festen Stellungen je Rotor und liegen deshalb unter den Zahlen oben. Punkte und Außenring: hell oder grün ist frei, gelb knapp, hier rot statt grau ist zu. Die Strahlen und Keile sind die Antennen: Grün Mast 1, Gelb Mast 2, Hellblau Mast 3. Zum Vergrößern anklicken.",
     folgt: "Was daraus folgt",
     vorbehalt: "Rechnung, keine Messung. Fernhorizont aus SRTM mit dreißig Meter Raster, 10 m Antennenhöhe, Standardatmosphäre. Gezählt werden Logs der Jahre 2024 und 2025, keine zugesagten Verbindungen. Gerade die knappen Richtungen entscheidet der Abend.",
     zurueck: "Zurück zum Blog",
@@ -52,13 +61,21 @@ const T = {
     kicker: "SHORTLIST · 145 MHz", h1: "THREE HILLS",
     lede: "Stuhleck, Feuerkogel, Braunsberg — the same array, the same counting rule, the same logs.",
     frei: "clear", knapp: "marginal", zu: "blocked",
-    legende: "clear: terrain at least three tenths of a degree below the horizontal · marginal: up to zero · blocked: above",
+    farbenTitel: "What green, yellow and grey mean",
+    farbenText: "From the antenna, ten metres above ground, the view in every direction ends at some edge of terrain. The colour says whether that edge lies below or above the horizontal.",
+    farben: [
+      ["frei", "Green · clear", "Edge at least 0.3° below the horizontal", "The terrain is not in the way. These are the dependable directions."],
+      ["knapp", "Yellow · marginal", "Edge between −0.3° and 0°", "The signal grazes the edge. Something gets through, but with loss; whether it is enough depends on the evening. Counted as reachable."],
+      ["zu", "Grey · blocked", "Edge at 0° or higher", "The terrain is in the way. Stations on these bearings are not counted as reachable."],
+    ],
+    skizze: "The dashed line is the horizontal. Angles greatly exaggerated.",
+    farbenNur: "Green or yellow alone does not yet mean reachable: the antennas also have to be enough for the distance. The colours judge only the distant terrain, not buildings or trees on site. All calculated, not measured.",
     rose: "Where each site is open",
-    roseText: "The ring is the horizon, the bars are contest stations up to 700 km per ten degrees. All three on the same scale.",
+    roseText: "The ring shows the colour of the horizon for every degree. The bars are contest stations up to 700 km per ten degrees, split into green, yellow and grey. All three on the same scale.",
     erreichbar: "stations reached", davon: (n: string) => `of which ${n} only marginal`, ohne: "none of them marginal",
     bericht: "Read the report",
     zaehlen: "What is dependable and what is marginal",
-    zaehlenText: "Both large antennas rotate, full power on whichever system is being worked. Green stands clear, amber depends on the evening.",
+    zaehlenText: "Both large antennas rotate, full power on whichever system is being worked. Green stands clear, yellow depends on the evening. Grey does not appear here, those stations are not counted; the dark remainder of a bar is only the gap to the best site.",
     masse: ["Stations up to 700 km", "Germany (IARU logs)", "Germany (DARC list)", "Stations up to 500 km", "Sum of kilometres"],
     ringsum: "The horizon all round",
     ringsumText: "The lower the better. The line is the horizontal; all three share one scale, cut off above +3°.",
@@ -70,7 +87,8 @@ const T = {
     platz: "On the ground",
     boden: "Mast position", zugang: "Access", nahfeld: "Blocked by the near field", beachten: "Mind", laender: "Countries reached", grad: "Degrees clear / marginal / blocked",
     plaene: "The sites from above", karten: "Where the stations are",
-    kartenText: "The maps count with three fixed headings per rotator and are therefore below the figures above. Click to enlarge.",
+    plaeneText: "Here the colours mean something else: they tell the masts apart. Green is mast 1, yellow mast 2, light blue mast 3.",
+    kartenText: "The maps count with three fixed headings per rotator and are therefore below the figures above. Dots and outer ring: light or green is clear, yellow marginal, and here red instead of grey is blocked. The rays and wedges are the antennas: green mast 1, yellow mast 2, light blue mast 3. The maps are labelled in German. Click to enlarge.",
     folgt: "What follows from it",
     vorbehalt: "A calculation, not a measurement. Far horizon from SRTM on a thirty metre grid, antenna at 10 m, standard atmosphere. The counts are logs from 2024 and 2025, not promised contacts. The marginal directions in particular are decided by the evening.",
     zurueck: "Back to the blog",
@@ -81,13 +99,21 @@ const T = {
     kicker: "SELECCIÓN · 145 MHz", h1: "TRES MONTES",
     lede: "Stuhleck, Feuerkogel, Braunsberg — la misma instalación, la misma regla de recuento, los mismos registros.",
     frei: "libre", knapp: "justo", zu: "cerrado",
-    legende: "libre: el terreno queda al menos tres décimas de grado por debajo de la horizontal · justo: hasta cero · cerrado: por encima",
+    farbenTitel: "Qué significan verde, amarillo y gris",
+    farbenText: "Desde la antena, a diez metros del suelo, la vista llega en cada dirección hasta un borde del terreno. El color dice si ese borde queda por debajo o por encima de la horizontal.",
+    farben: [
+      ["frei", "Verde · libre", "Borde al menos 0,3° por debajo de la horizontal", "El terreno no estorba. Son los rumbos seguros."],
+      ["knapp", "Amarillo · justo", "Borde entre −0,3° y 0°", "La señal roza el borde. Algo pasa, pero con pérdida; que alcance o no depende de la tarde. Cuenta como alcanzable."],
+      ["zu", "Gris · cerrado", "Borde a 0° o más arriba", "El terreno está en medio. Las estaciones de esos rumbos no cuentan como alcanzables."],
+    ],
+    skizze: "La línea discontinua es la horizontal. Ángulos muy exagerados.",
+    farbenNur: "Verde o amarillo no significa todavía alcanzable: las antenas además tienen que bastar para la distancia. Los colores solo valoran el terreno lejano, no las casas ni los árboles del sitio. Todo calculado, no medido.",
     rose: "Hacia dónde está abierto cada sitio",
-    roseText: "El anillo es el horizonte; las barras, las estaciones de concurso hasta 700 km cada diez grados. Los tres a la misma escala.",
+    roseText: "El anillo muestra grado a grado el color del horizonte. Las barras son las estaciones de concurso hasta 700 km cada diez grados, repartidas en verde, amarillo y gris. Los tres a la misma escala.",
     erreichbar: "estaciones alcanzables", davon: (n: string) => `de ellas ${n} solo justas`, ohne: "ninguna de ellas justa",
     bericht: "Leer el informe",
     zaehlen: "Qué es seguro y qué es justo",
-    zaehlenText: "Las dos antenas grandes giran, potencia completa en el sistema con el que se trabaja. El verde está libre, el ámbar depende de la tarde.",
+    zaehlenText: "Las dos antenas grandes giran, potencia completa en el sistema con el que se trabaja. El verde está libre, el amarillo depende de la tarde. El gris no aparece aquí, esas estaciones no cuentan; el resto oscuro de una barra es solo la distancia al mejor sitio.",
     masse: ["Estaciones hasta 700 km", "Alemania (registros IARU)", "Alemania (lista DARC)", "Estaciones hasta 500 km", "Suma de kilómetros"],
     ringsum: "El horizonte alrededor",
     ringsumText: "Cuanto más bajo, mejor. La línea es la horizontal; la escala es la misma en los tres, recortada por encima de +3°.",
@@ -99,7 +125,8 @@ const T = {
     platz: "Sobre el terreno",
     boden: "Lugar de los mástiles", zugang: "Acceso", nahfeld: "El entorno cercano tapa", beachten: "A tener en cuenta", laender: "Países alcanzables", grad: "Grados libres / justos / cerrados",
     plaene: "Los sitios desde arriba", karten: "Dónde están las estaciones",
-    kartenText: "Los mapas cuentan con tres posiciones fijas por rotor y por eso quedan por debajo de las cifras de arriba. Clic para ampliar.",
+    plaeneText: "Aquí los colores significan otra cosa: distinguen los mástiles. Verde es el mástil 1, amarillo el 2, azul claro el 3.",
+    kartenText: "Los mapas cuentan con tres posiciones fijas por rotor y por eso quedan por debajo de las cifras de arriba. Puntos y anillo exterior: claro o verde es libre, amarillo justo, y aquí rojo en lugar de gris es cerrado. Los rayos y sectores son las antenas: verde mástil 1, amarillo 2, azul claro 3. Los mapas están rotulados en alemán. Clic para ampliar.",
     folgt: "Qué se desprende",
     vorbehalt: "Es un cálculo, no una medición. Horizonte lejano de SRTM con malla de treinta metros, antena a 10 m, atmósfera estándar. Se cuentan registros de 2024 y 2025, no contactos garantizados. Precisamente los rumbos justos los decide la tarde.",
     zurueck: "Volver al blog",
@@ -203,13 +230,40 @@ const stationskarten = [skStuhleck, skFeuerkogel, skBraunsberg];
           <p class="caps">{T.kicker}</p>
           <h1>{T.h1}</h1>
           <p class="lede">{T.lede}</p>
-          <p class="legende">
-            <span class="punkt punkt--frei"></span>{T.frei}
-            <span class="punkt punkt--knapp"></span>{T.knapp}
-            <span class="punkt punkt--zu"></span>{T.zu}
-          </p>
-          <p class="klein">{T.legende}</p>
         </header>
+
+        <section>
+          <h2>{T.farbenTitel}</h2>
+          <p class="klein">{T.farbenText}</p>
+          <div class="farben">
+            <figure class="skizze">
+              <svg viewBox="0 0 360 176" role="img" aria-label={T.farbenText}>
+                <path d="M30 72L316 22V72Z" class="f-zu" />
+                <path d="M30 72H316V114Z" class="f-knapp keil" />
+                <path d="M30 72L316 114V162Z" class="f-frei keil" />
+                <line x1="30" y1="72" x2="316" y2="72" class="null" />
+                <path d="M6 150Q30 132 54 150" class="boden" />
+                <path d="M30 141V72M22 66V78M30 66V78M38 66V78M22 72H38" class="mast" />
+                <text x="308" y="57" class="keilname">{T.zu}</text>
+                <text x="308" y="97" class="keilname">{T.knapp}</text>
+                <text x="308" y="137" class="keilname">{T.frei}</text>
+                <text x="322" y="76" class="gradzahl">0°</text>
+                <text x="322" y="118" class="gradzahl">{lang === "en" ? "−0.3°" : "−0,3°"}</text>
+              </svg>
+              <figcaption class="klein">{T.skizze}</figcaption>
+            </figure>
+            <ul class="farbliste">
+              {T.farben.map(([k, name, grenze, sinn]) => (
+                <li>
+                  <p class="farbliste__name"><span class={`punkt punkt--${k}`}></span>{name}</p>
+                  <p class="farbliste__grenze">{grenze}</p>
+                  <p>{sinn}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <p class="klein">{T.farbenNur}</p>
+        </section>
 
         <section>
           <h2>{T.rose}</h2>
@@ -327,6 +381,7 @@ const stationskarten = [skStuhleck, skFeuerkogel, skBraunsberg];
 
         <section>
           <h2>{T.plaene}</h2>
+          <p class="klein">{T.plaeneText}</p>
           <div class="drei">
             {daten.map((d, i) => (
               <figure class="bild">
@@ -367,8 +422,19 @@ const stationskarten = [skStuhleck, skFeuerkogel, skBraunsberg];
   .hero { padding: clamp(3rem, 9vh, 6rem) 0 0; display: flex; flex-direction: column; gap: .7rem; }
   .hero h1 { font-size: clamp(2.2rem, 6.5vw, 4.2rem); letter-spacing: .05em; }
   .lede { margin: .3rem 0 0; max-width: 52ch; color: var(--t4); }
-  .legende { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .6rem 0 0; font-size: .85rem; color: var(--t3); }
-  .legende .punkt:not(:first-child) { margin-left: .9rem; }
+  .farben { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.4rem; align-items: start; margin-top: .4rem; }
+  @media (max-width: 760px) { .farben { grid-template-columns: minmax(0, 1fr); } }
+  .skizze { margin: 0; min-width: 0; }
+  .skizze svg { display: block; width: 100%; height: auto; }
+  .skizze .keil { opacity: .55; }
+  .skizze .boden { fill: none; stroke: var(--t5); stroke-width: 1.5; }
+  .skizze .mast { fill: none; stroke: var(--t2); stroke-width: 1.5; }
+  .skizze .keilname { fill: var(--t1); font: 12px var(--ff-mono); text-anchor: end; }
+  .skizze .gradzahl { fill: var(--t4); font: 11px var(--ff-mono); }
+  .farbliste { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .9rem; }
+  .farbliste p { margin: 0; font-size: .92rem; line-height: 1.5; color: var(--t3); }
+  .farbliste .farbliste__name { color: var(--t1); font-weight: 500; font-size: 1rem; }
+  .farbliste .farbliste__grenze { color: var(--t2); }
   .klein { margin: 0; font-size: .85rem; line-height: 1.55; color: var(--t5); max-width: var(--measure); }
   section { padding-top: clamp(2.8rem, 7vh, 4.5rem); display: flex; flex-direction: column; gap: .8rem; }
   section h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); }
