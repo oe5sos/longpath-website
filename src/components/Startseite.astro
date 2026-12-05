@@ -1,23 +1,34 @@
 ---
 /**
- * Die Startseite — "Band und Register" (Entwurf 3, gewählt 2026-10-01).
+ * Die Startseite — "Name und Programm" (Entwurf A, gewählt 2026-12-05).
+ * Vorher: "Band und Register" (2026-10-01); dort war das Programm nur
+ * über ein winziges "Zur App" erreichbar und nirgends zu sehen.
  *
- * Oben über die ganze Breite das laufende Band mit dem Schriftzug: die
- * App ist die Hauptsache. Unten ein Register mit drei Spalten — Trainer,
- * Contest, Blog —, der Blog ohne Foto, dafür mit den neuesten Beiträgen.
+ * Erster Bildschirm: links Name, Satz und die Download-Knöpfe, rechts
+ * das Programm groß mit dem Telefon davor. Darunter Trainer, Contest
+ * und Blog als Leiste; die neuesten Beiträge folgen unter dem Falz.
  *
  * Bewegung: Beim Laden zieht das Band von links auf, der Ring im O
- * zeichnet sich, die Messingnaht wächst aus der Mitte, das Register
- * steigt Spalte für Spalte auf, und die Beitragszeilen ziehen ihre
- * Linien. Danach bleibt es lebendig, aber ruhig: das Band atmet, ein
- * Abstimmzeiger wandert von Träger zu Träger, die Linien hinter den
- * Spalten treiben langsam. prefers-reduced-motion schaltet alles ab.
+ * zeichnet sich, der Textblock steigt Zeile für Zeile auf, die
+ * Messingnaht wächst aus der Mitte. prefers-reduced-motion schaltet
+ * alles ab.
+ *
+ * Die Bilder liegen in assets/start/ (nicht in assets/screens/, das
+ * zeigt die App-Seite von selbst vollständig an).
  */
+import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import Wordmark from "./Wordmark.astro";
 import Spektrum from "./Spektrum.astro";
 import LangSwitch from "./LangSwitch.astro";
-import Hoehenlinien from "./Hoehenlinien.astro";
+import konsole from "../assets/start/konsole.png";
+import telefon from "../assets/start/telefon.png";
+/* Version und Datum stehen auf der App-Seite der jeweiligen Sprache.
+   Von dort gelesen, damit es keine vierte Stelle gibt, die beim
+   Release vergessen wird. */
+import appSeiteDe from "../pages/longpath/index.astro?raw";
+import appSeiteEn from "../pages/en/longpath/index.astro?raw";
+import appSeiteEs from "../pages/es/longpath/index.astro?raw";
 import { aktiveBeitraege, blossId } from "../lib/sota";
 import { useTranslations } from "../i18n/utils";
 import { DEFAULT_LOCALE, LOCALE_TAG, type Locale } from "../i18n/ui";
@@ -27,14 +38,25 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 const vor = lang === DEFAULT_LOCALE ? "" : `/${lang}`;
 const neu = (await aktiveBeitraege(lang)).slice(0, 4);
-const zuletzt = { de: "zuletzt", en: "latest", es: "lo último" }[lang];
+const zuletzt = { de: "Zuletzt im Blog", en: "Latest on the blog", es: "Lo último del blog" }[lang];
+
+const appSeite = { de: appSeiteDe, en: appSeiteEn, es: appSeiteEs }[lang];
+const lies = (name: string) => {
+  const m = appSeite.match(new RegExp(`const ${name} = "([^"]+)"`));
+  if (!m) throw new Error(`Startseite: const ${name} steht nicht mehr auf der App-Seite (${lang})`);
+  return m[1];
+};
+const version = lies("VERSION");
+const datum = lies("DATUM");
+const app = `${vor}/longpath/`;
+const laden = `${app}#download`;
 ---
 
 <Base titel={t.home.titel} beschreibung={t.home.beschreibung} raum="app" nackt>
-  <div class="seite" id="seite">
-    <section class="band">
-      <div class="band__spektrum"><Spektrum art="band" grundlinie={0.66} /></div>
-      <div class="zeiger" id="zeiger" data-komma={lang === "en" ? "." : ","} aria-hidden="true"><span class="zeiger__f num">144,300</span></div>
+  <div class="erste">
+    <section class="buehne">
+      <div class="grund"><Spektrum art="band" grundlinie={0.8} staerke={0.5} /></div>
+
       <header class="kopf">
         <span class="caps">OE5SOS · Martin Fischer</span>
         <span class="kopf__r">
@@ -42,86 +64,114 @@ const zuletzt = { de: "zuletzt", en: "latest", es: "lo último" }[lang];
           <LangSwitch lang={lang} />
         </span>
       </header>
-      <a class="held" href={`${vor}/longpath/`}>
-        <p class="caps auf" style="--i:0">{t.home.appKicker}</p>
-        <div class="wm-gross auf" style="--i:1"><Wordmark /></div>
-        <p class="lede auf" style="--i:2">{t.home.appLede}</p>
-        <span class="go auf" style="--i:3">{t.home.appGo} <span aria-hidden="true">→</span></span>
-      </a>
+
+      <div class="innen">
+        <div class="text">
+          <p class="caps auf" style="--i:0">{t.home.appKicker}</p>
+          <h1 class="wm-gross auf" style="--i:1" aria-label="Longpath"><Wordmark /></h1>
+          <p class="satz auf" style="--i:2">{t.home.appLede}</p>
+          <div class="knoepfe auf" style="--i:3">
+            <a class="btn haupt" href={laden}>{t.home.appLaden}</a>
+            <a class="btn btn--quiet" href={laden}>Linux</a>
+            <a class="btn btn--quiet" href={laden}>Windows</a>
+          </div>
+          <p class="stand auf" style="--i:4">
+            Version {version} · {datum} · GPLv3<br />{t.home.appStand}
+          </p>
+          <a class="mehr auf" style="--i:5" href={app}>{t.home.appGo} <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="bild">
+          <a class="halter" href={app}>
+            <span class="rahmen auf" style="--i:2">
+              <span class="fenster">
+                <Image src={konsole} alt={t.home.appBildAlt} loading="eager"
+                       widths={[800, 1200, 1600, 2000, 2480]} sizes="(max-width: 960px) 100vw, 64vw" />
+              </span>
+              <span class="telefon">
+                <Image src={telefon} alt={t.home.appTelefonAlt} loading="eager"
+                       widths={[240, 400, 600]} sizes="(max-width: 960px) 30vw, 200px" />
+              </span>
+            </span>
+          </a>
+        </div>
+      </div>
     </section>
 
     <div class="naht" aria-hidden="true"></div>
 
-    <section class="register">
-      <a class="spalte" href="/trainer/" style="--i:0">
-        <div class="spalte__grund"><Spektrum art="kurve" grundlinie={0.34} staerke={0.45} /></div>
-        <span class="num nr">02</span>
-        <p class="caps">{t.home.trainerKicker}</p>
-        <h2>Trainer</h2>
-        <p class="lede">{t.home.trainerLede}</p>
-        <span class="go">{t.home.trainerGo} <span aria-hidden="true">→</span></span>
+    <nav class="leiste">
+      <a href="/trainer/">
+        <span class="zeile"><span class="num nr">02</span><h2>Trainer</h2></span>
+        <p>{t.home.trainerLede}</p>
       </a>
-      <a class="spalte" href="/contest/" style="--i:1">
-        <div class="spalte__grund"><Spektrum art="rauschen" grundlinie={0.3} staerke={0.5} /></div>
-        <span class="num nr">03</span>
-        <p class="caps">{t.home.contestKicker}</p>
-        <h2>Contest</h2>
-        <p class="lede">{t.home.contestLede}</p>
-        <span class="go">{t.home.contestGo} <span aria-hidden="true">→</span></span>
+      <a href="/contest/">
+        <span class="zeile"><span class="num nr">03</span><h2>Contest</h2></span>
+        <p>{t.home.contestLede}</p>
       </a>
-      <div class="spalte spalte--blog" style="--i:2">
-        <div class="spalte__grund hl-treibt"><Hoehenlinien cx={0.84} cy={0.22} n={15} /></div>
-        <span class="num nr">04</span>
-        <p class="caps">{t.home.blogKicker}</p>
-        <h2><a href={`${vor}/blog/`}>Blog</a></h2>
-        <p class="lede">{t.home.blogLede}</p>
-        <ol class="liste">
-          {neu.map((b, k) => (
-            <li style={`--k:${k}`}>
-              <a href={`${vor}/blog/${blossId(b)}/`}>
-                <span class="num">{b.data.datum.toLocaleDateString(LOCALE_TAG[lang], { day: "2-digit", month: "2-digit" })}</span>
-                <span class="titel">{b.data.titel}</span>
-              </a>
-            </li>
-          ))}
-        </ol>
-        <a class="go" href={`${vor}/blog/`}>{t.home.blogGo} <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
+      <a href={`${vor}/blog/`}>
+        <span class="zeile"><span class="num nr">04</span><h2>Blog</h2></span>
+        <p>{t.home.blogLede}</p>
+      </a>
+    </nav>
   </div>
+
+  <section class="zuletzt">
+    <p class="caps">{zuletzt}</p>
+    <ol>
+      {neu.map((b) => (
+        <li>
+          <a href={`${vor}/blog/${blossId(b)}/`}>
+            <span class="num">{b.data.datum.toLocaleDateString(LOCALE_TAG[lang], { day: "2-digit", month: "2-digit" })}</span>
+            <span>{b.data.titel}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
 </Base>
 
 <style>
-  .seite { min-height: 100svh; display: grid; grid-template-rows: minmax(52svh, 1.45fr) auto minmax(0, 1fr); background: var(--bg); }
+  /* Der erste Bildschirm: Bühne und Leiste füllen ihn zusammen. */
+  .erste { display: grid; grid-template-rows: minmax(36rem, 1fr) auto auto; height: 100vh; height: 100svh; min-height: 44rem; background: var(--bg); }
 
-  /* ── Band ─────────────────────────────────────────── */
-  .band { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
-  .band__spektrum { position: absolute; inset: 0; animation: aufziehen 1.8s cubic-bezier(.22,.7,.3,1) both; }
-  .band::after {
-    content: ""; position: absolute; inset: 0; pointer-events: none;
-    background: linear-gradient(to bottom, rgba(8,8,10,.55), rgba(8,8,10,.1) 38%, rgba(8,8,10,.25) 62%, rgba(8,8,10,.9));
-  }
-  .kopf { position: relative; z-index: 3; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.4rem var(--pad); }
+  /* ── Bühne ────────────────────────────────────────── */
+  .buehne { position: relative; overflow: hidden; display: grid; grid-template-rows: auto minmax(0, 1fr); min-height: 0; }
+  .grund { position: absolute; inset: 0; animation: aufziehen 1.8s cubic-bezier(.22,.7,.3,1) both; }
+  .kopf { position: relative; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.15rem var(--pad); }
   .kopf__r { display: flex; gap: .9rem; align-items: center; }
-  .held { position: relative; z-index: 3; align-self: flex-start; padding: 0 var(--pad) clamp(2rem, 5vh, 3rem); display: flex; flex-direction: column; gap: .5rem; text-decoration: none; }
-  .wm-gross { font-family: var(--ff-cond); font-weight: 600; letter-spacing: .05em; font-size: clamp(3rem, 9vw, 7.5rem); line-height: .95; color: var(--t1); }
-  .lede { color: var(--t3); margin: 0; font-size: .95rem; max-width: 46ch; }
-  .held:hover .go { gap: .9rem; color: var(--t1); border-color: var(--border-2); }
+
+  .innen {
+    position: relative; z-index: 3; min-height: 0; width: 100%; max-width: 112rem; margin: 0 auto;
+    display: grid; grid-template-columns: clamp(27rem, 38.5vw, 40rem) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr);
+  }
+  .text { align-self: center; padding: 0 2rem 1.4rem var(--pad); display: flex; flex-direction: column; align-items: flex-start; gap: 1.15rem; }
+  .wm-gross { font-size: clamp(3.4rem, 7.1vw, 6.5rem); letter-spacing: .05em; line-height: .95; }
+  .satz { margin: 0; color: var(--t2); font-size: clamp(1.1rem, 1.5vw, 1.375rem); line-height: 1.4; max-width: 24ch; }
+  .knoepfe { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .knoepfe .btn { height: 46px; padding: 0 1.15rem; font-size: 11px; }
+  .knoepfe .haupt { padding: 0 1.4rem; font-size: 12px; }
+  .stand { margin: 0; max-width: 30rem; font-family: var(--ff-mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--t5); line-height: 1.85; }
+  .mehr { font-family: var(--ff-mono); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--sel-text); border-bottom: 1px solid var(--sel-border); padding-bottom: .3rem; line-height: 1.4; }
+  .mehr:hover { color: var(--t1); }
+
+  /* Das Programm läuft rechts und unten aus dem Bild. */
+  .bild { position: relative; min-width: 0; min-height: 0; }
+  .halter { position: absolute; top: 0; bottom: 0; left: 0; right: -2.5rem; padding-top: .6rem; display: flex; flex-direction: column; align-items: flex-start; }
+  .rahmen { position: relative; display: block; flex: none; width: 100%; max-width: 77rem; margin: auto 0; }
+  .fenster { display: block; border: 1px solid var(--border-2); border-radius: 10px; overflow: hidden; background: #000; box-shadow: 0 30px 70px rgba(0,0,0,.65); line-height: 0; }
+  .fenster img { width: 100%; height: auto; }
+  .telefon {
+    position: absolute; left: -1.7rem; top: 22%; width: 19.5%; max-width: 14rem; display: block; line-height: 0;
+    aspect-ratio: 170 / 358; border: 7px solid var(--tile-mid); outline: 1px solid var(--t6); border-radius: 30px;
+    overflow: hidden; background: #000; box-shadow: 0 24px 60px rgba(0,0,0,.75);
+  }
+  .telefon img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 
   /* Der Ring im O zeichnet sich, dann der lange Weg, dann der kurze. */
   .wm-gross :global(.wm__ring) { stroke-dasharray: 132; stroke-dashoffset: 132; animation: ziehen 1.4s .5s cubic-bezier(.6,.1,.3,1) forwards; }
   .wm-gross :global(.wm__long) { stroke-dasharray: 80; stroke-dashoffset: 80; animation: ziehen 1.1s 1.3s cubic-bezier(.6,.1,.3,1) forwards; }
   .wm-gross :global(.wm__short) { opacity: 0; animation: einblenden .8s 2.1s ease forwards; }
-
-  /* Abstimmzeiger: wandert von Träger zu Träger (Lage per Skript). */
-  .zeiger {
-    position: absolute; z-index: 2; top: 18%; bottom: 30%; left: 30%; width: 1px;
-    background: linear-gradient(to bottom, transparent, rgba(216,165,95,.75) 30%, rgba(216,165,95,.75) 80%, transparent);
-    box-shadow: 0 0 12px 1px rgba(216,165,95,.25);
-    transition: left 1.6s cubic-bezier(.65,0,.35,1);
-    opacity: 0; animation: einblenden 1s 2.2s ease forwards;
-  }
-  .zeiger__f { position: absolute; top: 22%; left: .55rem; font: 11px var(--ff-mono); letter-spacing: .06em; color: var(--measured-hi); white-space: nowrap; }
 
   /* ── Naht ─────────────────────────────────────────── */
   .naht {
@@ -131,54 +181,25 @@ const zuletzt = { de: "zuletzt", en: "latest", es: "lo último" }[lang];
     animation: wachsen 1.3s .9s cubic-bezier(.22,.7,.3,1) forwards;
   }
 
-  /* ── Register ─────────────────────────────────────── */
-  .register { display: grid; grid-template-columns: 1fr 1fr 1.4fr; }
-  .spalte {
-    position: relative; overflow: hidden; isolation: isolate;
-    padding: 2rem var(--pad) 2.2rem; display: flex; flex-direction: column; gap: .4rem;
-    text-decoration: none; border-right: 1px solid var(--border-fine); background: var(--panel);
-    opacity: 0; transform: translateY(18px);
-    animation: steigen .9s calc(1.2s + var(--i) * .15s) cubic-bezier(.22,.7,.3,1) forwards;
-    transition: background .4s ease;
-  }
-  .spalte--blog { background: var(--panel-2); border-right: 0; }
-  .spalte__grund { position: absolute; inset: 0; z-index: -1; opacity: .55; transition: opacity .5s ease; }
-  .spalte__grund::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(12,12,14,.15), rgba(12,12,14,.92) 55%); }
-  .spalte:hover { background: var(--panel-2); }
-  .spalte:hover .spalte__grund { opacity: 1; }
-  .spalte:hover .go, .spalte--blog > .go:hover { gap: .9rem; color: var(--t1); border-color: var(--border-2); }
-  .nr { font: 12px var(--ff-mono); color: var(--measured); }
-  h2 { font-family: var(--ff-cond); font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--t1); font-size: 1.9rem; margin: .1rem 0 .2rem; }
-  h2 a { color: inherit; text-decoration: none; }
-  .spalte .go { margin-top: auto; align-self: flex-start; }
-  .spalte--blog .lede { margin-bottom: .5rem; }
+  /* ── Leiste: 02 · 03 · 04 ─────────────────────────── */
+  .leiste { display: grid; grid-template-columns: 1fr 1fr 1fr; background: var(--panel); }
+  .leiste a { display: flex; flex-direction: column; gap: .2rem; min-height: 8.4rem; padding: 1.7rem var(--pad) 1.1rem; border-right: 1px solid var(--border-fine); transition: background .3s ease; }
+  .leiste a:last-child { border-right: 0; }
+  .leiste a:hover { background: var(--panel-2); }
+  .zeile { display: flex; align-items: baseline; gap: .8rem; }
+  .nr { font-size: 12px; color: var(--measured); }
+  .leiste h2 { font-size: 1.9rem; letter-spacing: .05em; text-transform: uppercase; }
+  .leiste p { margin: 0; color: var(--t4); font-size: .9rem; line-height: 1.4; }
 
-  /* Höhenlinien zeichnen sich und treiben dann langsam. */
-  .hl-treibt :global(path) { stroke-dasharray: 1; stroke-dashoffset: 1; animation: ziehen 2.6s calc(1.6s) ease-out forwards; }
-  .hl-treibt :global(svg) { animation: treiben 38s 4s ease-in-out infinite alternate; }
+  /* ── Zuletzt im Blog ──────────────────────────────── */
+  .zuletzt { background: var(--panel-2); border-top: 1px solid var(--border-fine); padding: 2.2rem var(--pad) 2.8rem; }
+  .zuletzt ol { list-style: none; margin: .8rem 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--pad); }
+  .zuletzt li { border-top: 1px solid var(--border); }
+  .zuletzt a { display: grid; grid-template-columns: 3.4rem 1fr; gap: .6rem; padding: .6rem 0; color: var(--t2); font-size: .95rem; line-height: 1.35; }
+  .zuletzt a:hover { color: var(--t1); }
+  .zuletzt .num { font-size: .75rem; color: var(--measured); padding-top: .15rem; }
 
-  .liste { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-direction: column; }
-  .liste li { position: relative; opacity: 0; animation: einblenden .6s calc(1.9s + var(--k) * .12s) ease forwards; }
-  /* Die Linie über jeder Zeile zieht sich von links. */
-  .liste li::before {
-    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--border);
-    transform-origin: left; transform: scaleX(0);
-    animation: wachsen .8s calc(1.9s + var(--k) * .12s) cubic-bezier(.22,.7,.3,1) forwards;
-  }
-  .liste a {
-    display: grid; grid-template-columns: 3.4rem 1fr; gap: .6rem; padding: .55rem 0;
-    color: var(--t2); text-decoration: none; font-size: .92rem; line-height: 1.3;
-    transition: color .2s ease, padding-left .3s ease;
-  }
-  .liste a::after {
-    content: ""; position: absolute; left: 0; bottom: -1px; height: 1px; width: 100%;
-    background: var(--measured); transform: scaleX(0); transform-origin: left; transition: transform .4s cubic-bezier(.22,.7,.3,1);
-  }
-  .liste a:hover { color: var(--t1); padding-left: .35rem; }
-  .liste a:hover::after { transform: scaleX(1); }
-  .liste .num { font-family: var(--ff-mono); font-size: .75rem; color: var(--measured); padding-top: .15rem; }
-
-  /* Der Schriftblock oben steigt Zeile für Zeile auf. */
+  /* Der Textblock steigt Zeile für Zeile auf. */
   .auf { opacity: 0; transform: translateY(14px); animation: steigen .9s calc(.25s + var(--i) * .12s) cubic-bezier(.22,.7,.3,1) forwards; }
 
   @keyframes aufziehen { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
@@ -186,43 +207,38 @@ const zuletzt = { de: "zuletzt", en: "latest", es: "lo último" }[lang];
   @keyframes einblenden { to { opacity: 1; } }
   @keyframes wachsen { to { transform: scaleX(1); } }
   @keyframes steigen { to { opacity: 1; transform: none; } }
-  @keyframes treiben { from { transform: translate(0, 0) scale(1); } to { transform: translate(-4%, 3%) scale(1.06); } }
 
   @media (prefers-reduced-motion: reduce) {
-    .band__spektrum, .auf, .spalte, .liste li, .liste li::before, .naht, .zeiger,
-    .wm-gross :global(.wm__ring), .wm-gross :global(.wm__long), .wm-gross :global(.wm__short),
-    .hl-treibt :global(path), .hl-treibt :global(svg) {
+    .grund, .auf, .naht,
+    .wm-gross :global(.wm__ring), .wm-gross :global(.wm__long), .wm-gross :global(.wm__short) {
       animation: none !important; opacity: 1 !important; transform: none !important;
       stroke-dashoffset: 0 !important; clip-path: none !important;
     }
-    .zeiger { transition: none; }
   }
 
-  @media (max-width: 900px) {
-    .seite { grid-template-rows: auto auto auto; }
-    .band { min-height: 64svh; }
-    .register { grid-template-columns: 1fr; }
-    .spalte { border-right: 0; border-bottom: 1px solid var(--border-fine); min-height: 30svh; }
-    .zeiger__f { display: none; }
+  /* Notebook, Tablet quer: Knöpfe enger, damit sie in die Spalte passen. */
+  @media (min-width: 961px) and (max-width: 1360px) {
+    .knoepfe { gap: .45rem; }
+    .knoepfe .btn { padding: 0 .8rem; letter-spacing: .12em; }
+    .knoepfe .haupt { padding: 0 1rem; }
+  }
+
+  /* Schmal (Tablet hochkant, Telefon): alles untereinander. */
+  @media (max-width: 960px) {
+    .erste { display: block; height: auto; min-height: 0; }
+    .buehne { display: block; }
+    .innen { display: block; }
+    .text { padding: 1rem var(--pad) 1.8rem; gap: 1rem; }
+    .wm-gross { font-size: clamp(3rem, 15vw, 6.5rem); }
+    .halter { position: static; display: block; padding: 0 var(--pad) 2.6rem; }
+    .rahmen { margin: 0 auto; }
+    .telefon { left: auto; right: -.4rem; top: auto; bottom: -1.4rem; width: 27%; border-width: 4px; border-radius: 18px; }
+    .leiste { grid-template-columns: 1fr; }
+    .leiste a { border-right: 0; border-bottom: 1px solid var(--border-fine); min-height: 0; }
+    .zuletzt ol { grid-template-columns: 1fr; }
     .kopf__r > .caps { display: none; }
   }
-</style>
-
-<script>
-  /* Der Abstimmzeiger springt nicht, er fährt — von Träger zu Träger
-     des Bandes (dieselben Lagen wie in Spektrum.astro). Die Anzeige
-     ist die Frequenz an dieser Stelle, 144,000–144,500 über die Breite. */
-  const zeiger = document.getElementById("zeiger");
-  const anzeige = zeiger?.querySelector<HTMLElement>(".zeiger__f");
-  const ruhig = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (zeiger && anzeige) {
-    const traeger = [0.3, 0.46, 0.61, 0.79, 0.17];
-    let k = 0;
-    const setze = (x: number) => {
-      zeiger.style.left = `${x * 100}%`;
-      anzeige.textContent = (144 + x * 0.5).toFixed(3).replace(".", zeiger.dataset.komma ?? ",");
-    };
-    setze(traeger[0]);
-    if (!ruhig) setInterval(() => { k = (k + 1) % traeger.length; setze(traeger[k]); }, 4200);
+  @media (max-width: 560px) {
+    .knoepfe .haupt { flex-basis: 100%; justify-content: center; }
   }
-</script>
+</style>

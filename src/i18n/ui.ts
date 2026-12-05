@@ -55,6 +55,10 @@ interface UiStrings {
     appKicker: string;
     appLede: string;
     appGo: string;
+    appLaden: string;
+    appStand: string;
+    appBildAlt: string;
+    appTelefonAlt: string;
     trainerKicker: string;
     trainerLede: string;
     trainerGo: string;
@@ -168,7 +172,11 @@ export const ui: Record<Locale, UiStrings> = {
       beschreibung: "Longpath: eine native OpenHPSDR-Stationskonsole für macOS, Linux und Windows. Dazu ein Blog von den Gipfeln über dem Traunsee.",
       appKicker: "OpenHPSDR · Protokoll 1 + 2",
       appLede: "Die Stationskonsole. Nativ für macOS, Linux und Windows.",
-      appGo: "Zur App",
+      appGo: "Alles zur App",
+      appLaden: "Für macOS laden",
+      appStand: "Am Gerät geprüft: Mac · Linux ungeprüft · Windows zum Ausprobieren · Telefonbild: nächste Version",
+      appBildAlt: "Longpath am Mac: Bandbild, Filter, Sendekette, S-Meter, Rotor und Logbuch in einem Fenster",
+      appTelefonAlt: "Die Longpath-App am Telefon mit Spektrum, Wasserfall, S-Meter und Rotor",
       trainerKicker: "Im Browser, ohne Anmeldung",
       trainerLede: "Contest üben — Pile-Up, QSB und QRM, in SSB und CW.",
       trainerGo: "Zum Üben",
@@ -271,7 +279,11 @@ export const ui: Record<Locale, UiStrings> = {
       beschreibung: "Longpath: a native OpenHPSDR station console for macOS, Linux and Windows. Plus a blog from the summits above Lake Traunsee.",
       appKicker: "OpenHPSDR · Protocol 1 + 2",
       appLede: "The station console. Native for macOS, Linux and Windows.",
-      appGo: "To the app",
+      appGo: "All about the app",
+      appLaden: "Download for macOS",
+      appStand: "Verified on hardware: Mac · Linux untested · Windows to try out · Phone picture: next version",
+      appBildAlt: "Longpath on the Mac: panadapter, filter, transmit chain, S-meter, rotator and logbook in one window",
+      appTelefonAlt: "The Longpath app on a phone with spectrum, waterfall, S-meter and rotator",
       trainerKicker: "In the browser, no sign-up",
       trainerLede: "Practise contests — pile-up, QSB and QRM, in SSB and CW.",
       trainerGo: "Start practising",
@@ -374,7 +386,11 @@ export const ui: Record<Locale, UiStrings> = {
       beschreibung: "Longpath: una consola de estación OpenHPSDR nativa para macOS, Linux y Windows. Además, un blog desde las cumbres sobre el lago Traunsee.",
       appKicker: "OpenHPSDR · Protocolo 1 + 2",
       appLede: "La consola de estación. Nativa para macOS, Linux y Windows.",
-      appGo: "Ir a la app",
+      appGo: "Todo sobre la app",
+      appLaden: "Descargar para macOS",
+      appStand: "Probado en equipo real: Mac · Linux sin probar · Windows para ensayar · Imagen del teléfono: próxima versión",
+      appBildAlt: "Longpath en el Mac: panadaptador, filtro, cadena de transmisión, S-meter, rotor y libro de guardia en una ventana",
+      appTelefonAlt: "La app de Longpath en el teléfono con espectro, cascada, S-meter y rotor",
       trainerKicker: "En el navegador, sin registro",
       trainerLede: "Practica concursos — pile-up, QSB y QRM, en SSB y CW.",
       trainerGo: "Empezar a practicar",
